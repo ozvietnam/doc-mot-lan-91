@@ -1,0 +1,442 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "9112",
+    "nut": "bieu:9112",
+    "chuong": "91",
+    "ten": "Vỏ đồng hồ thời gian và vỏ của các loại tương tự dùng cho các mặt hàng khác của Chương này, và các bộ phận của chúng",
+    "nguoiDoc": "gemini-4-hydrogen-max",
+    "vanTayGoi": "08cb438d87c12d163f3a1091c7a339450f852dadbe6611256c439bb485cdb9a1",
+    "canCu": [
+      {
+        "idCau": "bieu:9112#1",
+        "trich": "Vỏ đồng hồ thời gian và vỏ của các loại tương tự dùng cho các mặt hàng khác của Chương này, và các bộ phận của chúng",
+        "vanTay": "0ebf98219c5becc3d4ffb4bb7fb6b084a7cc5623819f52bfdfc92003c8b1e134"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Vỏ đồng hồ thời gian và vỏ tương tự dùng cho hàng hóa khác của Chương 91 (báo thức, hàng hải, xe cộ, chấm công, công tắc định giờ...), hoàn chỉnh hay chưa hoàn chỉnh, và các bộ phận như vành lắp kính, khung, giá, đế, chân.",
+        "canCu": [
+          {
+            "idCau": "bieu:9112#1",
+            "trich": "Vỏ đồng hồ thời gian và vỏ của các loại tương tự dùng cho các mặt hàng khác của Chương này, và các bộ phận của chúng",
+            "vanTay": "0ebf98219c5becc3d4ffb4bb7fb6b084a7cc5623819f52bfdfc92003c8b1e134"
+          },
+          {
+            "idCau": "nhom:9112:ct:1#2",
+            "trich": "do vậy, nhóm này bao gồm vỏ cho đồng hồ báo thức, đồng hồ hàng hải, đồng hồ dùng cho xe cộ, thiết bị chấm công, máy ghi thời gian, hoặc máy ghi mốc thời gian, máy đếm thời gian (đếm phút, đếm giây, v.v) hoặc các loại đồng hồ thời gian khác của Chương này. ",
+            "vanTay": "2ba4a2821101bb491bec61a68c191ee8f654b96cee3149da70c0d1ef69de177d"
+          },
+          {
+            "idCau": "nhom:9112:ct:3#1",
+            "trich": "Các bộ phận của vỏ đồng hồ thời gian như vành lắp kính, khung, giá, đế và chân cũng thuộc nhóm này.",
+            "vanTay": "ff5fe7022d023c67f858ea1342397e48702b5a032a77213f4addcf703cb729d8"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Vỏ bảo vệ bằng thủy tinh trình bày riêng (nhóm 70.20)",
+        "dich": "bieu:7020",
+        "canCu": [
+          {
+            "idCau": "nhom:9112:ct:5#1",
+            "trich": "(a) Vỏ bảo vệ, thường làm bằng thủy tinh, được trình bày riêng (nhóm 70.20).",
+            "vanTay": "3d06c7c9f3940a2fbe5d27fa84ddc2d4c05bb5b9cffc3c98538569f3eaf2b926"
+          }
+        ]
+      },
+      {
+        "moTa": "Bộ phận có công dụng chung (kể cả lò xo vỏ đồng hồ thời gian) thuộc Phần XV",
+        "dich": "phan:XV",
+        "canCu": [
+          {
+            "idCau": "nhom:9112:ct:6#1",
+            "trich": "(b) Các bộ phận có công dụng chung được định nghĩa trong Chú giải 2 của Phần XV (bao gồm lò xo của vỏ đồng hồ thời gian), làm bằng kim loại cơ bản (Phần XV) và các mặt hàng tương tự bằng plastic được phân loại trong Chương 39.",
+            "vanTay": "31493c4e9abf1abcb423f93f5e1dd6e16e5c8254391c22287afabc9612eca032"
+          }
+        ]
+      },
+      {
+        "moTa": "Vỏ đồng hồ cá nhân (nhóm 91.11)",
+        "dich": "bieu:9111",
+        "canCu": [
+          {
+            "idCau": "nhom:9112:ct:7#1",
+            "trich": "(c) Vỏ đồng hồ cá nhân (nhóm 91.11).",
+            "vanTay": "7c79c4faddc9953af21c7beb28024a5ffc7e0181ad4c7c091208ddc155b85dc0"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "bieu:9111",
+        "tenNhom": "Vỏ đồng hồ cá nhân và các bộ phận của nó",
+        "phanRanh": "Vỏ đồng hồ cá nhân thuộc 91.11; vỏ đồng hồ thời gian và vỏ tương tự dùng cho mặt hàng khác của Chương 91 (báo thức, hàng hải, xe cộ, chấm công, đóng ngắt định giờ...) thuộc 91.12.",
+        "canCu": [
+          {
+            "idCau": "nhom:9112:ct:1#2",
+            "trich": "do vậy, nhóm này bao gồm vỏ cho đồng hồ báo thức, đồng hồ hàng hải, đồng hồ dùng cho xe cộ, thiết bị chấm công, máy ghi thời gian, hoặc máy ghi mốc thời gian, máy đếm thời gian (đếm phút, đếm giây, v.v) hoặc các loại đồng hồ thời gian khác của Chương này. ",
+            "vanTay": "2ba4a2821101bb491bec61a68c191ee8f654b96cee3149da70c0d1ef69de177d"
+          },
+          {
+            "idCau": "nhom:9112:ct:7#1",
+            "trich": "(c) Vỏ đồng hồ cá nhân (nhóm 91.11).",
+            "vanTay": "7c79c4faddc9953af21c7beb28024a5ffc7e0181ad4c7c091208ddc155b85dc0"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:9101",
+        "tenNhom": "Đồng hồ đeo tay, đồng hồ bỏ túi và các loại đồng hồ cá nhân khác, kể cả đồng hồ bấm giờ, với vỏ làm bằng kim loại quý hoặc kim loại dát phủ kim loại quý",
+        "phanRanh": "Vỏ đồng hồ trình bày riêng thuộc 91.11/91.12; không phải đồng hồ cá nhân hoàn chỉnh có máy 91.01.",
+        "canCu": [
+          {
+            "idCau": "bieu:9112#1",
+            "trich": "Vỏ đồng hồ thời gian và vỏ của các loại tương tự dùng cho các mặt hàng khác của Chương này, và các bộ phận của chúng",
+            "vanTay": "0ebf98219c5becc3d4ffb4bb7fb6b084a7cc5623819f52bfdfc92003c8b1e134"
+          },
+          {
+            "idCau": "nhom:9112:ct:1#1",
+            "trich": "Nhóm này bao gồm vỏ đồng hồ thời gian, và vỏ của các mặt hàng khác thuộc Chương này với điều kiện chúng là loại tương tự như vỏ đồng hồ thời gian; ",
+            "vanTay": "530f144dc6ad80a8b50a426947a3160a652db3ae4ffe2401cbd86cb3a68a45ce"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [
+      {
+        "nhom": "bieu:7018",
+        "tenNhom": "Hạt bi thủy tinh, thủy tinh giả ngọc trai, thủy tinh giả đá quý hoặc đá bán quý và các đồ vật nhỏ tương tự bằng thủy tinh, và các sản phẩm làm từ các loại trên trừ đồ trang sức làm bằng chất liệu khác; mắt thủy tinh trừ các bộ phận cơ thể giả khác; tượng nhỏ và các đồ trang trí khác bằng thủy tinh được gia công bằng đèn xì (lamp-worked), trừ đồ trang sức làm bằng chất liệu khác; vi cầu thủy tinh có đường kính không quá 1 mm",
+        "lyDo": "Nhóm 70.18 là hạt thủy tinh, ngọc trai giả, đồ trang sức bằng thủy tinh; không phải vỏ đồng hồ thời gian.",
+        "canCu": [
+          {
+            "idCau": "bieu:7018#1",
+            "trich": "Hạt bi thủy tinh, thủy tinh giả ngọc trai, thủy tinh giả đá quý hoặc đá bán quý và các đồ vật nhỏ tương tự bằng thủy tinh, và các sản phẩm làm từ các loại trên trừ đồ trang sức làm bằng chất liệu khác; mắt thủy tinh trừ các bộ phận cơ thể giả khác; tượng nhỏ và các đồ trang trí khác bằng thủy tinh được gia công bằng đèn xì (lamp-worked), trừ đồ trang sức làm bằng chất liệu khác; vi cầu thủy tinh có đường kính không quá 1 mm",
+            "vanTay": "ca767f4a50e807cc05945cf5e23f96638bce0694efe9a6c26d92a9292e219828"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:9703",
+        "tenNhom": "Nguyên bản tác phẩm điêu khắc và tượng tạc, làm bằng mọi loại vật liệu",
+        "lyDo": "Nhóm 97.03 là tượng điêu khắc nguyên bản; không phải vỏ đồng hồ (trừ vỏ đồng hồ dùng làm đế tượng trang trí đồng hồ thời gian thuộc 91.12).",
+        "canCu": [
+          {
+            "idCau": "bieu:9703#1",
+            "trich": "Nguyên bản tác phẩm điêu khắc và tượng tạc, làm bằng mọi loại vật liệu",
+            "vanTay": "6a6d0cdcb72f19587079a9875bff7d9517fb1169b88d370cf6fedc9791a94b0f"
+          }
+        ]
+      }
+    ],
+    "trucPhanNhom": [
+      {
+        "truc": "Vỏ vs Bộ phận",
+        "giaTri": [
+          "9112.20 (vỏ)",
+          "9112.90 (các bộ phận của vỏ)"
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:9112:8101",
+      "nut": "bieu:9112",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiSanPham9112",
+      "tap": [
+        "vỏ đồng hồ thời gian và vỏ tương tự dùng cho mặt hàng khác Chương 91, và bộ phận của chúng"
+      ],
+      "daTri": false,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9112:ct:1#1",
+      "moNguonVanTay": "530f144dc6ad80a8b50a426947a3160a652db3ae4ffe2401cbd86cb3a68a45ce",
+      "cauHoi": "Sản phẩm có phải là vỏ đồng hồ thời gian hoặc vỏ tương tự dùng cho thiết bị chấm công/đóng ngắt định giờ Chương 91 (hoặc bộ phận của vỏ đó) không?",
+      "trich": "Vỏ đồng hồ thời gian và vỏ của các loại tương tự dùng cho các mặt hàng khác của Chương này, và các bộ phận của chúng",
+      "nguon": "bieu:9112#1",
+      "vanTay": "0ebf98219c5becc3d4ffb4bb7fb6b084a7cc5623819f52bfdfc92003c8b1e134"
+    },
+    {
+      "id": "hs:bieu:911220:8101",
+      "nut": "bieu:911220",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9112:ct:1#3",
+      "moNguonVanTay": "ef7d93d2d21a7a44d38a41f4b9bd238585cd1715e2dbff3f6ddd1eaa055f89ad",
+      "cauHoi": "Sản phẩm này có phải là các bộ phận rời của vỏ đồng hồ thời gian (vành lắp kính, khung, giá, đế, chân...) chứ không phải vỏ hoàn chỉnh/chưa hoàn chỉnh không?",
+      "trich": "- Vỏ",
+      "nguon": "bieu:911220#1",
+      "vanTay": "33ced12d9311c759dbf70493362ce90baf0ea081bedace59164a1d1d534d5671"
+    },
+    {
+      "id": "hs:bieu:91122000:8101",
+      "nut": "bieu:91122000",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9112:ct:1#3",
+      "moNguonVanTay": "ef7d93d2d21a7a44d38a41f4b9bd238585cd1715e2dbff3f6ddd1eaa055f89ad",
+      "cauHoi": "Sản phẩm này có phải là các bộ phận rời của vỏ đồng hồ thời gian (vành lắp kính, khung, giá, đế, chân...) chứ không phải vỏ hoàn chỉnh/chưa hoàn chỉnh không?",
+      "trich": "- Vỏ",
+      "nguon": "bieu:91122000#1",
+      "vanTay": "33ced12d9311c759dbf70493362ce90baf0ea081bedace59164a1d1d534d5671"
+    },
+    {
+      "id": "hs:bieu:911290:8101",
+      "nut": "bieu:911290",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9112:ct:3#1",
+      "moNguonVanTay": "ff5fe7022d023c67f858ea1342397e48702b5a032a77213f4addcf703cb729d8",
+      "cauHoi": "Sản phẩm này có phải là các bộ phận rời của vỏ đồng hồ thời gian (vành lắp kính, khung, giá, đế, chân...) chứ không phải vỏ hoàn chỉnh/chưa hoàn chỉnh không?",
+      "trich": "- Các bộ phận",
+      "nguon": "bieu:911290#1",
+      "vanTay": "4e85a67a188f2f9c4acd17a74225f788855c23d7378b3c8a20f6be1f00a2e710"
+    },
+    {
+      "id": "hs:bieu:91129000:8101",
+      "nut": "bieu:91129000",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9112:ct:3#1",
+      "moNguonVanTay": "ff5fe7022d023c67f858ea1342397e48702b5a032a77213f4addcf703cb729d8",
+      "cauHoi": "Sản phẩm này có phải là các bộ phận rời của vỏ đồng hồ thời gian (vành lắp kính, khung, giá, đế, chân...) chứ không phải vỏ hoàn chỉnh/chưa hoàn chỉnh không?",
+      "trich": "- Các bộ phận",
+      "nguon": "bieu:91129000#1",
+      "vanTay": "4e85a67a188f2f9c4acd17a74225f788855c23d7378b3c8a20f6be1f00a2e710"
+    },
+    {
+      "id": "hs:bieu:9112:8150",
+      "nut": "bieu:9112",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:911220",
+        "bieu:911290"
+      ],
+      "cach": "TRU",
+      "trich": "- Các bộ phận",
+      "nguon": "bieu:911290#1",
+      "vanTay": "4e85a67a188f2f9c4acd17a74225f788855c23d7378b3c8a20f6be1f00a2e710"
+    },
+    {
+      "id": "hs:bieu:9112:8199",
+      "nut": "bieu:9112",
+      "loai": "CANH_TRANH",
+      "nhomCanhTranh": [
+        "bieu:9111",
+        "bieu:9101"
+      ],
+      "phepThu": [
+        {
+          "nguon": "nhom:9112:ct:7#1",
+          "trich": "(c) Vỏ đồng hồ cá nhân (nhóm 91.11).",
+          "vanTay": "7c79c4faddc9953af21c7beb28024a5ffc7e0181ad4c7c091208ddc155b85dc0",
+          "nhom": "bieu:9111"
+        },
+        {
+          "nguon": "nhom:9112:ct:1#1",
+          "trich": "Nhóm này bao gồm vỏ đồng hồ thời gian, và vỏ của các mặt hàng khác thuộc Chương này với điều kiện chúng là loại tương tự như vỏ đồng hồ thời gian; ",
+          "vanTay": "530f144dc6ad80a8b50a426947a3160a652db3ae4ffe2401cbd86cb3a68a45ce",
+          "nhom": "bieu:9101"
+        }
+      ],
+      "khongCanhTranh": [
+        {
+          "nhom": "bieu:7018",
+          "nguon": "bieu:7018#1",
+          "trich": "Hạt bi thủy tinh, thủy tinh giả ngọc trai, thủy tinh giả đá quý hoặc đá bán quý và các đồ vật nhỏ tương tự bằng thủy tinh, và các sản phẩm làm từ các loại trên trừ đồ trang sức làm bằng chất liệu khác; mắt thủy tinh trừ các bộ phận cơ thể giả khác; tượng nhỏ và các đồ trang trí khác bằng thủy tinh được gia công bằng đèn xì (lamp-worked), trừ đồ trang sức làm bằng chất liệu khác; vi cầu thủy tinh có đường kính không quá 1 mm",
+          "vanTay": "ca767f4a50e807cc05945cf5e23f96638bce0694efe9a6c26d92a9292e219828",
+          "lyDo": "Nhóm 70.18 là hạt thủy tinh, ngọc trai giả, đồ trang sức bằng thủy tinh; không phải vỏ đồng hồ thời gian."
+        },
+        {
+          "nhom": "bieu:9703",
+          "nguon": "bieu:9703#1",
+          "trich": "Nguyên bản tác phẩm điêu khắc và tượng tạc, làm bằng mọi loại vật liệu",
+          "vanTay": "6a6d0cdcb72f19587079a9875bff7d9517fb1169b88d370cf6fedc9791a94b0f",
+          "lyDo": "Nhóm 97.03 là tượng điêu khắc nguyên bản; không phải vỏ đồng hồ (trừ vỏ đồng hồ dùng làm đế tượng trang trí đồng hồ thời gian thuộc 91.12)."
+        }
+      ],
+      "trich": "Vỏ đồng hồ thời gian và vỏ của các loại tương tự dùng cho các mặt hàng khác của Chương này, và các bộ phận của chúng",
+      "nguon": "bieu:9112#1",
+      "vanTay": "0ebf98219c5becc3d4ffb4bb7fb6b084a7cc5623819f52bfdfc92003c8b1e134"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:911220",
+      "maSo": "911220",
+      "cap": 6,
+      "ten": "- Vỏ",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:911220 theo chuỗi điều kiện có định nghĩa luật hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9112:8101",
+        "hs:bieu:911220:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:911290",
+          "idCau": "bieu:911290#1",
+          "trich": "- Các bộ phận"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:911220#1",
+          "trich": "- Vỏ"
+        },
+        {
+          "idCau": "bieu:9112#1",
+          "trich": "Vỏ đồng hồ thời gian và vỏ của các loại tương tự dùng cho các mặt hàng khác của Chương này, và các bộ phận của chúng"
+        },
+        {
+          "idCau": "bieu:911290#1",
+          "trich": "- Các bộ phận"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:911290",
+      "maSo": "911290",
+      "cap": 6,
+      "ten": "- Các bộ phận",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:911290 theo chuỗi điều kiện có định nghĩa luật hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9112:8101",
+        "hs:bieu:911290:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:911220",
+          "idCau": "bieu:911220#1",
+          "trich": "- Vỏ"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:911290#1",
+          "trich": "- Các bộ phận"
+        },
+        {
+          "idCau": "bieu:9112#1",
+          "trich": "Vỏ đồng hồ thời gian và vỏ của các loại tương tự dùng cho các mặt hàng khác của Chương này, và các bộ phận của chúng"
+        },
+        {
+          "idCau": "bieu:911220#1",
+          "trich": "- Vỏ"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:91122000",
+      "maSo": "91122000",
+      "cap": 8,
+      "ten": "- Vỏ",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:91122000 theo chuỗi điều kiện có định nghĩa luật hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9112:8101",
+        "hs:bieu:911220:8101",
+        "hs:bieu:91122000:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:911290",
+          "idCau": "bieu:911290#1",
+          "trich": "- Các bộ phận"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:91122000#1",
+          "trich": "- Vỏ"
+        },
+        {
+          "idCau": "bieu:9112#1",
+          "trich": "Vỏ đồng hồ thời gian và vỏ của các loại tương tự dùng cho các mặt hàng khác của Chương này, và các bộ phận của chúng"
+        },
+        {
+          "idCau": "bieu:911220#1",
+          "trich": "- Vỏ"
+        },
+        {
+          "idCau": "bieu:911290#1",
+          "trich": "- Các bộ phận"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:91129000",
+      "maSo": "91129000",
+      "cap": 8,
+      "ten": "- Các bộ phận",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:91129000 theo chuỗi điều kiện có định nghĩa luật hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9112:8101",
+        "hs:bieu:911290:8101",
+        "hs:bieu:91129000:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:911220",
+          "idCau": "bieu:911220#1",
+          "trich": "- Vỏ"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:91129000#1",
+          "trich": "- Các bộ phận"
+        },
+        {
+          "idCau": "bieu:9112#1",
+          "trich": "Vỏ đồng hồ thời gian và vỏ của các loại tương tự dùng cho các mặt hàng khác của Chương này, và các bộ phận của chúng"
+        },
+        {
+          "idCau": "bieu:911290#1",
+          "trich": "- Các bộ phận"
+        },
+        {
+          "idCau": "bieu:911220#1",
+          "trich": "- Vỏ"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

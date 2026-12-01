@@ -1,0 +1,378 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "9304",
+    "nut": "bieu:9304",
+    "chuong": "93",
+    "ten": "Vũ khí khác (ví dụ, súng và súng lục sử dụng lò xo, hơi hoặc khí ga, dùi cui), trừ các loại thuộc nhóm 93.07",
+    "nguoiDoc": "gemini-4-hydrogen-max",
+    "vanTayGoi": "b332258e95175afb317a944b802b915fe8b0ce9daa3178e7a3cfb8b701ae8504",
+    "canCu": [
+      {
+        "idCau": "bieu:9304#1",
+        "trich": "Vũ khí khác (ví dụ, súng và súng lục sử dụng lò xo, hơi hoặc khí ga, dùi cui), trừ các loại thuộc nhóm 93.07",
+        "vanTay": "3003bed58fc80596520697379198a221c2a066466fa8e51c3e46238d3ec20fe6"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Các loại vũ khí khác với súng cầm tay 93.01–93.03 và vũ khí 93.07: dùi cui, gậy bịt chì, quả đấm sắt, súng cao su bắn chim/thú, súng/súng trường/súng lục dùng hơi, khí ga (kể cả súng bắn tiêm thuốc gây mê vào động vật) hoặc lò xo, bình xịt hơi cay.",
+        "canCu": [
+          {
+            "idCau": "bieu:9304#1",
+            "trich": "Vũ khí khác (ví dụ, súng và súng lục sử dụng lò xo, hơi hoặc khí ga, dùi cui), trừ các loại thuộc nhóm 93.07",
+            "vanTay": "3003bed58fc80596520697379198a221c2a066466fa8e51c3e46238d3ec20fe6"
+          },
+          {
+            "idCau": "nhom:9304:ct:1#1",
+            "trich": "Nhóm này gồm những vũ khí khác với súng cầm tay các loại thuộc các nhóm từ 93.01 đến 93.03 và vũ khí thuộc nhóm 93.07.",
+            "vanTay": "b1270631b5900cc983fcc5f38d591e69821df523a8d700d89ea334132d3f7469"
+          },
+          {
+            "idCau": "nhom:9304:ct:3#1",
+            "trich": "(1) Dùi cui, gậy ngắn có bịt chì ở đầu, gậy và những thứ tương tự dùng cho cảnh sát, .v.v...và gậy chống.",
+            "vanTay": "cf569b1c2adb0ca51002abb86be06033cdac090add0d2ca2a7d6e3e4187a7576"
+          },
+          {
+            "idCau": "nhom:9304:ct:7#1",
+            "trich": "(4) Các loại súng, súng trường và súng lục dùng hơi. ",
+            "vanTay": "d513d0f01e360ee790fe0f6ee1b563cbd7c2abfb6e7860685f92e63d7e71cb86"
+          },
+          {
+            "idCau": "nhom:9304:ct:11#1",
+            "trich": "(7) Bình xịt chứa hơi cay.",
+            "vanTay": "4e2704d81c8eab731b536f0b07891e844656139ccbf25bc59c0efbd7547c911e"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Vũ khí quân sự, súng ngắn và súng cầm tay đốt cháy thuốc nổ (nhóm 93.01–93.03)",
+        "dich": "bieu:9303",
+        "canCu": [
+          {
+            "idCau": "nhom:9304:ct:1#1",
+            "trich": "Nhóm này gồm những vũ khí khác với súng cầm tay các loại thuộc các nhóm từ 93.01 đến 93.03 và vũ khí thuộc nhóm 93.07.",
+            "vanTay": "b1270631b5900cc983fcc5f38d591e69821df523a8d700d89ea334132d3f7469"
+          }
+        ]
+      },
+      {
+        "moTa": "Kiếm, đoản kiếm, lưỡi lê, giáo thuộc nhóm 93.07",
+        "dich": "bieu:9307",
+        "canCu": [
+          {
+            "idCau": "nhom:9304:ct:1#1",
+            "trich": "Nhóm này gồm những vũ khí khác với súng cầm tay các loại thuộc các nhóm từ 93.01 đến 93.03 và vũ khí thuộc nhóm 93.07.",
+            "vanTay": "b1270631b5900cc983fcc5f38d591e69821df523a8d700d89ea334132d3f7469"
+          }
+        ]
+      },
+      {
+        "moTa": "Súng cao su đồ chơi và vũ khí đồ chơi (nhóm 95.03)",
+        "dich": "bieu:9503",
+        "canCu": [
+          {
+            "idCau": "nhom:9304:ct:6#1",
+            "trich": "Súng cao su đồ chơi bị loại trừ (nhóm 95.03).",
+            "vanTay": "eaedb8a8da1740efba56f1b9bd4613b4133cc39565e220f5a41aa3c132fe3cf6"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "bieu:9302",
+        "tenNhom": "Súng lục ổ quay và súng lục, trừ các loại thuộc nhóm 93.03 hoặc 93.04",
+        "phanRanh": "Súng lục bắn đạn bằng thuốc nổ thuộc 93.02; súng lục dùng lò xo, hơi hoặc khí ga thuộc 93.04.",
+        "canCu": [
+          {
+            "idCau": "nhom:9304:ct:1#1",
+            "trich": "Nhóm này gồm những vũ khí khác với súng cầm tay các loại thuộc các nhóm từ 93.01 đến 93.03 và vũ khí thuộc nhóm 93.07.",
+            "vanTay": "b1270631b5900cc983fcc5f38d591e69821df523a8d700d89ea334132d3f7469"
+          },
+          {
+            "idCau": "nhom:9304:ct:7#1",
+            "trich": "(4) Các loại súng, súng trường và súng lục dùng hơi. ",
+            "vanTay": "d513d0f01e360ee790fe0f6ee1b563cbd7c2abfb6e7860685f92e63d7e71cb86"
+          },
+          {
+            "idCau": "nhom:9304:ct:8#1",
+            "trich": "Các loại súng, súng trường, súng lục dựa trên cùng nguyên lý này, nhưng dùng ga thay cho không khí cũng được xếp vào nhóm này.",
+            "vanTay": "21910131c094811d451ba1c0892a2b6ee3be57b435b287a8bf8b331a1a1fdb55"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:9503",
+        "tenNhom": "Xe đạp ba bánh, xe đẩy, xe có bàn đạp và đồ chơi tương tự có bánh; xe của búp bê; búp bê; đồ chơi khác; mẫu thu nhỏ theo tỷ lệ (\"scale\") và các mẫu đồ chơi giải trí tương tự, có hoặc không vận hành; các loại đồ chơi đố trí (puzzles)",
+        "phanRanh": "Súng cao su bắn chim/thú và súng hơi/ga thực thụ thuộc 93.04; súng cao su đồ chơi và vũ khí đồ chơi thuộc 95.03.",
+        "canCu": [
+          {
+            "idCau": "nhom:9304:ct:5#1",
+            "trich": "(3) Súng cao su, được thiết kế để bắn chim hoặc thú nuôi. ",
+            "vanTay": "6f3deed71b6c5f2c67183b3aeb7142bbe76266f5a8d94cde79538ccdf8b011e6"
+          },
+          {
+            "idCau": "nhom:9304:ct:6#1",
+            "trich": "Súng cao su đồ chơi bị loại trừ (nhóm 95.03).",
+            "vanTay": "eaedb8a8da1740efba56f1b9bd4613b4133cc39565e220f5a41aa3c132fe3cf6"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:9307",
+        "tenNhom": "Kiếm, đoản kiếm, lưỡi lê, giáo và các loại vũ khí tương tự và bộ phận của chúng, vỏ và bao cho chúng",
+        "phanRanh": "Dùi cui, gậy bịt chì, quả đấm sắt thuộc 93.04; kiếm, đoản kiếm, lưỡi lê, giáo có lưỡi đâm chém thuộc 93.07.",
+        "canCu": [
+          {
+            "idCau": "nhom:9304:ct:1#1",
+            "trich": "Nhóm này gồm những vũ khí khác với súng cầm tay các loại thuộc các nhóm từ 93.01 đến 93.03 và vũ khí thuộc nhóm 93.07.",
+            "vanTay": "b1270631b5900cc983fcc5f38d591e69821df523a8d700d89ea334132d3f7469"
+          },
+          {
+            "idCau": "nhom:9304:ct:3#1",
+            "trich": "(1) Dùi cui, gậy ngắn có bịt chì ở đầu, gậy và những thứ tương tự dùng cho cảnh sát, .v.v...và gậy chống.",
+            "vanTay": "cf569b1c2adb0ca51002abb86be06033cdac090add0d2ca2a7d6e3e4187a7576"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [],
+    "trucPhanNhom": [
+      {
+        "truc": "Cơ chế vận hành và áp suất hoạt động",
+        "giaTri": [
+          "9304.00.10 (súng hơi hoạt động với áp suất dưới 7 kgf/cm2)",
+          "9304.00.90 (súng hơi >= 7 kgf/cm2, súng lò xo, khí ga, dùi cui, bình xịt hơi cay...)"
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:9304:8101",
+      "nut": "bieu:9304",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiSanPham9304",
+      "tap": [
+        "vũ khí khác dùng lò xo, hơi, khí ga, dùi cui, bình xịt hơi cay (trừ 93.01–93.03, 93.07)"
+      ],
+      "daTri": false,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9304:ct:1#1",
+      "moNguonVanTay": "b1270631b5900cc983fcc5f38d591e69821df523a8d700d89ea334132d3f7469",
+      "cauHoi": "Sản phẩm có phải là vũ khí khác (dùi cui, quả đấm sắt, súng cao su, súng/súng lục lò xo, hơi, khí ga, bình xịt hơi cay; trừ 93.01–93.03, 93.07 và đồ chơi 95.03) không?",
+      "trich": "Vũ khí khác (ví dụ, súng và súng lục sử dụng lò xo, hơi hoặc khí ga, dùi cui), trừ các loại thuộc nhóm 93.07",
+      "nguon": "bieu:9304#1",
+      "vanTay": "3003bed58fc80596520697379198a221c2a066466fa8e51c3e46238d3ec20fe6"
+    },
+    {
+      "id": "hs:bieu:930400:8101",
+      "nut": "bieu:930400",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9304:ct:1#1",
+      "moNguonVanTay": "b1270631b5900cc983fcc5f38d591e69821df523a8d700d89ea334132d3f7469",
+      "cauHoi": "Sản phẩm có phải là vũ khí khác (súng lò xo/hơi/khí ga, dùi cui, bình xịt hơi cay) thuộc nhóm 93.04 không?",
+      "trich": "Vũ khí khác (ví dụ, súng và súng lục sử dụng lò xo, hơi hoặc khí ga, dùi cui), trừ các loại thuộc nhóm 93.07",
+      "nguon": "bieu:930400#1",
+      "vanTay": "3003bed58fc80596520697379198a221c2a066466fa8e51c3e46238d3ec20fe6"
+    },
+    {
+      "id": "hs:bieu:93040010:8101",
+      "nut": "bieu:93040010",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9304:ct:7#1",
+      "moNguonVanTay": "d513d0f01e360ee790fe0f6ee1b563cbd7c2abfb6e7860685f92e63d7e71cb86",
+      "cauHoi": "Vũ khí này có phải là súng hơi (nén không khí để phóng đạn) không?",
+      "trich": "Súng hơi",
+      "nguon": "bieu:93040010#1",
+      "vanTay": "85bba81973a293eb096d0624005544e93dbaa24b8ff2b999d83ef7da35ff6ca8"
+    },
+    {
+      "id": "hs:bieu:93040010:8102",
+      "nut": "bieu:93040010",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "SO",
+      "nguong": "hs:bieu:93040010:9301",
+      "mo": "NGUONG",
+      "cauHoi": "Súng hơi này có hoạt động với áp suất dưới 7 kgf/cm2 (< 7 kgf/cm2) không?",
+      "trich": "áp suất dưới 7 kgf/cm2",
+      "nguon": "bieu:93040010#1",
+      "vanTay": "85bba81973a293eb096d0624005544e93dbaa24b8ff2b999d83ef7da35ff6ca8"
+    },
+    {
+      "id": "hs:bieu:930400:8150",
+      "nut": "bieu:930400",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:93040010",
+        "bieu:93040090"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác",
+      "nguon": "bieu:93040090#1",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:9304:8199",
+      "nut": "bieu:9304",
+      "loai": "CANH_TRANH",
+      "nhomCanhTranh": [
+        "bieu:9302",
+        "bieu:9503",
+        "bieu:9307"
+      ],
+      "phepThu": [
+        {
+          "nguon": "nhom:9304:ct:1#1",
+          "trich": "Nhóm này gồm những vũ khí khác với súng cầm tay các loại thuộc các nhóm từ 93.01 đến 93.03 và vũ khí thuộc nhóm 93.07.",
+          "vanTay": "b1270631b5900cc983fcc5f38d591e69821df523a8d700d89ea334132d3f7469",
+          "nhom": "bieu:9302"
+        },
+        {
+          "nguon": "nhom:9304:ct:6#1",
+          "trich": "Súng cao su đồ chơi bị loại trừ (nhóm 95.03).",
+          "vanTay": "eaedb8a8da1740efba56f1b9bd4613b4133cc39565e220f5a41aa3c132fe3cf6",
+          "nhom": "bieu:9503"
+        },
+        {
+          "nguon": "nhom:9304:ct:3#1",
+          "trich": "(1) Dùi cui, gậy ngắn có bịt chì ở đầu, gậy và những thứ tương tự dùng cho cảnh sát, .v.v...và gậy chống.",
+          "vanTay": "cf569b1c2adb0ca51002abb86be06033cdac090add0d2ca2a7d6e3e4187a7576",
+          "nhom": "bieu:9307"
+        }
+      ],
+      "trich": "Vũ khí khác (ví dụ, súng và súng lục sử dụng lò xo, hơi hoặc khí ga, dùi cui), trừ các loại thuộc nhóm 93.07",
+      "nguon": "bieu:9304#1",
+      "vanTay": "3003bed58fc80596520697379198a221c2a066466fa8e51c3e46238d3ec20fe6"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:930400",
+      "maSo": "930400",
+      "cap": 6,
+      "ten": "Vũ khí khác (ví dụ, súng và súng lục sử dụng lò xo, hơi hoặc khí ga, dùi cui), trừ các loại thuộc nhóm 93.07",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:930400 theo chuỗi điều kiện có định nghĩa hướng dẫn hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9304:8101",
+        "hs:bieu:930400:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:930400#1",
+          "trich": "Vũ khí khác (ví dụ, súng và súng lục sử dụng lò xo, hơi hoặc khí ga, dùi cui), trừ các loại thuộc nhóm 93.07"
+        },
+        {
+          "idCau": "bieu:9304#1",
+          "trich": "Vũ khí khác (ví dụ, súng và súng lục sử dụng lò xo, hơi hoặc khí ga, dùi cui), trừ các loại thuộc nhóm 93.07"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:93040010",
+      "maSo": "93040010",
+      "cap": 8,
+      "ten": "- Súng hơi, hoạt động với áp suất dưới 7 kgf/cm2",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:93040010 theo chuỗi điều kiện có định nghĩa hướng dẫn hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9304:8101",
+        "hs:bieu:930400:8101",
+        "hs:bieu:93040010:8101",
+        "hs:bieu:93040010:8102"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:93040090",
+          "idCau": "bieu:93040010#1",
+          "trich": "- Súng hơi, hoạt động với áp suất dưới 7 kgf/cm2"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:93040010#1",
+          "trich": "- Súng hơi, hoạt động với áp suất dưới 7 kgf/cm2"
+        },
+        {
+          "idCau": "bieu:9304#1",
+          "trich": "Vũ khí khác (ví dụ, súng và súng lục sử dụng lò xo, hơi hoặc khí ga, dùi cui), trừ các loại thuộc nhóm 93.07"
+        },
+        {
+          "idCau": "bieu:930400#1",
+          "trich": "Vũ khí khác (ví dụ, súng và súng lục sử dụng lò xo, hơi hoặc khí ga, dùi cui), trừ các loại thuộc nhóm 93.07"
+        },
+        {
+          "idCau": "bieu:93040090#1",
+          "trich": "- Loại khác"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:93040090",
+      "maSo": "93040090",
+      "cap": 8,
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:93040090 theo chuỗi điều kiện có định nghĩa hướng dẫn hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9304:8101",
+        "hs:bieu:930400:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:93040010",
+          "idCau": "bieu:93040010#1",
+          "trich": "- Súng hơi, hoạt động với áp suất dưới 7 kgf/cm2"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:93040090#1",
+          "trich": "- Loại khác"
+        },
+        {
+          "idCau": "bieu:9304#1",
+          "trich": "Vũ khí khác (ví dụ, súng và súng lục sử dụng lò xo, hơi hoặc khí ga, dùi cui), trừ các loại thuộc nhóm 93.07"
+        },
+        {
+          "idCau": "bieu:930400#1",
+          "trich": "Vũ khí khác (ví dụ, súng và súng lục sử dụng lò xo, hơi hoặc khí ga, dùi cui), trừ các loại thuộc nhóm 93.07"
+        },
+        {
+          "idCau": "bieu:93040010#1",
+          "trich": "- Súng hơi, hoạt động với áp suất dưới 7 kgf/cm2"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

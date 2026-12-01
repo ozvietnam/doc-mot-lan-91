@@ -1,0 +1,647 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "9113",
+    "nut": "bieu:9113",
+    "chuong": "91",
+    "ten": "Dây đeo, quai đeo và vòng đeo đồng hồ cá nhân, và các bộ phận của chúng",
+    "nguoiDoc": "gemini-4-hydrogen-max",
+    "vanTayGoi": "6a5909f699caf625cc9302b95ac44175f252210ebd442b6c6323f17cacf05b89",
+    "canCu": [
+      {
+        "idCau": "bieu:9113#1",
+        "trich": "Dây đeo, quai đeo và vòng đeo đồng hồ cá nhân, và các bộ phận của chúng",
+        "vanTay": "5b3725d5511c59f16db38934b1241c639266b29fdebca7bc321b21056e15c192"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Dây đeo, quai đeo, vòng đeo dùng giữ đồng hồ cá nhân trên cổ tay và bộ phận nhận biết được của chúng (làm bằng mọi chất liệu), khi trình bày riêng không đi kèm đồng hồ.",
+        "canCu": [
+          {
+            "idCau": "bieu:9113#1",
+            "trich": "Dây đeo, quai đeo và vòng đeo đồng hồ cá nhân, và các bộ phận của chúng",
+            "vanTay": "5b3725d5511c59f16db38934b1241c639266b29fdebca7bc321b21056e15c192"
+          },
+          {
+            "idCau": "nhom:9113:ct:1#1",
+            "trich": "Nhóm này bao gồm các loại dây đeo, quai đeo và vòng đeo của đồng hồ cá nhân, tức là tất cả những gì có thể giữ chắc đồng hồ trên cổ tay.",
+            "vanTay": "bdccdba4e3e4de35670e2620226624991b39c0d4b728e306fa223f6db0ab0d93"
+          },
+          {
+            "idCau": "nhom:9113:ct:3#1",
+            "trich": "Nhóm này cũng bao gồm các bộ phận của dây đeo, quai đeo và vòng đeo đồng hồ làm từ bất cứ chất liệu gì khi có thể nhận biết được chúng.",
+            "vanTay": "bee7793aa2fdc4ea974c183f8d346de32aeb3e8659dc36afca689fcd05f28763"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Đồ đeo trang sức khác không phải dây đồng hồ (71.13/71.17)",
+        "dich": "bieu:7113",
+        "canCu": [
+          {
+            "idCau": "chuong:91:cg:1:b#1",
+            "trich": "(b) Dây đeo đồng hồ cá nhân (tùy theo từng trường hợp, thuộc nhóm 71.13 hoặc 71.17);",
+            "vanTay": "bd420ecfeee46c0aed8645c15d16c2eeea99dfe2a433abe2dbb204303dc58e31"
+          },
+          {
+            "idCau": "nhom:9113:ct:5#1",
+            "trich": "(a) Những thứ để đeo khác (vòng đeo cổ, dây đeo, dây xích, nhẫn, kim gài, v.v). ",
+            "vanTay": "65c605d8c1a555cf5a2545a5a8d0297139b10df45def6b4976e7d28034a3daf2"
+          }
+        ]
+      },
+      {
+        "moTa": "Khóa và khóa bấm rời bằng kim loại quý (71.15) hoặc kim loại cơ bản (83.08)",
+        "dich": "bieu:7115",
+        "canCu": [
+          {
+            "idCau": "nhom:9113:ct:6#1",
+            "trich": "(b) Khoá và khoá bấm bằng kim loại quý hay kim loại dát phủ kim loại quý (nhóm 71.15) hoặc bằng kim loại cơ bản (nhóm 83.08).",
+            "vanTay": "4cad2308deb77917085586dc57e5ce3ba4b8fff82ac31594c9f1c939228776d4"
+          }
+        ]
+      },
+      {
+        "moTa": "Dây đeo trình bày cùng với đồng hồ cá nhân của chúng dù chưa gắn vào (91.01/91.02)",
+        "dich": "bieu:9102",
+        "canCu": [
+          {
+            "idCau": "nhom:9113:ct:7#1",
+            "trich": "(c) Dây đeo, quai đeo và vòng đeo trình bày cùng với đồng hồ cá nhân của chúng nhưng không gắn vào đồng hồ (nhóm 91.01 hay 91.02).",
+            "vanTay": "52188c40af81dc19c4c4369a7ed6ae717aec2b4ef99ffe7f13acba8f7d878987"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "bieu:9101",
+        "tenNhom": "Đồng hồ đeo tay, đồng hồ bỏ túi và các loại đồng hồ cá nhân khác, kể cả đồng hồ bấm giờ, với vỏ làm bằng kim loại quý hoặc kim loại dát phủ kim loại quý",
+        "phanRanh": "Dây đeo, quai đeo, vòng đeo đồng hồ cá nhân trình bày riêng lẻ thuộc 91.13; khi trình bày cùng với đồng hồ cá nhân của chúng (kể cả chưa gắn vào đồng hồ) thì thuộc 91.01 hoặc 91.02.",
+        "canCu": [
+          {
+            "idCau": "nhom:9113:ct:7#1",
+            "trich": "(c) Dây đeo, quai đeo và vòng đeo trình bày cùng với đồng hồ cá nhân của chúng nhưng không gắn vào đồng hồ (nhóm 91.01 hay 91.02).",
+            "vanTay": "52188c40af81dc19c4c4369a7ed6ae717aec2b4ef99ffe7f13acba8f7d878987"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7113",
+        "tenNhom": "Đồ trang sức và các bộ phận của đồ trang sức, bằng kim loại quý hoặc kim loại được dát phủ kim loại quý",
+        "phanRanh": "Vòng đeo cổ, nhẫn, trang sức khác bằng kim loại quý không dùng giữ đồng hồ trên cổ tay thuộc 71.13 (Chú giải 1(b) Chương 91); còn dây/vòng đeo đồng hồ cá nhân bằng kim loại quý thuộc 9113.10.",
+        "canCu": [
+          {
+            "idCau": "chuong:91:cg:1:b#1",
+            "trich": "(b) Dây đeo đồng hồ cá nhân (tùy theo từng trường hợp, thuộc nhóm 71.13 hoặc 71.17);",
+            "vanTay": "bd420ecfeee46c0aed8645c15d16c2eeea99dfe2a433abe2dbb204303dc58e31"
+          },
+          {
+            "idCau": "nhom:9113:ct:5#1",
+            "trich": "(a) Những thứ để đeo khác (vòng đeo cổ, dây đeo, dây xích, nhẫn, kim gài, v.v). ",
+            "vanTay": "65c605d8c1a555cf5a2545a5a8d0297139b10df45def6b4976e7d28034a3daf2"
+          },
+          {
+            "idCau": "bieu:911310#1",
+            "trich": "- Bằng kim loại quý hoặc kim loại dát phủ kim loại quý",
+            "vanTay": "fff577a68aacb13ac8d2dc87e44387ce36c0974870c4613e9c888dd9fdd75b59"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7115",
+        "tenNhom": "Các sản phẩm khác bằng kim loại quý hoặc kim loại dát phủ kim loại quý",
+        "phanRanh": "Khóa và khóa bấm rời bằng kim loại quý hoặc dát phủ kim loại quý dùng cho dây đồng hồ bị loại khỏi 91.13 sang 71.15.",
+        "canCu": [
+          {
+            "idCau": "nhom:9113:ct:6#1",
+            "trich": "(b) Khoá và khoá bấm bằng kim loại quý hay kim loại dát phủ kim loại quý (nhóm 71.15) hoặc bằng kim loại cơ bản (nhóm 83.08).",
+            "vanTay": "4cad2308deb77917085586dc57e5ce3ba4b8fff82ac31594c9f1c939228776d4"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [
+      {
+        "nhom": "bieu:7111",
+        "tenNhom": "Kim loại cơ bản, bạc hoặc vàng, dát phủ bạch kim, chưa gia công quá mức bán thành phẩm",
+        "lyDo": "Nhóm 71.11 là kim loại cơ bản/bạc/vàng dát phủ platin ở dạng bán thành phẩm; dây đồng hồ thành phẩm bằng kim loại quý/dát phủ thuộc 9113.10.",
+        "canCu": [
+          {
+            "idCau": "bieu:7111#1",
+            "trich": "Kim loại cơ bản, bạc hoặc vàng, dát phủ bạch kim, chưa gia công quá mức bán thành phẩm",
+            "vanTay": "1727275ca9d44cd97cd6b8f44ee569f96cb5bf84af65366e4a61aadc40b529d9"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7109",
+        "tenNhom": "Kim loại cơ bản hoặc bạc, dát phủ vàng, chưa được gia công quá mức bán thành phẩm",
+        "lyDo": "Nhóm 71.09 là kim loại cơ bản/bạc dát phủ vàng dạng bán thành phẩm; dây đồng hồ thành phẩm thuộc 91.13.",
+        "canCu": [
+          {
+            "idCau": "bieu:7109#1",
+            "trich": "Kim loại cơ bản hoặc bạc, dát phủ vàng, chưa được gia công quá mức bán thành phẩm",
+            "vanTay": "e6d90da8ccc9b1753126a265ecac4a311db3ce7e8c1d98cd9c7b72a004e3fbe7"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:8306",
+        "tenNhom": "Chuông, chuông đĩa và các loại tương tự, không dùng điện, bằng kim loại cơ bản; tượng nhỏ và đồ trang trí khác, bằng kim loại cơ bản; khung ảnh, khung tranh hoặc các loại khung tương tự, bằng kim loại cơ bản; gương bằng kim loại cơ bản",
+        "lyDo": "Nhóm 83.06 là tượng nhỏ, khung ảnh trang trí bằng kim loại cơ bản; không phải dây đeo đồng hồ.",
+        "canCu": [
+          {
+            "idCau": "bieu:8306#1",
+            "trich": "Chuông, chuông đĩa và các loại tương tự, không dùng điện, bằng kim loại cơ bản; tượng nhỏ và đồ trang trí khác, bằng kim loại cơ bản; khung ảnh, khung tranh hoặc các loại khung tương tự, bằng kim loại cơ bản; gương bằng kim loại cơ bản",
+            "vanTay": "ddce0ec2a360e2a7ae19389644fb80ae19bc6d3a71f40be896b0da7ab3d14209"
+          }
+        ]
+      }
+    ],
+    "trucPhanNhom": [
+      {
+        "truc": "Chất liệu dây đeo",
+        "giaTri": [
+          "9113.10 (kim loại quý/dát phủ)",
+          "9113.20 (kim loại cơ bản, có/chưa mạ vàng/bạc)",
+          "9113.90 (chất liệu khác: da, plastic, dệt...)"
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:9113:8101",
+      "nut": "bieu:9113",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiSanPham9113",
+      "tap": [
+        "dây đeo, quai đeo, vòng đeo đồng hồ cá nhân và bộ phận của chúng trình bày riêng"
+      ],
+      "daTri": false,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9113:ct:1#1",
+      "moNguonVanTay": "bdccdba4e3e4de35670e2620226624991b39c0d4b728e306fa223f6db0ab0d93",
+      "cauHoi": "Sản phẩm có phải là dây đeo, quai đeo, vòng đeo dùng giữ đồng hồ cá nhân trên cổ tay (hoặc bộ phận nhận biết được của chúng) trình bày riêng không?",
+      "trich": "Dây đeo, quai đeo và vòng đeo đồng hồ cá nhân, và các bộ phận của chúng",
+      "nguon": "bieu:9113#1",
+      "vanTay": "5b3725d5511c59f16db38934b1241c639266b29fdebca7bc321b21056e15c192"
+    },
+    {
+      "id": "hs:bieu:911310:8101",
+      "nut": "bieu:911310",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "nhom:9101:ct:3#1",
+      "moNguonVanTay": "9da4a98c79bf0de362a8f56f3fc9601b0e3f9e98ce6ee19b71896beb3e6c9729",
+      "cauHoi": "Dây đeo/quai đeo/vòng đeo đồng hồ cá nhân (hoặc bộ phận của nó) này có làm bằng kim loại quý hoặc kim loại dát phủ kim loại quý không?",
+      "trich": "- Bằng kim loại quý hoặc kim loại dát phủ kim loại quý",
+      "nguon": "bieu:911310#1",
+      "vanTay": "fff577a68aacb13ac8d2dc87e44387ce36c0974870c4613e9c888dd9fdd75b59"
+    },
+    {
+      "id": "hs:bieu:91131000:8101",
+      "nut": "bieu:91131000",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "nhom:9101:ct:3#1",
+      "moNguonVanTay": "9da4a98c79bf0de362a8f56f3fc9601b0e3f9e98ce6ee19b71896beb3e6c9729",
+      "cauHoi": "Dây đeo/quai đeo/vòng đeo đồng hồ cá nhân (hoặc bộ phận của nó) này có làm bằng kim loại quý hoặc kim loại dát phủ kim loại quý không?",
+      "trich": "- Bằng kim loại quý hoặc kim loại dát phủ kim loại quý",
+      "nguon": "bieu:91131000#1",
+      "vanTay": "fff577a68aacb13ac8d2dc87e44387ce36c0974870c4613e9c888dd9fdd75b59"
+    },
+    {
+      "id": "hs:bieu:911320:8101",
+      "nut": "bieu:911320",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9113:ct:2#1",
+      "moNguonVanTay": "7050c6b065321ea89233cefe75195dc5201b01d04291ba10fafb38633884a9e3",
+      "cauHoi": "Dây đeo/quai đeo/vòng đeo đồng hồ cá nhân (hoặc bộ phận của nó) này có làm bằng kim loại cơ bản (đã hoặc chưa mạ vàng hoặc bạc) không?",
+      "trich": "- Bằng kim loại cơ bản, đã hoặc chưa mạ vàng hoặc bạc",
+      "nguon": "bieu:911320#1",
+      "vanTay": "d68b674dcf04dd35b6466977d98f84e1a17db0b275d439a57cfd79e2bbe3c54d"
+    },
+    {
+      "id": "hs:bieu:91132000:8101",
+      "nut": "bieu:91132000",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9113:ct:2#1",
+      "moNguonVanTay": "7050c6b065321ea89233cefe75195dc5201b01d04291ba10fafb38633884a9e3",
+      "cauHoi": "Dây đeo/quai đeo/vòng đeo đồng hồ cá nhân (hoặc bộ phận của nó) này có làm bằng kim loại cơ bản (đã hoặc chưa mạ vàng hoặc bạc) không?",
+      "trich": "- Bằng kim loại cơ bản, đã hoặc chưa mạ vàng hoặc bạc",
+      "nguon": "bieu:91132000#1",
+      "vanTay": "d68b674dcf04dd35b6466977d98f84e1a17db0b275d439a57cfd79e2bbe3c54d"
+    },
+    {
+      "id": "hs:bieu:9113:8150",
+      "nut": "bieu:9113",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:911310",
+        "bieu:911390"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác",
+      "nguon": "bieu:911390#1",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:9113:8151",
+      "nut": "bieu:9113",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:911320",
+        "bieu:911390"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác",
+      "nguon": "bieu:911390#1",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:9113:8152",
+      "nut": "bieu:9113",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:911310",
+        "bieu:911320"
+      ],
+      "cach": "QUY_TAC_3",
+      "trich": "(b) Những hàng hóa hỗn hợp bao gồm nhiều nguyên liệu khác nhau hoặc những hàng hóa được làm từ nhiều bộ phận cấu thành khác nhau, và những hàng hóa ở dạng bộ để bán lẻ, nếu không phân loại được theo Quy tắc 3(a), thì phân loại theo nguyên liệu hoặc bộ phận cấu thành tạo ra đặc tính cơ bản của chúng, trong chừng mực tiêu chí này được áp dụng.",
+      "nguon": "gir:3:b#1",
+      "vanTay": "ca22c385dd6be6d7b7baa69aa97e55f44a07e7bbee2afdbce19fac869ef4c2a7"
+    },
+    {
+      "id": "hs:bieu:9113:8199",
+      "nut": "bieu:9113",
+      "loai": "CANH_TRANH",
+      "nhomCanhTranh": [
+        "bieu:9101",
+        "bieu:7113",
+        "bieu:7115"
+      ],
+      "phepThu": [
+        {
+          "nguon": "nhom:9113:ct:7#1",
+          "trich": "(c) Dây đeo, quai đeo và vòng đeo trình bày cùng với đồng hồ cá nhân của chúng nhưng không gắn vào đồng hồ (nhóm 91.01 hay 91.02).",
+          "vanTay": "52188c40af81dc19c4c4369a7ed6ae717aec2b4ef99ffe7f13acba8f7d878987",
+          "nhom": "bieu:9101"
+        },
+        {
+          "nguon": "nhom:9113:ct:5#1",
+          "trich": "(a) Những thứ để đeo khác (vòng đeo cổ, dây đeo, dây xích, nhẫn, kim gài, v.v). ",
+          "vanTay": "65c605d8c1a555cf5a2545a5a8d0297139b10df45def6b4976e7d28034a3daf2",
+          "nhom": "bieu:7113"
+        },
+        {
+          "nguon": "nhom:9113:ct:6#1",
+          "trich": "(b) Khoá và khoá bấm bằng kim loại quý hay kim loại dát phủ kim loại quý (nhóm 71.15) hoặc bằng kim loại cơ bản (nhóm 83.08).",
+          "vanTay": "4cad2308deb77917085586dc57e5ce3ba4b8fff82ac31594c9f1c939228776d4",
+          "nhom": "bieu:7115"
+        }
+      ],
+      "khongCanhTranh": [
+        {
+          "nhom": "bieu:7111",
+          "nguon": "bieu:7111#1",
+          "trich": "Kim loại cơ bản, bạc hoặc vàng, dát phủ bạch kim, chưa gia công quá mức bán thành phẩm",
+          "vanTay": "1727275ca9d44cd97cd6b8f44ee569f96cb5bf84af65366e4a61aadc40b529d9",
+          "lyDo": "Nhóm 71.11 là kim loại cơ bản/bạc/vàng dát phủ platin ở dạng bán thành phẩm; dây đồng hồ thành phẩm bằng kim loại quý/dát phủ thuộc 9113.10."
+        },
+        {
+          "nhom": "bieu:7109",
+          "nguon": "bieu:7109#1",
+          "trich": "Kim loại cơ bản hoặc bạc, dát phủ vàng, chưa được gia công quá mức bán thành phẩm",
+          "vanTay": "e6d90da8ccc9b1753126a265ecac4a311db3ce7e8c1d98cd9c7b72a004e3fbe7",
+          "lyDo": "Nhóm 71.09 là kim loại cơ bản/bạc dát phủ vàng dạng bán thành phẩm; dây đồng hồ thành phẩm thuộc 91.13."
+        },
+        {
+          "nhom": "bieu:8306",
+          "nguon": "bieu:8306#1",
+          "trich": "Chuông, chuông đĩa và các loại tương tự, không dùng điện, bằng kim loại cơ bản; tượng nhỏ và đồ trang trí khác, bằng kim loại cơ bản; khung ảnh, khung tranh hoặc các loại khung tương tự, bằng kim loại cơ bản; gương bằng kim loại cơ bản",
+          "vanTay": "ddce0ec2a360e2a7ae19389644fb80ae19bc6d3a71f40be896b0da7ab3d14209",
+          "lyDo": "Nhóm 83.06 là tượng nhỏ, khung ảnh trang trí bằng kim loại cơ bản; không phải dây đeo đồng hồ."
+        }
+      ],
+      "trich": "Dây đeo, quai đeo và vòng đeo đồng hồ cá nhân, và các bộ phận của chúng",
+      "nguon": "bieu:9113#1",
+      "vanTay": "5b3725d5511c59f16db38934b1241c639266b29fdebca7bc321b21056e15c192"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:911310",
+      "maSo": "911310",
+      "cap": 6,
+      "ten": "- Bằng kim loại quý hoặc kim loại dát phủ kim loại quý",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:911310 theo chuỗi điều kiện có định nghĩa luật hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9113:8101",
+        "hs:bieu:911310:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:911320",
+          "idCau": "bieu:911320#1",
+          "trich": "- Bằng kim loại cơ bản, đã hoặc chưa mạ vàng hoặc bạc"
+        },
+        {
+          "anhEm": "bieu:911390",
+          "idCau": "bieu:911310#1",
+          "trich": "- Bằng kim loại quý hoặc kim loại dát phủ kim loại quý"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:911310#1",
+          "trich": "- Bằng kim loại quý hoặc kim loại dát phủ kim loại quý"
+        },
+        {
+          "idCau": "bieu:9113#1",
+          "trich": "Dây đeo, quai đeo và vòng đeo đồng hồ cá nhân, và các bộ phận của chúng"
+        },
+        {
+          "idCau": "bieu:911320#1",
+          "trich": "- Bằng kim loại cơ bản, đã hoặc chưa mạ vàng hoặc bạc"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:911320",
+      "maSo": "911320",
+      "cap": 6,
+      "ten": "- Bằng kim loại cơ bản, đã hoặc chưa mạ vàng hoặc bạc",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:911320 theo chuỗi điều kiện có định nghĩa luật hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9113:8101",
+        "hs:bieu:911320:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:911310",
+          "idCau": "bieu:911310#1",
+          "trich": "- Bằng kim loại quý hoặc kim loại dát phủ kim loại quý"
+        },
+        {
+          "anhEm": "bieu:911390",
+          "idCau": "bieu:911320#1",
+          "trich": "- Bằng kim loại cơ bản, đã hoặc chưa mạ vàng hoặc bạc"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:911320#1",
+          "trich": "- Bằng kim loại cơ bản, đã hoặc chưa mạ vàng hoặc bạc"
+        },
+        {
+          "idCau": "bieu:9113#1",
+          "trich": "Dây đeo, quai đeo và vòng đeo đồng hồ cá nhân, và các bộ phận của chúng"
+        },
+        {
+          "idCau": "bieu:911310#1",
+          "trich": "- Bằng kim loại quý hoặc kim loại dát phủ kim loại quý"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:911390",
+      "maSo": "911390",
+      "cap": 6,
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:911390 theo chuỗi điều kiện có định nghĩa luật hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9113:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:911310",
+          "idCau": "bieu:911310#1",
+          "trich": "- Bằng kim loại quý hoặc kim loại dát phủ kim loại quý"
+        },
+        {
+          "anhEm": "bieu:911320",
+          "idCau": "bieu:911320#1",
+          "trich": "- Bằng kim loại cơ bản, đã hoặc chưa mạ vàng hoặc bạc"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:911390#1",
+          "trich": "- Loại khác"
+        },
+        {
+          "idCau": "bieu:9113#1",
+          "trich": "Dây đeo, quai đeo và vòng đeo đồng hồ cá nhân, và các bộ phận của chúng"
+        },
+        {
+          "idCau": "bieu:911310#1",
+          "trich": "- Bằng kim loại quý hoặc kim loại dát phủ kim loại quý"
+        },
+        {
+          "idCau": "bieu:911320#1",
+          "trich": "- Bằng kim loại cơ bản, đã hoặc chưa mạ vàng hoặc bạc"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:91131000",
+      "maSo": "91131000",
+      "cap": 8,
+      "ten": "- Bằng kim loại quý hoặc kim loại dát phủ kim loại quý",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:91131000 theo chuỗi điều kiện có định nghĩa luật hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9113:8101",
+        "hs:bieu:911310:8101",
+        "hs:bieu:91131000:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:911320",
+          "idCau": "bieu:911320#1",
+          "trich": "- Bằng kim loại cơ bản, đã hoặc chưa mạ vàng hoặc bạc"
+        },
+        {
+          "anhEm": "bieu:911390",
+          "idCau": "bieu:911310#1",
+          "trich": "- Bằng kim loại quý hoặc kim loại dát phủ kim loại quý"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:91131000#1",
+          "trich": "- Bằng kim loại quý hoặc kim loại dát phủ kim loại quý"
+        },
+        {
+          "idCau": "bieu:9113#1",
+          "trich": "Dây đeo, quai đeo và vòng đeo đồng hồ cá nhân, và các bộ phận của chúng"
+        },
+        {
+          "idCau": "bieu:911310#1",
+          "trich": "- Bằng kim loại quý hoặc kim loại dát phủ kim loại quý"
+        },
+        {
+          "idCau": "bieu:911320#1",
+          "trich": "- Bằng kim loại cơ bản, đã hoặc chưa mạ vàng hoặc bạc"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:91132000",
+      "maSo": "91132000",
+      "cap": 8,
+      "ten": "- Bằng kim loại cơ bản, đã hoặc chưa mạ vàng hoặc bạc",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:91132000 theo chuỗi điều kiện có định nghĩa luật hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9113:8101",
+        "hs:bieu:911320:8101",
+        "hs:bieu:91132000:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:911310",
+          "idCau": "bieu:911310#1",
+          "trich": "- Bằng kim loại quý hoặc kim loại dát phủ kim loại quý"
+        },
+        {
+          "anhEm": "bieu:911390",
+          "idCau": "bieu:911320#1",
+          "trich": "- Bằng kim loại cơ bản, đã hoặc chưa mạ vàng hoặc bạc"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:91132000#1",
+          "trich": "- Bằng kim loại cơ bản, đã hoặc chưa mạ vàng hoặc bạc"
+        },
+        {
+          "idCau": "bieu:9113#1",
+          "trich": "Dây đeo, quai đeo và vòng đeo đồng hồ cá nhân, và các bộ phận của chúng"
+        },
+        {
+          "idCau": "bieu:911320#1",
+          "trich": "- Bằng kim loại cơ bản, đã hoặc chưa mạ vàng hoặc bạc"
+        },
+        {
+          "idCau": "bieu:911310#1",
+          "trich": "- Bằng kim loại quý hoặc kim loại dát phủ kim loại quý"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:91139000",
+      "maSo": "91139000",
+      "cap": 8,
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:91139000 theo chuỗi điều kiện có định nghĩa luật hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9113:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:911310",
+          "idCau": "bieu:911310#1",
+          "trich": "- Bằng kim loại quý hoặc kim loại dát phủ kim loại quý"
+        },
+        {
+          "anhEm": "bieu:911320",
+          "idCau": "bieu:911320#1",
+          "trich": "- Bằng kim loại cơ bản, đã hoặc chưa mạ vàng hoặc bạc"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:91139000#1",
+          "trich": "- Loại khác"
+        },
+        {
+          "idCau": "bieu:9113#1",
+          "trich": "Dây đeo, quai đeo và vòng đeo đồng hồ cá nhân, và các bộ phận của chúng"
+        },
+        {
+          "idCau": "bieu:911310#1",
+          "trich": "- Bằng kim loại quý hoặc kim loại dát phủ kim loại quý"
+        },
+        {
+          "idCau": "bieu:911320#1",
+          "trich": "- Bằng kim loại cơ bản, đã hoặc chưa mạ vàng hoặc bạc"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": [
+    {
+      "id": "dmh:9113:1",
+      "nut": "bieu:9113",
+      "cauHoi": "Dây đeo đồng hồ thông minh (smartwatch) nhập rời (cao su, thép, da) có tiếp tục vào 91.13 hay sang Chương 39/73/85? Và dây bằng hai vật liệu (da kết hợp khóa/khớp kim loại cơ bản hoặc kim loại quý) áp dụng phân nhóm 9113 theo tiêu chí nào?",
+      "cachHieu": [
+        "Dây đeo giữ đồng hồ cá nhân trên cổ tay nhập rời bằng vật liệu bất kỳ thuộc 91.13; nhưng khóa/khóa bấm rời bằng kim loại quý thuộc 71.15 hoặc kim loại cơ bản thuộc 83.08 (bị loại khỏi 91.13 theo Chú giải chi tiết 91.13).",
+        "Với dây đồng hồ nhiều vật liệu (như da có chốt kim loại, kim loại cơ bản bọc da hoặc xen mắt vàng), phân nhóm 9113.10/20/90 xác định theo vật liệu cấu thành tạo ra đặc tính cơ bản theo Quy tắc 3(b) kết hợp Quy tắc 6."
+      ],
+      "canCu": [
+        {
+          "idCau": "nhom:9113:ct:2#1",
+          "trich": "Dây đeo, quai đeo và vòng đeo đồng hồ cá nhân có thể được làm bằng mọi chất liệu, ví dụ, kim loại cơ bản, kim loại quý, da, plastic hay vật liệu dệt. ",
+          "vanTay": "7050c6b065321ea89233cefe75195dc5201b01d04291ba10fafb38633884a9e3"
+        },
+        {
+          "idCau": "nhom:9113:ct:6#1",
+          "trich": "(b) Khoá và khoá bấm bằng kim loại quý hay kim loại dát phủ kim loại quý (nhóm 71.15) hoặc bằng kim loại cơ bản (nhóm 83.08).",
+          "vanTay": "4cad2308deb77917085586dc57e5ce3ba4b8fff82ac31594c9f1c939228776d4"
+        },
+        {
+          "idCau": "gir:3:b#1",
+          "trich": "(b) Những hàng hóa hỗn hợp bao gồm nhiều nguyên liệu khác nhau hoặc những hàng hóa được làm từ nhiều bộ phận cấu thành khác nhau, và những hàng hóa ở dạng bộ để bán lẻ, nếu không phân loại được theo Quy tắc 3(a), thì phân loại theo nguyên liệu hoặc bộ phận cấu thành tạo ra đặc tính cơ bản của chúng, trong chừng mực tiêu chí này được áp dụng.",
+          "vanTay": "ca22c385dd6be6d7b7baa69aa97e55f44a07e7bbee2afdbce19fac869ef4c2a7"
+        }
+      ]
+    }
+  ]
+}

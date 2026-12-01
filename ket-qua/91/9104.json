@@ -1,0 +1,272 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "9104",
+    "nut": "bieu:9104",
+    "chuong": "91",
+    "ten": "Đồng hồ thời gian lắp trên bàn điều khiển phương tiện và các loại đồng hồ thời gian tương tự dùng cho xe cộ, phương tiện bay, tàu vũ trụ hoặc tàu thủy",
+    "nguoiDoc": "gemini-4-hydrogen-max",
+    "vanTayGoi": "4c883602e4b5fd13a0bf67e4068fd687d8017620f5687fbee8bcc51c6bea7421",
+    "canCu": [
+      {
+        "idCau": "bieu:9104#1",
+        "trich": "Đồng hồ thời gian lắp trên bàn điều khiển phương tiện và các loại đồng hồ thời gian tương tự dùng cho xe cộ, phương tiện bay, tàu vũ trụ hoặc tàu thủy",
+        "vanTay": "b9005e5e4cf9384f04b8c2ca2d070a2aee4e495ffa3c9a031afe58510e4b36d8"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Đồng hồ thời gian hoàn chỉnh gồm vỏ và máy, chế tạo đặc biệt để lắp trên bàn điều khiển của xe cộ, phương tiện bay, tàu vũ trụ hoặc tàu thủy.",
+        "canCu": [
+          {
+            "idCau": "bieu:9104#1",
+            "trich": "Đồng hồ thời gian lắp trên bàn điều khiển phương tiện và các loại đồng hồ thời gian tương tự dùng cho xe cộ, phương tiện bay, tàu vũ trụ hoặc tàu thủy",
+            "vanTay": "b9005e5e4cf9384f04b8c2ca2d070a2aee4e495ffa3c9a031afe58510e4b36d8"
+          },
+          {
+            "idCau": "nhom:9104:ct:1#1",
+            "trich": "Nhóm này bao gồm tất cả các loại đồng hồ thời gian, hoàn chỉnh với vỏ và máy, được đặc biệt chế tạo để lắp trên bàn điều khiển phương tiện, vô lăng, gương chiếu hậu, v.v... của xe cộ (xe có động cơ, xe đạp có động cơ, v.v...) máy bay, tàu vũ trụ hay tàu thủy, bất kể chủng loại và độ dày của máy như thế nào. ",
+            "vanTay": "1deb546adfa2430f165d2ad9cb9372c726cb394d53e689ab3562c0f2697e552d"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Bộ phận trình bày riêng (máy đồng hồ 91.08/91.10, vỏ 91.12, bộ phận 91.14)",
+        "dich": "bieu:9112",
+        "canCu": [
+          {
+            "idCau": "nhom:9104:ct:3#1",
+            "trich": "Nhóm này không bao gồm những loại sau khi chúng được trình bày riêng biệt: máy (nhóm 91.08 hay 91.10), vỏ đồng hồ thời gian (nhóm 91.12) và các bộ phận của máy (thường thuộc nhóm 91.10 hay 91.14).",
+            "vanTay": "d1cc5bdd4b516e9c6cdb0c9186933cc3f6a4849a6c9409816aaf1813a8e2e7fb"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "bieu:9103",
+        "tenNhom": "Đồng hồ thời gian có lắp máy đồng hồ cá nhân, trừ các loại đồng hồ thời gian thuộc nhóm 91.04",
+        "phanRanh": "Đồng hồ thời gian chế tạo đặc biệt để lắp trên bàn điều khiển phương tiện (xe cộ, phương tiện bay, tàu vũ trụ, tàu thủy) thuộc nhóm 91.04 bất kể máy đồng hồ bên trong có kích thước của máy đồng hồ cá nhân hay không.",
+        "canCu": [
+          {
+            "idCau": "bieu:9104#1",
+            "trich": "Đồng hồ thời gian lắp trên bàn điều khiển phương tiện và các loại đồng hồ thời gian tương tự dùng cho xe cộ, phương tiện bay, tàu vũ trụ hoặc tàu thủy",
+            "vanTay": "b9005e5e4cf9384f04b8c2ca2d070a2aee4e495ffa3c9a031afe58510e4b36d8"
+          },
+          {
+            "idCau": "nhom:9103:ct:3#2",
+            "trich": "những loại này được phân loại vào nhóm 91.04 bất kể chủng loại hay độ dày của máy.",
+            "vanTay": "c6853a903ae22e61a658c09ae9347b1956982724b956cdf6fe989d7205df91ff"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [],
+    "trucPhanNhom": [
+      {
+        "truc": "Phương tiện sử dụng",
+        "giaTri": [
+          "9104.00.10 (dùng cho xe cộ)",
+          "9104.00.90 (loại khác: phương tiện bay, tàu vũ trụ, tàu thủy)"
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:9104:8101",
+      "nut": "bieu:9104",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiSanPham9104",
+      "tap": [
+        "đồng hồ thời gian hoàn chỉnh lắp trên bàn điều khiển phương tiện hoặc tương tự dùng cho xe cộ, phương tiện bay, tàu vũ trụ, tàu thủy"
+      ],
+      "daTri": false,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9104:ct:1#1",
+      "moNguonVanTay": "1deb546adfa2430f165d2ad9cb9372c726cb394d53e689ab3562c0f2697e552d",
+      "cauHoi": "Sản phẩm có phải đồng hồ thời gian hoàn chỉnh chế tạo đặc biệt để lắp trên bàn điều khiển xe cộ, máy bay, tàu vũ trụ hoặc tàu thủy không?",
+      "trich": "Đồng hồ thời gian lắp trên bàn điều khiển phương tiện và các loại đồng hồ thời gian tương tự dùng cho xe cộ, phương tiện bay, tàu vũ trụ hoặc tàu thủy",
+      "nguon": "bieu:9104#1",
+      "vanTay": "b9005e5e4cf9384f04b8c2ca2d070a2aee4e495ffa3c9a031afe58510e4b36d8"
+    },
+    {
+      "id": "hs:bieu:910400:8101",
+      "nut": "bieu:910400",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiSanPham910400",
+      "tap": [
+        "đồng hồ thời gian lắp trên bàn điều khiển phương tiện"
+      ],
+      "daTri": false,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9104:ct:1#1",
+      "moNguonVanTay": "1deb546adfa2430f165d2ad9cb9372c726cb394d53e689ab3562c0f2697e552d",
+      "cauHoi": "Sản phẩm có phải đồng hồ thời gian hoàn chỉnh dùng để lắp trên bàn điều khiển phương tiện vận tải không?",
+      "trich": "Đồng hồ thời gian lắp trên bàn điều khiển phương tiện và các loại đồng hồ thời gian tương tự dùng cho xe cộ, phương tiện bay, tàu vũ trụ hoặc tàu thủy",
+      "nguon": "bieu:910400#1",
+      "vanTay": "b9005e5e4cf9384f04b8c2ca2d070a2aee4e495ffa3c9a031afe58510e4b36d8"
+    },
+    {
+      "id": "hs:bieu:91040010:8101",
+      "nut": "bieu:91040010",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Đồng hồ lắp trên bàn điều khiển này có dùng cho xe cộ (xe cơ giới đường bộ, xe cộ Chương 87) chứ không phải phương tiện bay, tàu vũ trụ hay tàu thủy không?",
+      "trich": "- Dùng cho xe cộ",
+      "nguon": "bieu:91040010#1",
+      "vanTay": "4f8ceb10b290c472454127e5eb42138aa6c485007c2dbe1fb189a3ed0c37900e"
+    },
+    {
+      "id": "hs:bieu:910400:8150",
+      "nut": "bieu:910400",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:91040010",
+        "bieu:91040090"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác",
+      "nguon": "bieu:91040090#1",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:9104:8199",
+      "nut": "bieu:9104",
+      "loai": "CANH_TRANH",
+      "nhomCanhTranh": [
+        "bieu:9103"
+      ],
+      "phepThu": [
+        {
+          "nguon": "nhom:9103:ct:3#2",
+          "trich": "những loại này được phân loại vào nhóm 91.04 bất kể chủng loại hay độ dày của máy.",
+          "vanTay": "c6853a903ae22e61a658c09ae9347b1956982724b956cdf6fe989d7205df91ff",
+          "nhom": "bieu:9103"
+        }
+      ],
+      "trich": "Đồng hồ thời gian lắp trên bàn điều khiển phương tiện và các loại đồng hồ thời gian tương tự dùng cho xe cộ, phương tiện bay, tàu vũ trụ hoặc tàu thủy",
+      "nguon": "bieu:9104#1",
+      "vanTay": "b9005e5e4cf9384f04b8c2ca2d070a2aee4e495ffa3c9a031afe58510e4b36d8"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:910400",
+      "maSo": "910400",
+      "cap": 6,
+      "ten": "Đồng hồ thời gian lắp trên bàn điều khiển phương tiện và các loại đồng hồ thời gian tương tự dùng cho xe cộ, phương tiện bay, tàu vũ trụ hoặc tàu thủy",
+      "laLoaiKhac": false,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "CAN_DU_KIEN_KHACH",
+      "lyDo": "Chưa tự chốt bieu:910400 (CAN_DU_KIEN_KHACH): Sản phẩm có phải đồng hồ thời gian hoàn chỉnh dùng để lắp trên bàn điều khiển phương tiện vận tải không?",
+      "cauHoi": "Sản phẩm có phải đồng hồ thời gian hoàn chỉnh dùng để lắp trên bàn điều khiển phương tiện vận tải không?",
+      "dieuKienIds": [
+        "hs:bieu:9104:8101",
+        "hs:bieu:910400:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:910400#1",
+          "trich": "Đồng hồ thời gian lắp trên bàn điều khiển phương tiện và các loại đồng hồ thời gian tương tự dùng cho xe cộ, phương tiện bay, tàu vũ trụ hoặc tàu thủy"
+        },
+        {
+          "idCau": "bieu:9104#1",
+          "trich": "Đồng hồ thời gian lắp trên bàn điều khiển phương tiện và các loại đồng hồ thời gian tương tự dùng cho xe cộ, phương tiện bay, tàu vũ trụ hoặc tàu thủy"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:91040010",
+      "maSo": "91040010",
+      "cap": 8,
+      "ten": "- Dùng cho xe cộ",
+      "laLoaiKhac": false,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "CAN_DU_KIEN_KHACH",
+      "lyDo": "Chưa tự chốt bieu:91040010 (CAN_DU_KIEN_KHACH): Sản phẩm có phải đồng hồ thời gian hoàn chỉnh dùng để lắp trên bàn điều khiển phương tiện vận tải không? Đồng hồ lắp trên bàn điều khiển này có dùng cho xe cộ (xe cơ giới đường bộ, xe cộ Chương 87) chứ không phải phương tiện bay, tàu vũ trụ hay tàu thủy không?",
+      "cauHoi": "Sản phẩm có phải đồng hồ thời gian hoàn chỉnh dùng để lắp trên bàn điều khiển phương tiện vận tải không? Đồng hồ lắp trên bàn điều khiển này có dùng cho xe cộ (xe cơ giới đường bộ, xe cộ Chương 87) chứ không phải phương tiện bay, tàu vũ trụ hay tàu thủy không?",
+      "dieuKienIds": [
+        "hs:bieu:9104:8101",
+        "hs:bieu:910400:8101",
+        "hs:bieu:91040010:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:91040090",
+          "idCau": "bieu:91040010#1",
+          "trich": "- Dùng cho xe cộ"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:91040010#1",
+          "trich": "- Dùng cho xe cộ"
+        },
+        {
+          "idCau": "bieu:9104#1",
+          "trich": "Đồng hồ thời gian lắp trên bàn điều khiển phương tiện và các loại đồng hồ thời gian tương tự dùng cho xe cộ, phương tiện bay, tàu vũ trụ hoặc tàu thủy"
+        },
+        {
+          "idCau": "bieu:910400#1",
+          "trich": "Đồng hồ thời gian lắp trên bàn điều khiển phương tiện và các loại đồng hồ thời gian tương tự dùng cho xe cộ, phương tiện bay, tàu vũ trụ hoặc tàu thủy"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:91040090",
+      "maSo": "91040090",
+      "cap": 8,
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "CAN_DU_KIEN_KHACH",
+      "lyDo": "Chưa tự chốt bieu:91040090 (CAN_DU_KIEN_KHACH): Sản phẩm có phải đồng hồ thời gian hoàn chỉnh dùng để lắp trên bàn điều khiển phương tiện vận tải không? Đồng hồ lắp trên bàn điều khiển này có dùng cho xe cộ (xe cơ giới đường bộ, xe cộ Chương 87) chứ không phải phương tiện bay, tàu vũ trụ hay tàu thủy không?",
+      "cauHoi": "Sản phẩm có phải đồng hồ thời gian hoàn chỉnh dùng để lắp trên bàn điều khiển phương tiện vận tải không? Đồng hồ lắp trên bàn điều khiển này có dùng cho xe cộ (xe cơ giới đường bộ, xe cộ Chương 87) chứ không phải phương tiện bay, tàu vũ trụ hay tàu thủy không?",
+      "dieuKienIds": [
+        "hs:bieu:9104:8101",
+        "hs:bieu:910400:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:91040010",
+          "idCau": "bieu:91040010#1",
+          "trich": "- Dùng cho xe cộ"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:91040090#1",
+          "trich": "- Loại khác"
+        },
+        {
+          "idCau": "bieu:9104#1",
+          "trich": "Đồng hồ thời gian lắp trên bàn điều khiển phương tiện và các loại đồng hồ thời gian tương tự dùng cho xe cộ, phương tiện bay, tàu vũ trụ hoặc tàu thủy"
+        },
+        {
+          "idCau": "bieu:910400#1",
+          "trich": "Đồng hồ thời gian lắp trên bàn điều khiển phương tiện và các loại đồng hồ thời gian tương tự dùng cho xe cộ, phương tiện bay, tàu vũ trụ hoặc tàu thủy"
+        },
+        {
+          "idCau": "bieu:91040010#1",
+          "trich": "- Dùng cho xe cộ"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

@@ -1,0 +1,378 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "9109",
+    "nut": "bieu:9109",
+    "chuong": "91",
+    "ten": "Máy đồng hồ thời gian, hoàn chỉnh và đã lắp ráp",
+    "nguoiDoc": "gemini-4-hydrogen-max",
+    "vanTayGoi": "b16a7de014d0fcc1388105a49af1184fd86e2d299e3217ae2db23376e583e614",
+    "canCu": [
+      {
+        "idCau": "bieu:9109#1",
+        "trich": "Máy đồng hồ thời gian, hoàn chỉnh và đã lắp ráp",
+        "vanTay": "de8997a7fe99a4c9fae02e4cf3a2baa78ea6a9c23b9b59081d677de86c264d65"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Máy đồng hồ thời gian hoàn chỉnh đã lắp ráp sẵn sàng sử dụng, không thỏa định nghĩa máy đồng hồ cá nhân của nhóm 91.08 theo Chú giải 3 Chương 91.",
+        "canCu": [
+          {
+            "idCau": "bieu:9109#1",
+            "trich": "Máy đồng hồ thời gian, hoàn chỉnh và đã lắp ráp",
+            "vanTay": "de8997a7fe99a4c9fae02e4cf3a2baa78ea6a9c23b9b59081d677de86c264d65"
+          },
+          {
+            "idCau": "nhom:9109:ct:1#1",
+            "trich": "Nhóm này bao gồm các loại máy đồng hồ thời gian đã lắp ráp, có thể nói là hoàn chỉnh và sẵn sàng sử dụng; ",
+            "vanTay": "6ea066ac9119f17c85392a8c3ec83cec4515ca1b73f907deadae91d6739d7a74"
+          },
+          {
+            "idCau": "nhom:9109:ct:5#1",
+            "trich": "(b) Máy đồng hồ cá nhân theo định nghĩa ở Chú giải 3 của Chương (xem Chú giải chi tiết nhóm 91.08).",
+            "vanTay": "59170536305ee19e29216a1811215322f019d062e84a9e78e658ed78879457f0"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Mô tơ dây cót/đối trọng không lắp và không phù hợp lắp bộ điều tốc (nhóm 84.12)",
+        "dich": "bieu:8412",
+        "canCu": [
+          {
+            "idCau": "nhom:9109:ct:4#1",
+            "trich": "(a) Mô tơ chạy bằng dây cót hoặc đối trọng, v.v., không được lắp, cũng không phù hợp để lắp bộ phận điều tốc, thuộc nhóm 84.12 (ví dụ những mô tơ sử dụng trong hộp âm nhạc).",
+            "vanTay": "a0fbc2182ca8aa3fad42cb8ffefe1ab27c73922e14dfc701e5e17a075acde3f1"
+          }
+        ]
+      },
+      {
+        "moTa": "Máy đồng hồ cá nhân theo Chú giải 3 Chương 91 (nhóm 91.08)",
+        "dich": "bieu:9108",
+        "canCu": [
+          {
+            "idCau": "nhom:9109:ct:5#1",
+            "trich": "(b) Máy đồng hồ cá nhân theo định nghĩa ở Chú giải 3 của Chương (xem Chú giải chi tiết nhóm 91.08).",
+            "vanTay": "59170536305ee19e29216a1811215322f019d062e84a9e78e658ed78879457f0"
+          }
+        ]
+      },
+      {
+        "moTa": "Động cơ đồng bộ hoặc nam châm điện để riêng chưa kết hợp chi tiết mặt số/chỉ báo giờ",
+        "dich": "bieu:8501",
+        "canCu": [
+          {
+            "idCau": "nhom:9109:ct:7#2",
+            "trich": "Nếu để riêng, động cơ đồng bộ và động cơ nam châm điện được phân loại theo nhóm thích hợp với chúng, dù chúng có được gắn bánh răng giảm tốc điều chỉnh tốc độ của trục hay không.",
+            "vanTay": "971790d09399d6e487f6f97a80f55b978a42117e9288f9ff95f11713bb0b5550"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "bieu:9110",
+        "tenNhom": "Máy đồng hồ thời gian hoặc đồng hồ cá nhân đủ bộ, chưa lắp ráp hoặc đã lắp ráp từng phần (cụm máy); máy đồng hồ thời gian hoặc máy đồng hồ cá nhân chưa đủ bộ, đã lắp ráp; máy đồng hồ thời gian hoặc máy đồng hồ cá nhân chưa đủ bộ, chưa lắp ráp",
+        "phanRanh": "Nhóm 91.09 là máy đồng hồ thời gian hoàn chỉnh đã lắp ráp sẵn sàng sử dụng; máy đồng hồ chưa đủ bộ (dù đã lắp ráp) hoặc chưa lắp ráp (kể cả cụm máy đủ bộ chưa lắp ráp) thuộc 91.10.",
+        "canCu": [
+          {
+            "idCau": "nhom:9109:ct:1#1",
+            "trich": "Nhóm này bao gồm các loại máy đồng hồ thời gian đã lắp ráp, có thể nói là hoàn chỉnh và sẵn sàng sử dụng; ",
+            "vanTay": "6ea066ac9119f17c85392a8c3ec83cec4515ca1b73f907deadae91d6739d7a74"
+          },
+          {
+            "idCau": "bieu:9110#1",
+            "trich": "Máy đồng hồ thời gian hoặc đồng hồ cá nhân đủ bộ, chưa lắp ráp hoặc đã lắp ráp từng phần (cụm máy); máy đồng hồ thời gian hoặc máy đồng hồ cá nhân chưa đủ bộ, đã lắp ráp; máy đồng hồ thời gian hoặc máy đồng hồ cá nhân chưa đủ bộ, chưa lắp ráp",
+            "vanTay": "79952a3f118f2bbd329eebf60cc716a9dfb3ecf3157fc0008c908e3a519cce5f"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:9108",
+        "tenNhom": "Máy đồng hồ cá nhân, hoàn chỉnh và đã lắp ráp",
+        "phanRanh": "Máy đồng hồ có dày ≤ 12 mm và rộng/dài/đường kính ≤ 50 mm có mặt hiển thị hoặc hệ thống mặt hiển thị cơ học thuộc 91.08; vượt kích thước trên hoặc không thỏa Chú giải 3 thuộc 91.09.",
+        "canCu": [
+          {
+            "idCau": "nhom:9109:ct:5#1",
+            "trich": "(b) Máy đồng hồ cá nhân theo định nghĩa ở Chú giải 3 của Chương (xem Chú giải chi tiết nhóm 91.08).",
+            "vanTay": "59170536305ee19e29216a1811215322f019d062e84a9e78e658ed78879457f0"
+          },
+          {
+            "idCau": "chuong:91:cg:3#2",
+            "trich": "Máy đồng hồ cá nhân như vậy có chiều dày không quá 12 mm và chiều rộng, chiều dài hoặc đường kính không quá 50 mm.",
+            "vanTay": "28130dad3f791c602b1e892884620632cf87d395380a52219f2eeea6520fc7ef"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [
+      {
+        "nhom": "bieu:8512",
+        "tenNhom": "Thiết bị chiếu sáng hoặc thiết bị tín hiệu hoạt động bằng điện (trừ loại thuộc nhóm 85.39), gạt nước, gạt và chống tạo sương và tuyết trên kính chắn, loại dùng cho xe đạp hoặc xe có động cơ",
+        "lyDo": "Nhóm 85.12 là thiết bị chiếu sáng/tín hiệu điện cho xe cộ; không phải máy đồng hồ thời gian.",
+        "canCu": [
+          {
+            "idCau": "bieu:8512#1",
+            "trich": "Thiết bị chiếu sáng hoặc thiết bị tín hiệu hoạt động bằng điện (trừ loại thuộc nhóm 85.39), gạt nước, gạt và chống tạo sương và tuyết trên kính chắn, loại dùng cho xe đạp hoặc xe có động cơ",
+            "vanTay": "4043e9674b1aee42a862acf6384b30a46b9b2545d7c77d3b9e134b078b5c2e7b"
+          }
+        ]
+      }
+    ],
+    "trucPhanNhom": [
+      {
+        "truc": "Nguồn năng lượng",
+        "giaTri": [
+          "9109.10 (hoạt động bằng điện)",
+          "9109.90 (loại khác)"
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:9109:8101",
+      "nut": "bieu:9109",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiSanPham9109",
+      "tap": [
+        "máy đồng hồ thời gian hoàn chỉnh và đã lắp ráp (không thỏa định nghĩa máy đồng hồ cá nhân của 91.08)"
+      ],
+      "daTri": false,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "nhom:9109:ct:5#1",
+      "moNguonVanTay": "59170536305ee19e29216a1811215322f019d062e84a9e78e658ed78879457f0",
+      "cauHoi": "Sản phẩm có phải là máy đồng hồ thời gian hoàn chỉnh và đã lắp ráp (không thỏa Chú giải 3 Chương 91: dày > 12 mm hoặc rộng/dài/đường kính > 50 mm, hoặc không thỏa định nghĩa máy đồng hồ cá nhân) không?",
+      "trich": "Máy đồng hồ thời gian, hoàn chỉnh và đã lắp ráp",
+      "nguon": "bieu:9109#1",
+      "vanTay": "de8997a7fe99a4c9fae02e4cf3a2baa78ea6a9c23b9b59081d677de86c264d65"
+    },
+    {
+      "id": "hs:bieu:910910:8101",
+      "nut": "bieu:910910",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9109:ct:6#3",
+      "moNguonVanTay": "613480b06cdb07e68a1dff4e2ca7651b2c35b3ed65f5bd6bee965770e0eba940",
+      "cauHoi": "Máy đồng hồ thời gian hoàn chỉnh này có hoạt động bằng điện không?",
+      "trich": "- Hoạt động bằng điện",
+      "nguon": "bieu:910910#1",
+      "vanTay": "7b2d7ee1fb591bb6d3fb6180782749e37cab8cb9a34abc0744f8f064ff5abf4e"
+    },
+    {
+      "id": "hs:bieu:91091000:8101",
+      "nut": "bieu:91091000",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9109:ct:6#3",
+      "moNguonVanTay": "613480b06cdb07e68a1dff4e2ca7651b2c35b3ed65f5bd6bee965770e0eba940",
+      "cauHoi": "Máy đồng hồ thời gian hoàn chỉnh này có hoạt động bằng điện không?",
+      "trich": "- Hoạt động bằng điện",
+      "nguon": "bieu:91091000#1",
+      "vanTay": "7b2d7ee1fb591bb6d3fb6180782749e37cab8cb9a34abc0744f8f064ff5abf4e"
+    },
+    {
+      "id": "hs:bieu:9109:8150",
+      "nut": "bieu:9109",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:910910",
+        "bieu:910990"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác",
+      "nguon": "bieu:910990#1",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:9109:8199",
+      "nut": "bieu:9109",
+      "loai": "CANH_TRANH",
+      "nhomCanhTranh": [
+        "bieu:9110",
+        "bieu:9108"
+      ],
+      "phepThu": [
+        {
+          "nguon": "nhom:9109:ct:1#1",
+          "trich": "Nhóm này bao gồm các loại máy đồng hồ thời gian đã lắp ráp, có thể nói là hoàn chỉnh và sẵn sàng sử dụng; ",
+          "vanTay": "6ea066ac9119f17c85392a8c3ec83cec4515ca1b73f907deadae91d6739d7a74",
+          "nhom": "bieu:9110"
+        },
+        {
+          "nguon": "nhom:9109:ct:5#1",
+          "trich": "(b) Máy đồng hồ cá nhân theo định nghĩa ở Chú giải 3 của Chương (xem Chú giải chi tiết nhóm 91.08).",
+          "vanTay": "59170536305ee19e29216a1811215322f019d062e84a9e78e658ed78879457f0",
+          "nhom": "bieu:9108"
+        }
+      ],
+      "khongCanhTranh": [
+        {
+          "nhom": "bieu:8512",
+          "nguon": "bieu:8512#1",
+          "trich": "Thiết bị chiếu sáng hoặc thiết bị tín hiệu hoạt động bằng điện (trừ loại thuộc nhóm 85.39), gạt nước, gạt và chống tạo sương và tuyết trên kính chắn, loại dùng cho xe đạp hoặc xe có động cơ",
+          "vanTay": "4043e9674b1aee42a862acf6384b30a46b9b2545d7c77d3b9e134b078b5c2e7b",
+          "lyDo": "Nhóm 85.12 là thiết bị chiếu sáng/tín hiệu điện cho xe cộ; không phải máy đồng hồ thời gian."
+        }
+      ],
+      "trich": "Máy đồng hồ thời gian, hoàn chỉnh và đã lắp ráp",
+      "nguon": "bieu:9109#1",
+      "vanTay": "de8997a7fe99a4c9fae02e4cf3a2baa78ea6a9c23b9b59081d677de86c264d65"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:910910",
+      "maSo": "910910",
+      "cap": 6,
+      "ten": "- Hoạt động bằng điện",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:910910 theo chuỗi điều kiện có định nghĩa luật hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9109:8101",
+        "hs:bieu:910910:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:910990",
+          "idCau": "bieu:910910#1",
+          "trich": "- Hoạt động bằng điện"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:910910#1",
+          "trich": "- Hoạt động bằng điện"
+        },
+        {
+          "idCau": "bieu:9109#1",
+          "trich": "Máy đồng hồ thời gian, hoàn chỉnh và đã lắp ráp"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:910990",
+      "maSo": "910990",
+      "cap": 6,
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:910990 theo chuỗi điều kiện có định nghĩa luật hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9109:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:910910",
+          "idCau": "bieu:910910#1",
+          "trich": "- Hoạt động bằng điện"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:910990#1",
+          "trich": "- Loại khác"
+        },
+        {
+          "idCau": "bieu:9109#1",
+          "trich": "Máy đồng hồ thời gian, hoàn chỉnh và đã lắp ráp"
+        },
+        {
+          "idCau": "bieu:910910#1",
+          "trich": "- Hoạt động bằng điện"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:91091000",
+      "maSo": "91091000",
+      "cap": 8,
+      "ten": "- Hoạt động bằng điện",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:91091000 theo chuỗi điều kiện có định nghĩa luật hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9109:8101",
+        "hs:bieu:910910:8101",
+        "hs:bieu:91091000:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:910990",
+          "idCau": "bieu:910910#1",
+          "trich": "- Hoạt động bằng điện"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:91091000#1",
+          "trich": "- Hoạt động bằng điện"
+        },
+        {
+          "idCau": "bieu:9109#1",
+          "trich": "Máy đồng hồ thời gian, hoàn chỉnh và đã lắp ráp"
+        },
+        {
+          "idCau": "bieu:910910#1",
+          "trich": "- Hoạt động bằng điện"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:91099000",
+      "maSo": "91099000",
+      "cap": 8,
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:91099000 theo chuỗi điều kiện có định nghĩa luật hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9109:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:910910",
+          "idCau": "bieu:910910#1",
+          "trich": "- Hoạt động bằng điện"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:91099000#1",
+          "trich": "- Loại khác"
+        },
+        {
+          "idCau": "bieu:9109#1",
+          "trich": "Máy đồng hồ thời gian, hoàn chỉnh và đã lắp ráp"
+        },
+        {
+          "idCau": "bieu:910910#1",
+          "trich": "- Hoạt động bằng điện"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

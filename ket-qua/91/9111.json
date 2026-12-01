@@ -1,0 +1,1008 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "9111",
+    "nut": "bieu:9111",
+    "chuong": "91",
+    "ten": "Vỏ đồng hồ cá nhân và các bộ phận của nó",
+    "nguoiDoc": "gemini-4-hydrogen-max",
+    "vanTayGoi": "77a7922e40a181014fba3e9a9ddfc0ca09e2078f3986121a7f42f83bbe6d99da",
+    "canCu": [
+      {
+        "idCau": "bieu:9111#1",
+        "trich": "Vỏ đồng hồ cá nhân và các bộ phận của nó",
+        "vanTay": "a18fef073c2095580875ff7bdc2da683011cd233716cb32a2e86889f6c6c7744"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Vỏ đồng hồ cá nhân thuộc nhóm 91.01/91.02 (có hay không có mặt kính, hoàn chỉnh hay chưa hoàn chỉnh) và các bộ phận đặc thù của vỏ (thân vỏ, đáy, nắp trong, vòng đệm, vấu/tai vỏ).",
+        "canCu": [
+          {
+            "idCau": "bieu:9111#1",
+            "trich": "Vỏ đồng hồ cá nhân và các bộ phận của nó",
+            "vanTay": "a18fef073c2095580875ff7bdc2da683011cd233716cb32a2e86889f6c6c7744"
+          },
+          {
+            "idCau": "nhom:9111:ct:2#1",
+            "trich": "(A) Vỏ đồng hồ cá nhân thuộc nhóm 91.01 hoặc 91.02 (đồng hồ bỏ túi, đồng hồ đeo tay, đồng hồ tính giờ, v.v.), có hay không có mặt kính, được trình bày không có máy đồng hồ.",
+            "vanTay": "4f7fe94f9e6e9124ac27d9ca3ae0f7fc2362c1042bdc8a1762103751f96bc6a3"
+          },
+          {
+            "idCau": "nhom:9111:ct:3#1",
+            "trich": "(B) Bộ phận của các loại vỏ này bao gồm:",
+            "vanTay": "e31dfb9fde7c9b08907ae46fdf0b398d8b843d1d85e9381090acac58eddcba5b"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Vỏ bảo vệ đơn giản đồng hồ cá nhân không có mặt kính",
+        "dich": "chuong:39",
+        "canCu": [
+          {
+            "idCau": "nhom:9111:ct:13#1",
+            "trich": "(a) Vỏ bảo vệ đơn giản đồng hồ cá nhân, không bao gồm mặt kính đồng hồ cá nhân; ",
+            "vanTay": "c24fe54f530e48e230752659a0c9d52b566ec78dad4bffe3cb99542bed308030"
+          }
+        ]
+      },
+      {
+        "moTa": "Bộ phận có công dụng chung (bao gồm lò xo vỏ đồng hồ) bằng kim loại cơ bản (Phần XV)",
+        "dich": "phan:XV",
+        "canCu": [
+          {
+            "idCau": "nhom:9111:ct:14#1",
+            "trich": "(b) Bộ phận có công dụng chung đã định trong Chú giải 2 của Phần XV (bao gồm cả lò xo của vỏ đồng hồ đeo tay), làm bằng kim loại cơ bản (Phần XV) và các mặt tương tự làm bằng plastic (Chương 39).",
+            "vanTay": "22b077b7244faa136cf7b25b7108d2864339f5d42edf5870b8af5655adcbce2e"
+          }
+        ]
+      },
+      {
+        "moTa": "Vỏ đồng hồ thời gian và bộ phận của chúng (nhóm 91.12)",
+        "dich": "bieu:9112",
+        "canCu": [
+          {
+            "idCau": "nhom:9111:ct:15#1",
+            "trich": "(c) Vỏ đồng hồ thời gian và các loại tương tự dùng cho các mặt hàng khác của Chương này, và các bộ phận của chúng (nhóm 91.12)",
+            "vanTay": "c8a585271cd03039c2c62387e927fc040308b864ef0ba3e209eb24fc72b5e39a"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "bieu:9101",
+        "tenNhom": "Đồng hồ đeo tay, đồng hồ bỏ túi và các loại đồng hồ cá nhân khác, kể cả đồng hồ bấm giờ, với vỏ làm bằng kim loại quý hoặc kim loại dát phủ kim loại quý",
+        "phanRanh": "Vỏ đồng hồ cá nhân trình bày riêng thuộc 91.11; nếu đã gắn máy đồng hồ thành đồng hồ cá nhân hoàn chỉnh (vỏ kim loại quý/dát phủ) thì thuộc 91.01.",
+        "canCu": [
+          {
+            "idCau": "nhom:9111:ct:2#1",
+            "trich": "(A) Vỏ đồng hồ cá nhân thuộc nhóm 91.01 hoặc 91.02 (đồng hồ bỏ túi, đồng hồ đeo tay, đồng hồ tính giờ, v.v.), có hay không có mặt kính, được trình bày không có máy đồng hồ.",
+            "vanTay": "4f7fe94f9e6e9124ac27d9ca3ae0f7fc2362c1042bdc8a1762103751f96bc6a3"
+          },
+          {
+            "idCau": "nhom:9102:ct:10#1",
+            "trich": "Nhóm này không bao gồm những thứ sau khi chúng được trình bày riêng lẻ: vỏ đồng hồ cá nhân và các bộ phận của nó (nhóm 91.11), máy đồng hồ cá nhân (nhóm 91.08 hay 91.10), dây đeo, dải đeo và vòng đeo đồng hồ cá nhân (nhóm 91.13) và các bộ phận của máy (thường thuộc nhóm 91.10 hay 91.14).",
+            "vanTay": "5cff4421566efcdea3fb58ed69d8e754cc0c6b682b3d8afdd55b9f8e6c3205a4"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:9102",
+        "tenNhom": "Đồng hồ đeo tay, đồng hồ bỏ túi và các loại đồng hồ cá nhân khác, kể cả đồng hồ bấm giờ, trừ các loại thuộc nhóm 91.01",
+        "phanRanh": "Vỏ đồng hồ cá nhân trình bày riêng thuộc 91.11; đồng hồ cá nhân hoàn chỉnh có vỏ và máy thuộc 91.01/91.02.",
+        "canCu": [
+          {
+            "idCau": "nhom:9111:ct:2#1",
+            "trich": "(A) Vỏ đồng hồ cá nhân thuộc nhóm 91.01 hoặc 91.02 (đồng hồ bỏ túi, đồng hồ đeo tay, đồng hồ tính giờ, v.v.), có hay không có mặt kính, được trình bày không có máy đồng hồ.",
+            "vanTay": "4f7fe94f9e6e9124ac27d9ca3ae0f7fc2362c1042bdc8a1762103751f96bc6a3"
+          },
+          {
+            "idCau": "nhom:9102:ct:10#1",
+            "trich": "Nhóm này không bao gồm những thứ sau khi chúng được trình bày riêng lẻ: vỏ đồng hồ cá nhân và các bộ phận của nó (nhóm 91.11), máy đồng hồ cá nhân (nhóm 91.08 hay 91.10), dây đeo, dải đeo và vòng đeo đồng hồ cá nhân (nhóm 91.13) và các bộ phận của máy (thường thuộc nhóm 91.10 hay 91.14).",
+            "vanTay": "5cff4421566efcdea3fb58ed69d8e754cc0c6b682b3d8afdd55b9f8e6c3205a4"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:9112",
+        "tenNhom": "Vỏ đồng hồ thời gian và vỏ của các loại tương tự dùng cho các mặt hàng khác của Chương này, và các bộ phận của chúng",
+        "phanRanh": "Nhóm 91.11 chỉ bao gồm vỏ đồng hồ cá nhân (nhóm 91.01 hoặc 91.02) và bộ phận của nó; vỏ đồng hồ thời gian và vỏ tương tự dùng cho mặt hàng khác của Chương 91 bị loại trừ sang 91.12.",
+        "canCu": [
+          {
+            "idCau": "nhom:9111:ct:2#1",
+            "trich": "(A) Vỏ đồng hồ cá nhân thuộc nhóm 91.01 hoặc 91.02 (đồng hồ bỏ túi, đồng hồ đeo tay, đồng hồ tính giờ, v.v.), có hay không có mặt kính, được trình bày không có máy đồng hồ.",
+            "vanTay": "4f7fe94f9e6e9124ac27d9ca3ae0f7fc2362c1042bdc8a1762103751f96bc6a3"
+          },
+          {
+            "idCau": "nhom:9111:ct:15#1",
+            "trich": "(c) Vỏ đồng hồ thời gian và các loại tương tự dùng cho các mặt hàng khác của Chương này, và các bộ phận của chúng (nhóm 91.12)",
+            "vanTay": "c8a585271cd03039c2c62387e927fc040308b864ef0ba3e209eb24fc72b5e39a"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [
+      {
+        "nhom": "bieu:9113",
+        "tenNhom": "Dây đeo, quai đeo và vòng đeo đồng hồ cá nhân, và các bộ phận của chúng",
+        "lyDo": "Nhóm 91.13 là dây đeo, quai đeo, vòng đeo rời của đồng hồ cá nhân; vỏ đồng hồ cá nhân thuộc 91.11 (tai/vấu gắn dây liền vỏ vẫn thuộc 91.11).",
+        "canCu": [
+          {
+            "idCau": "bieu:9113#1",
+            "trich": "Dây đeo, quai đeo và vòng đeo đồng hồ cá nhân, và các bộ phận của chúng",
+            "vanTay": "5b3725d5511c59f16db38934b1241c639266b29fdebca7bc321b21056e15c192"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7114",
+        "tenNhom": "Đồ kỹ nghệ vàng hoặc bạc và các bộ phận của đồ kỹ nghệ vàng bạc, bằng kim loại quý hoặc kim loại dát phủ kim loại quý",
+        "lyDo": "Nhóm 71.14 là đồ vàng bạc và bộ phận của chúng; vỏ đồng hồ bằng kim loại quý được phân loại đích danh tại 9111.10.",
+        "canCu": [
+          {
+            "idCau": "bieu:7114#1",
+            "trich": "Đồ kỹ nghệ vàng hoặc bạc và các bộ phận của đồ kỹ nghệ vàng bạc, bằng kim loại quý hoặc kim loại dát phủ kim loại quý",
+            "vanTay": "a55280284b837fc44f7341ab82e54c2814ccc55384869859e64ef85dbdf50196"
+          }
+        ]
+      }
+    ],
+    "trucPhanNhom": [
+      {
+        "truc": "Vỏ nguyên chiếc vs Bộ phận & Chất liệu vỏ",
+        "giaTri": [
+          "9111.10 (kim loại quý/dát phủ)",
+          "9111.20 (kim loại cơ bản, có/chưa mạ vàng/bạc)",
+          "9111.80 (vỏ bằng vật liệu khác: plastic, gốm...)",
+          "9111.90 (bộ phận của vỏ)"
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:9111:8101",
+      "nut": "bieu:9111",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiSanPham9111",
+      "tap": [
+        "vỏ đồng hồ cá nhân và các bộ phận của vỏ đồng hồ cá nhân"
+      ],
+      "daTri": false,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9111:ct:2#1",
+      "moNguonVanTay": "4f7fe94f9e6e9124ac27d9ca3ae0f7fc2362c1042bdc8a1762103751f96bc6a3",
+      "cauHoi": "Sản phẩm có phải là vỏ đồng hồ cá nhân (thuộc loại dùng cho đồng hồ 91.01/91.02) hoặc bộ phận nhận biết được của vỏ đó (thân vỏ, đáy, vòng đệm...) không?",
+      "trich": "Vỏ đồng hồ cá nhân và các bộ phận của nó",
+      "nguon": "bieu:9111#1",
+      "vanTay": "a18fef073c2095580875ff7bdc2da683011cd233716cb32a2e86889f6c6c7744"
+    },
+    {
+      "id": "hs:bieu:911110:8101",
+      "nut": "bieu:911110",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9111:ct:2#1",
+      "moNguonVanTay": "4f7fe94f9e6e9124ac27d9ca3ae0f7fc2362c1042bdc8a1762103751f96bc6a3",
+      "cauHoi": "Sản phẩm này có phải là các bộ phận rời của vỏ đồng hồ cá nhân (thân vỏ, nắp đáy, vòng đệm mặt kính, nắp trong...) chứ không phải vỏ hoàn chỉnh/chưa hoàn chỉnh không?",
+      "trich": "- Vỏ đồng hồ bằng kim loại quý hoặc bằng kim loại dát phủ kim loại quý",
+      "nguon": "bieu:911110#1",
+      "vanTay": "e216019c74fa1c19c1ffda556156a1124dc6fddbc6f1d815bab32a77f11d4736"
+    },
+    {
+      "id": "hs:bieu:911110:8102",
+      "nut": "bieu:911110",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "nhom:9101:ct:3#1",
+      "moNguonVanTay": "9da4a98c79bf0de362a8f56f3fc9601b0e3f9e98ce6ee19b71896beb3e6c9729",
+      "cauHoi": "Vỏ đồng hồ cá nhân này có làm bằng kim loại quý hoặc kim loại dát phủ kim loại quý (theo Chú giải 7 Chương 71) không?",
+      "trich": "- Vỏ đồng hồ bằng kim loại quý hoặc bằng kim loại dát phủ kim loại quý",
+      "nguon": "bieu:911110#1",
+      "vanTay": "e216019c74fa1c19c1ffda556156a1124dc6fddbc6f1d815bab32a77f11d4736"
+    },
+    {
+      "id": "hs:bieu:91111000:8101",
+      "nut": "bieu:91111000",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "nhom:9101:ct:3#1",
+      "moNguonVanTay": "9da4a98c79bf0de362a8f56f3fc9601b0e3f9e98ce6ee19b71896beb3e6c9729",
+      "cauHoi": "Vỏ đồng hồ cá nhân này có làm bằng kim loại quý hoặc kim loại dát phủ kim loại quý (theo Chú giải 7 Chương 71) không?",
+      "trich": "- Vỏ đồng hồ bằng kim loại quý hoặc bằng kim loại dát phủ kim loại quý",
+      "nguon": "bieu:91111000#1",
+      "vanTay": "e216019c74fa1c19c1ffda556156a1124dc6fddbc6f1d815bab32a77f11d4736"
+    },
+    {
+      "id": "hs:bieu:911120:8101",
+      "nut": "bieu:911120",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9111:ct:2#1",
+      "moNguonVanTay": "4f7fe94f9e6e9124ac27d9ca3ae0f7fc2362c1042bdc8a1762103751f96bc6a3",
+      "cauHoi": "Sản phẩm này có phải là các bộ phận rời của vỏ đồng hồ cá nhân (thân vỏ, nắp đáy, vòng đệm mặt kính, nắp trong...) chứ không phải vỏ hoàn chỉnh/chưa hoàn chỉnh không?",
+      "trich": "- Vỏ đồng hồ bằng kim loại cơ bản, đã hoặc chưa được mạ vàng hoặc mạ bạc",
+      "nguon": "bieu:911120#1",
+      "vanTay": "5c32ba291c8114f4fcc565897a5a134fff9c3dca2bd7484efac3c254a427416b"
+    },
+    {
+      "id": "hs:bieu:911120:8102",
+      "nut": "bieu:911120",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "nhom:9101:ct:3#1",
+      "moNguonVanTay": "9da4a98c79bf0de362a8f56f3fc9601b0e3f9e98ce6ee19b71896beb3e6c9729",
+      "cauHoi": "Vỏ đồng hồ cá nhân này có làm bằng kim loại quý hoặc kim loại dát phủ kim loại quý (theo Chú giải 7 Chương 71) không?",
+      "trich": "- Vỏ đồng hồ bằng kim loại cơ bản, đã hoặc chưa được mạ vàng hoặc mạ bạc",
+      "nguon": "bieu:911120#1",
+      "vanTay": "5c32ba291c8114f4fcc565897a5a134fff9c3dca2bd7484efac3c254a427416b"
+    },
+    {
+      "id": "hs:bieu:911120:8103",
+      "nut": "bieu:911120",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9111:ct:11#2",
+      "moNguonVanTay": "77057fb401a74c8f607ce63b7ee2c648ebec12a0968f72c6e99f9403297d79bb",
+      "cauHoi": "Vỏ đồng hồ cá nhân này có làm bằng kim loại cơ bản (đã hoặc chưa mạ vàng hoặc mạ bạc) không?",
+      "trich": "- Vỏ đồng hồ bằng kim loại cơ bản, đã hoặc chưa được mạ vàng hoặc mạ bạc",
+      "nguon": "bieu:911120#1",
+      "vanTay": "5c32ba291c8114f4fcc565897a5a134fff9c3dca2bd7484efac3c254a427416b"
+    },
+    {
+      "id": "hs:bieu:91112000:8101",
+      "nut": "bieu:91112000",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9111:ct:11#2",
+      "moNguonVanTay": "77057fb401a74c8f607ce63b7ee2c648ebec12a0968f72c6e99f9403297d79bb",
+      "cauHoi": "Vỏ đồng hồ cá nhân này có làm bằng kim loại cơ bản (đã hoặc chưa mạ vàng hoặc mạ bạc) không?",
+      "trich": "- Vỏ đồng hồ bằng kim loại cơ bản, đã hoặc chưa được mạ vàng hoặc mạ bạc",
+      "nguon": "bieu:91112000#1",
+      "vanTay": "5c32ba291c8114f4fcc565897a5a134fff9c3dca2bd7484efac3c254a427416b"
+    },
+    {
+      "id": "hs:bieu:911180:8101",
+      "nut": "bieu:911180",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9111:ct:2#1",
+      "moNguonVanTay": "4f7fe94f9e6e9124ac27d9ca3ae0f7fc2362c1042bdc8a1762103751f96bc6a3",
+      "cauHoi": "Sản phẩm này có phải là các bộ phận rời của vỏ đồng hồ cá nhân (thân vỏ, nắp đáy, vòng đệm mặt kính, nắp trong...) chứ không phải vỏ hoàn chỉnh/chưa hoàn chỉnh không?",
+      "trich": "- Vỏ đồng hồ loại khác",
+      "nguon": "bieu:911180#1",
+      "vanTay": "4dc2b220fb57e656f57d4b25da03256221a6c4f2068d7d2e60d8716e55d2a05d"
+    },
+    {
+      "id": "hs:bieu:911180:8102",
+      "nut": "bieu:911180",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "nhom:9101:ct:3#1",
+      "moNguonVanTay": "9da4a98c79bf0de362a8f56f3fc9601b0e3f9e98ce6ee19b71896beb3e6c9729",
+      "cauHoi": "Vỏ đồng hồ cá nhân này có làm bằng kim loại quý hoặc kim loại dát phủ kim loại quý (theo Chú giải 7 Chương 71) không?",
+      "trich": "- Vỏ đồng hồ loại khác",
+      "nguon": "bieu:911180#1",
+      "vanTay": "4dc2b220fb57e656f57d4b25da03256221a6c4f2068d7d2e60d8716e55d2a05d"
+    },
+    {
+      "id": "hs:bieu:911180:8103",
+      "nut": "bieu:911180",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9111:ct:11#2",
+      "moNguonVanTay": "77057fb401a74c8f607ce63b7ee2c648ebec12a0968f72c6e99f9403297d79bb",
+      "cauHoi": "Vỏ đồng hồ cá nhân này có làm bằng kim loại cơ bản (đã hoặc chưa mạ vàng hoặc mạ bạc) không?",
+      "trich": "- Vỏ đồng hồ loại khác",
+      "nguon": "bieu:911180#1",
+      "vanTay": "4dc2b220fb57e656f57d4b25da03256221a6c4f2068d7d2e60d8716e55d2a05d"
+    },
+    {
+      "id": "hs:bieu:91118000:8101",
+      "nut": "bieu:91118000",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9111:ct:11#2",
+      "moNguonVanTay": "77057fb401a74c8f607ce63b7ee2c648ebec12a0968f72c6e99f9403297d79bb",
+      "cauHoi": "Vỏ đồng hồ cá nhân này có làm bằng kim loại cơ bản (đã hoặc chưa mạ vàng hoặc mạ bạc) không?",
+      "trich": "- Vỏ đồng hồ loại khác",
+      "nguon": "bieu:91118000#1",
+      "vanTay": "4dc2b220fb57e656f57d4b25da03256221a6c4f2068d7d2e60d8716e55d2a05d"
+    },
+    {
+      "id": "hs:bieu:911190:8101",
+      "nut": "bieu:911190",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9111:ct:3#1",
+      "moNguonVanTay": "e31dfb9fde7c9b08907ae46fdf0b398d8b843d1d85e9381090acac58eddcba5b",
+      "cauHoi": "Sản phẩm này có phải là các bộ phận rời của vỏ đồng hồ cá nhân (thân vỏ, nắp đáy, vòng đệm mặt kính, nắp trong...) chứ không phải vỏ hoàn chỉnh/chưa hoàn chỉnh không?",
+      "trich": "- Các bộ phận",
+      "nguon": "bieu:911190#1",
+      "vanTay": "4e85a67a188f2f9c4acd17a74225f788855c23d7378b3c8a20f6be1f00a2e710"
+    },
+    {
+      "id": "hs:bieu:91119000:8101",
+      "nut": "bieu:91119000",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9111:ct:3#1",
+      "moNguonVanTay": "e31dfb9fde7c9b08907ae46fdf0b398d8b843d1d85e9381090acac58eddcba5b",
+      "cauHoi": "Sản phẩm này có phải là các bộ phận rời của vỏ đồng hồ cá nhân (thân vỏ, nắp đáy, vòng đệm mặt kính, nắp trong...) chứ không phải vỏ hoàn chỉnh/chưa hoàn chỉnh không?",
+      "trich": "- Các bộ phận",
+      "nguon": "bieu:91119000#1",
+      "vanTay": "4e85a67a188f2f9c4acd17a74225f788855c23d7378b3c8a20f6be1f00a2e710"
+    },
+    {
+      "id": "hs:bieu:9111:8150",
+      "nut": "bieu:9111",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:911110",
+        "bieu:911180"
+      ],
+      "cach": "TRU",
+      "trich": "- Vỏ đồng hồ loại khác",
+      "nguon": "bieu:911180#1",
+      "vanTay": "4dc2b220fb57e656f57d4b25da03256221a6c4f2068d7d2e60d8716e55d2a05d"
+    },
+    {
+      "id": "hs:bieu:9111:8151",
+      "nut": "bieu:9111",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:911120",
+        "bieu:911180"
+      ],
+      "cach": "TRU",
+      "trich": "- Vỏ đồng hồ loại khác",
+      "nguon": "bieu:911180#1",
+      "vanTay": "4dc2b220fb57e656f57d4b25da03256221a6c4f2068d7d2e60d8716e55d2a05d"
+    },
+    {
+      "id": "hs:bieu:9111:8152",
+      "nut": "bieu:9111",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:911110",
+        "bieu:911190"
+      ],
+      "cach": "TRU",
+      "trich": "- Các bộ phận",
+      "nguon": "bieu:911190#1",
+      "vanTay": "4e85a67a188f2f9c4acd17a74225f788855c23d7378b3c8a20f6be1f00a2e710"
+    },
+    {
+      "id": "hs:bieu:9111:8153",
+      "nut": "bieu:9111",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:911120",
+        "bieu:911190"
+      ],
+      "cach": "TRU",
+      "trich": "- Các bộ phận",
+      "nguon": "bieu:911190#1",
+      "vanTay": "4e85a67a188f2f9c4acd17a74225f788855c23d7378b3c8a20f6be1f00a2e710"
+    },
+    {
+      "id": "hs:bieu:9111:8154",
+      "nut": "bieu:9111",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:911180",
+        "bieu:911190"
+      ],
+      "cach": "TRU",
+      "trich": "- Các bộ phận",
+      "nguon": "bieu:911190#1",
+      "vanTay": "4e85a67a188f2f9c4acd17a74225f788855c23d7378b3c8a20f6be1f00a2e710"
+    },
+    {
+      "id": "hs:bieu:9111:8155",
+      "nut": "bieu:9111",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:911110",
+        "bieu:911120"
+      ],
+      "cach": "CHU_GIAI",
+      "trich": "- Vỏ đồng hồ bằng kim loại cơ bản, đã hoặc chưa được mạ vàng hoặc mạ bạc",
+      "nguon": "bieu:911120#1",
+      "vanTay": "5c32ba291c8114f4fcc565897a5a134fff9c3dca2bd7484efac3c254a427416b"
+    },
+    {
+      "id": "hs:bieu:9111:8199",
+      "nut": "bieu:9111",
+      "loai": "CANH_TRANH",
+      "nhomCanhTranh": [
+        "bieu:9101",
+        "bieu:9102",
+        "bieu:9112"
+      ],
+      "phepThu": [
+        {
+          "nguon": "nhom:9102:ct:10#1",
+          "trich": "Nhóm này không bao gồm những thứ sau khi chúng được trình bày riêng lẻ: vỏ đồng hồ cá nhân và các bộ phận của nó (nhóm 91.11), máy đồng hồ cá nhân (nhóm 91.08 hay 91.10), dây đeo, dải đeo và vòng đeo đồng hồ cá nhân (nhóm 91.13) và các bộ phận của máy (thường thuộc nhóm 91.10 hay 91.14).",
+          "vanTay": "5cff4421566efcdea3fb58ed69d8e754cc0c6b682b3d8afdd55b9f8e6c3205a4",
+          "nhom": "bieu:9101"
+        },
+        {
+          "nguon": "nhom:9102:ct:10#1",
+          "trich": "Nhóm này không bao gồm những thứ sau khi chúng được trình bày riêng lẻ: vỏ đồng hồ cá nhân và các bộ phận của nó (nhóm 91.11), máy đồng hồ cá nhân (nhóm 91.08 hay 91.10), dây đeo, dải đeo và vòng đeo đồng hồ cá nhân (nhóm 91.13) và các bộ phận của máy (thường thuộc nhóm 91.10 hay 91.14).",
+          "vanTay": "5cff4421566efcdea3fb58ed69d8e754cc0c6b682b3d8afdd55b9f8e6c3205a4",
+          "nhom": "bieu:9102"
+        },
+        {
+          "nguon": "nhom:9111:ct:15#1",
+          "trich": "(c) Vỏ đồng hồ thời gian và các loại tương tự dùng cho các mặt hàng khác của Chương này, và các bộ phận của chúng (nhóm 91.12)",
+          "vanTay": "c8a585271cd03039c2c62387e927fc040308b864ef0ba3e209eb24fc72b5e39a",
+          "nhom": "bieu:9112"
+        }
+      ],
+      "khongCanhTranh": [
+        {
+          "nhom": "bieu:9113",
+          "nguon": "bieu:9113#1",
+          "trich": "Dây đeo, quai đeo và vòng đeo đồng hồ cá nhân, và các bộ phận của chúng",
+          "vanTay": "5b3725d5511c59f16db38934b1241c639266b29fdebca7bc321b21056e15c192",
+          "lyDo": "Nhóm 91.13 là dây đeo, quai đeo, vòng đeo rời của đồng hồ cá nhân; vỏ đồng hồ cá nhân thuộc 91.11 (tai/vấu gắn dây liền vỏ vẫn thuộc 91.11)."
+        },
+        {
+          "nhom": "bieu:7114",
+          "nguon": "bieu:7114#1",
+          "trich": "Đồ kỹ nghệ vàng hoặc bạc và các bộ phận của đồ kỹ nghệ vàng bạc, bằng kim loại quý hoặc kim loại dát phủ kim loại quý",
+          "vanTay": "a55280284b837fc44f7341ab82e54c2814ccc55384869859e64ef85dbdf50196",
+          "lyDo": "Nhóm 71.14 là đồ vàng bạc và bộ phận của chúng; vỏ đồng hồ bằng kim loại quý được phân loại đích danh tại 9111.10."
+        }
+      ],
+      "trich": "Vỏ đồng hồ cá nhân và các bộ phận của nó",
+      "nguon": "bieu:9111#1",
+      "vanTay": "a18fef073c2095580875ff7bdc2da683011cd233716cb32a2e86889f6c6c7744"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:911110",
+      "maSo": "911110",
+      "cap": 6,
+      "ten": "- Vỏ đồng hồ bằng kim loại quý hoặc bằng kim loại dát phủ kim loại quý",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:911110 theo chuỗi điều kiện có định nghĩa luật hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9111:8101",
+        "hs:bieu:911110:8101",
+        "hs:bieu:911110:8102"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:911120",
+          "idCau": "bieu:911120#1",
+          "trich": "- Vỏ đồng hồ bằng kim loại cơ bản, đã hoặc chưa được mạ vàng hoặc mạ bạc"
+        },
+        {
+          "anhEm": "bieu:911180",
+          "idCau": "bieu:911180#1",
+          "trich": "- Vỏ đồng hồ loại khác"
+        },
+        {
+          "anhEm": "bieu:911190",
+          "idCau": "bieu:911190#1",
+          "trich": "- Các bộ phận"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:911110#1",
+          "trich": "- Vỏ đồng hồ bằng kim loại quý hoặc bằng kim loại dát phủ kim loại quý"
+        },
+        {
+          "idCau": "bieu:9111#1",
+          "trich": "Vỏ đồng hồ cá nhân và các bộ phận của nó"
+        },
+        {
+          "idCau": "bieu:911120#1",
+          "trich": "- Vỏ đồng hồ bằng kim loại cơ bản, đã hoặc chưa được mạ vàng hoặc mạ bạc"
+        },
+        {
+          "idCau": "bieu:911180#1",
+          "trich": "- Vỏ đồng hồ loại khác"
+        },
+        {
+          "idCau": "bieu:911190#1",
+          "trich": "- Các bộ phận"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:911120",
+      "maSo": "911120",
+      "cap": 6,
+      "ten": "- Vỏ đồng hồ bằng kim loại cơ bản, đã hoặc chưa được mạ vàng hoặc mạ bạc",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:911120 theo chuỗi điều kiện có định nghĩa luật hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9111:8101",
+        "hs:bieu:911120:8101",
+        "hs:bieu:911120:8102",
+        "hs:bieu:911120:8103"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:911110",
+          "idCau": "bieu:911110#1",
+          "trich": "- Vỏ đồng hồ bằng kim loại quý hoặc bằng kim loại dát phủ kim loại quý"
+        },
+        {
+          "anhEm": "bieu:911180",
+          "idCau": "bieu:911180#1",
+          "trich": "- Vỏ đồng hồ loại khác"
+        },
+        {
+          "anhEm": "bieu:911190",
+          "idCau": "bieu:911190#1",
+          "trich": "- Các bộ phận"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:911120#1",
+          "trich": "- Vỏ đồng hồ bằng kim loại cơ bản, đã hoặc chưa được mạ vàng hoặc mạ bạc"
+        },
+        {
+          "idCau": "bieu:9111#1",
+          "trich": "Vỏ đồng hồ cá nhân và các bộ phận của nó"
+        },
+        {
+          "idCau": "bieu:911110#1",
+          "trich": "- Vỏ đồng hồ bằng kim loại quý hoặc bằng kim loại dát phủ kim loại quý"
+        },
+        {
+          "idCau": "bieu:911180#1",
+          "trich": "- Vỏ đồng hồ loại khác"
+        },
+        {
+          "idCau": "bieu:911190#1",
+          "trich": "- Các bộ phận"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:911180",
+      "maSo": "911180",
+      "cap": 6,
+      "ten": "- Vỏ đồng hồ loại khác",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:911180 theo chuỗi điều kiện có định nghĩa luật hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9111:8101",
+        "hs:bieu:911180:8101",
+        "hs:bieu:911180:8102",
+        "hs:bieu:911180:8103"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:911110",
+          "idCau": "bieu:911110#1",
+          "trich": "- Vỏ đồng hồ bằng kim loại quý hoặc bằng kim loại dát phủ kim loại quý"
+        },
+        {
+          "anhEm": "bieu:911120",
+          "idCau": "bieu:911120#1",
+          "trich": "- Vỏ đồng hồ bằng kim loại cơ bản, đã hoặc chưa được mạ vàng hoặc mạ bạc"
+        },
+        {
+          "anhEm": "bieu:911190",
+          "idCau": "bieu:911190#1",
+          "trich": "- Các bộ phận"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:911180#1",
+          "trich": "- Vỏ đồng hồ loại khác"
+        },
+        {
+          "idCau": "bieu:9111#1",
+          "trich": "Vỏ đồng hồ cá nhân và các bộ phận của nó"
+        },
+        {
+          "idCau": "bieu:911110#1",
+          "trich": "- Vỏ đồng hồ bằng kim loại quý hoặc bằng kim loại dát phủ kim loại quý"
+        },
+        {
+          "idCau": "bieu:911120#1",
+          "trich": "- Vỏ đồng hồ bằng kim loại cơ bản, đã hoặc chưa được mạ vàng hoặc mạ bạc"
+        },
+        {
+          "idCau": "bieu:911190#1",
+          "trich": "- Các bộ phận"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:911190",
+      "maSo": "911190",
+      "cap": 6,
+      "ten": "- Các bộ phận",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:911190 theo chuỗi điều kiện có định nghĩa luật hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9111:8101",
+        "hs:bieu:911190:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:911110",
+          "idCau": "bieu:911110#1",
+          "trich": "- Vỏ đồng hồ bằng kim loại quý hoặc bằng kim loại dát phủ kim loại quý"
+        },
+        {
+          "anhEm": "bieu:911120",
+          "idCau": "bieu:911120#1",
+          "trich": "- Vỏ đồng hồ bằng kim loại cơ bản, đã hoặc chưa được mạ vàng hoặc mạ bạc"
+        },
+        {
+          "anhEm": "bieu:911180",
+          "idCau": "bieu:911180#1",
+          "trich": "- Vỏ đồng hồ loại khác"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:911190#1",
+          "trich": "- Các bộ phận"
+        },
+        {
+          "idCau": "bieu:9111#1",
+          "trich": "Vỏ đồng hồ cá nhân và các bộ phận của nó"
+        },
+        {
+          "idCau": "bieu:911110#1",
+          "trich": "- Vỏ đồng hồ bằng kim loại quý hoặc bằng kim loại dát phủ kim loại quý"
+        },
+        {
+          "idCau": "bieu:911120#1",
+          "trich": "- Vỏ đồng hồ bằng kim loại cơ bản, đã hoặc chưa được mạ vàng hoặc mạ bạc"
+        },
+        {
+          "idCau": "bieu:911180#1",
+          "trich": "- Vỏ đồng hồ loại khác"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:91111000",
+      "maSo": "91111000",
+      "cap": 8,
+      "ten": "- Vỏ đồng hồ bằng kim loại quý hoặc bằng kim loại dát phủ kim loại quý",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:91111000 theo chuỗi điều kiện có định nghĩa luật hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9111:8101",
+        "hs:bieu:911110:8101",
+        "hs:bieu:911110:8102",
+        "hs:bieu:91111000:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:911120",
+          "idCau": "bieu:911120#1",
+          "trich": "- Vỏ đồng hồ bằng kim loại cơ bản, đã hoặc chưa được mạ vàng hoặc mạ bạc"
+        },
+        {
+          "anhEm": "bieu:911180",
+          "idCau": "bieu:911180#1",
+          "trich": "- Vỏ đồng hồ loại khác"
+        },
+        {
+          "anhEm": "bieu:911190",
+          "idCau": "bieu:911190#1",
+          "trich": "- Các bộ phận"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:91111000#1",
+          "trich": "- Vỏ đồng hồ bằng kim loại quý hoặc bằng kim loại dát phủ kim loại quý"
+        },
+        {
+          "idCau": "bieu:9111#1",
+          "trich": "Vỏ đồng hồ cá nhân và các bộ phận của nó"
+        },
+        {
+          "idCau": "bieu:911110#1",
+          "trich": "- Vỏ đồng hồ bằng kim loại quý hoặc bằng kim loại dát phủ kim loại quý"
+        },
+        {
+          "idCau": "bieu:911120#1",
+          "trich": "- Vỏ đồng hồ bằng kim loại cơ bản, đã hoặc chưa được mạ vàng hoặc mạ bạc"
+        },
+        {
+          "idCau": "bieu:911180#1",
+          "trich": "- Vỏ đồng hồ loại khác"
+        },
+        {
+          "idCau": "bieu:911190#1",
+          "trich": "- Các bộ phận"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:91112000",
+      "maSo": "91112000",
+      "cap": 8,
+      "ten": "- Vỏ đồng hồ bằng kim loại cơ bản, đã hoặc chưa được mạ vàng hoặc mạ bạc",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:91112000 theo chuỗi điều kiện có định nghĩa luật hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9111:8101",
+        "hs:bieu:911120:8101",
+        "hs:bieu:911120:8102",
+        "hs:bieu:911120:8103",
+        "hs:bieu:91112000:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:911110",
+          "idCau": "bieu:911110#1",
+          "trich": "- Vỏ đồng hồ bằng kim loại quý hoặc bằng kim loại dát phủ kim loại quý"
+        },
+        {
+          "anhEm": "bieu:911180",
+          "idCau": "bieu:911180#1",
+          "trich": "- Vỏ đồng hồ loại khác"
+        },
+        {
+          "anhEm": "bieu:911190",
+          "idCau": "bieu:911190#1",
+          "trich": "- Các bộ phận"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:91112000#1",
+          "trich": "- Vỏ đồng hồ bằng kim loại cơ bản, đã hoặc chưa được mạ vàng hoặc mạ bạc"
+        },
+        {
+          "idCau": "bieu:9111#1",
+          "trich": "Vỏ đồng hồ cá nhân và các bộ phận của nó"
+        },
+        {
+          "idCau": "bieu:911120#1",
+          "trich": "- Vỏ đồng hồ bằng kim loại cơ bản, đã hoặc chưa được mạ vàng hoặc mạ bạc"
+        },
+        {
+          "idCau": "bieu:911110#1",
+          "trich": "- Vỏ đồng hồ bằng kim loại quý hoặc bằng kim loại dát phủ kim loại quý"
+        },
+        {
+          "idCau": "bieu:911180#1",
+          "trich": "- Vỏ đồng hồ loại khác"
+        },
+        {
+          "idCau": "bieu:911190#1",
+          "trich": "- Các bộ phận"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:91118000",
+      "maSo": "91118000",
+      "cap": 8,
+      "ten": "- Vỏ đồng hồ loại khác",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:91118000 theo chuỗi điều kiện có định nghĩa luật hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9111:8101",
+        "hs:bieu:911180:8101",
+        "hs:bieu:911180:8102",
+        "hs:bieu:911180:8103",
+        "hs:bieu:91118000:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:911110",
+          "idCau": "bieu:911110#1",
+          "trich": "- Vỏ đồng hồ bằng kim loại quý hoặc bằng kim loại dát phủ kim loại quý"
+        },
+        {
+          "anhEm": "bieu:911120",
+          "idCau": "bieu:911120#1",
+          "trich": "- Vỏ đồng hồ bằng kim loại cơ bản, đã hoặc chưa được mạ vàng hoặc mạ bạc"
+        },
+        {
+          "anhEm": "bieu:911190",
+          "idCau": "bieu:911190#1",
+          "trich": "- Các bộ phận"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:91118000#1",
+          "trich": "- Vỏ đồng hồ loại khác"
+        },
+        {
+          "idCau": "bieu:9111#1",
+          "trich": "Vỏ đồng hồ cá nhân và các bộ phận của nó"
+        },
+        {
+          "idCau": "bieu:911180#1",
+          "trich": "- Vỏ đồng hồ loại khác"
+        },
+        {
+          "idCau": "bieu:911110#1",
+          "trich": "- Vỏ đồng hồ bằng kim loại quý hoặc bằng kim loại dát phủ kim loại quý"
+        },
+        {
+          "idCau": "bieu:911120#1",
+          "trich": "- Vỏ đồng hồ bằng kim loại cơ bản, đã hoặc chưa được mạ vàng hoặc mạ bạc"
+        },
+        {
+          "idCau": "bieu:911190#1",
+          "trich": "- Các bộ phận"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:91119000",
+      "maSo": "91119000",
+      "cap": 8,
+      "ten": "- Các bộ phận",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:91119000 theo chuỗi điều kiện có định nghĩa luật hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9111:8101",
+        "hs:bieu:911190:8101",
+        "hs:bieu:91119000:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:911110",
+          "idCau": "bieu:911110#1",
+          "trich": "- Vỏ đồng hồ bằng kim loại quý hoặc bằng kim loại dát phủ kim loại quý"
+        },
+        {
+          "anhEm": "bieu:911120",
+          "idCau": "bieu:911120#1",
+          "trich": "- Vỏ đồng hồ bằng kim loại cơ bản, đã hoặc chưa được mạ vàng hoặc mạ bạc"
+        },
+        {
+          "anhEm": "bieu:911180",
+          "idCau": "bieu:911180#1",
+          "trich": "- Vỏ đồng hồ loại khác"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:91119000#1",
+          "trich": "- Các bộ phận"
+        },
+        {
+          "idCau": "bieu:9111#1",
+          "trich": "Vỏ đồng hồ cá nhân và các bộ phận của nó"
+        },
+        {
+          "idCau": "bieu:911190#1",
+          "trich": "- Các bộ phận"
+        },
+        {
+          "idCau": "bieu:911110#1",
+          "trich": "- Vỏ đồng hồ bằng kim loại quý hoặc bằng kim loại dát phủ kim loại quý"
+        },
+        {
+          "idCau": "bieu:911120#1",
+          "trich": "- Vỏ đồng hồ bằng kim loại cơ bản, đã hoặc chưa được mạ vàng hoặc mạ bạc"
+        },
+        {
+          "idCau": "bieu:911180#1",
+          "trich": "- Vỏ đồng hồ loại khác"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": [
+    {
+      "id": "dmh:9111:1",
+      "nut": "bieu:9111",
+      "cauHoi": "Vỏ đồng hồ cá nhân làm từ hai kim loại (như thân thép không gỉ có vành vàng khối hoặc vỏ dát phủ vàng nhưng có đáy thép) xếp vào 9111.10 hay 9111.20?",
+      "cachHieu": [
+        "Ở cấp phân nhóm của 91.11, vỏ bằng kim loại quý hay kim loại dát phủ kim loại quý (kể cả trường hợp đồng hồ lắp vào vỏ đó bị đẩy từ 91.01 sang 91.02 do có đáy thép) hoặc kết hợp kim loại quý với kim loại cơ bản xét theo Chú giải Chương 71 / Quy tắc 3(b) tạo đặc tính cơ bản để phân định giữa 9111.10 và 9111.20.",
+        "Riêng vỏ kim loại cơ bản chỉ mạ vàng hoặc mạ bạc thuộc đích danh 9111.20."
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:911110#1",
+          "trich": "- Vỏ đồng hồ bằng kim loại quý hoặc bằng kim loại dát phủ kim loại quý",
+          "vanTay": "e216019c74fa1c19c1ffda556156a1124dc6fddbc6f1d815bab32a77f11d4736"
+        },
+        {
+          "idCau": "bieu:911120#1",
+          "trich": "- Vỏ đồng hồ bằng kim loại cơ bản, đã hoặc chưa được mạ vàng hoặc mạ bạc",
+          "vanTay": "5c32ba291c8114f4fcc565897a5a134fff9c3dca2bd7484efac3c254a427416b"
+        },
+        {
+          "idCau": "nhom:9101:ct:3#1",
+          "trich": "Theo Chú giải 7 của Chương 71, khái niệm “kim loại dát phủ kim loại quý” được hiểu là vật liệu có một lõi kim loại mà trên đó người ta phủ một hay nhiều lớp kim loại quý bằng cách hàn vảy, hàn cứng, hàn xì, cán nóng hay những phương pháp cơ học tương tự.",
+          "vanTay": "9da4a98c79bf0de362a8f56f3fc9601b0e3f9e98ce6ee19b71896beb3e6c9729"
+        },
+        {
+          "idCau": "nhom:9101:ct:4#1",
+          "trich": "Tuy nhiên, đồng hồ cá nhân có vỏ bằng kim loại quý hay kim loại dát phủ kim loại quý, có đáy bằng thép lại thuộc nhóm 91.02, cũng như đồng hồ cá nhân có vỏ bọc bằng kim loại cơ bản dát kim loại quý.",
+          "vanTay": "893d64c1fd0c85180e672f727cc1b9d44b026af9806d41298d9cb5ef1ed4e539"
+        }
+      ]
+    }
+  ]
+}

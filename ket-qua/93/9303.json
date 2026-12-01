@@ -1,0 +1,1157 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "9303",
+    "nut": "bieu:9303",
+    "chuong": "93",
+    "ten": "Súng cầm tay (firearm) khác và các loại tương tự hoạt động bằng cách đốt cháy lượng thuốc nổ đã nạp (ví dụ, súng shotgun thể thao và súng trường thể thao, súng cầm tay nạp đạn phía nòng, súng lục bắn pháo hiệu và các loại khác được thiết kế chỉ để phóng pháo hiệu, súng lục và súng lục ổ quay để bắn đạn giả, súng bắn gia súc giết mổ, súng phóng dây)",
+    "nguoiDoc": "gemini-4-hydrogen-max",
+    "vanTayGoi": "a2199b4d9838dbaac5ccbbe9656e0ba8801dc34c33528a9d4a7ad3eb8ead5cc0",
+    "canCu": [
+      {
+        "idCau": "bieu:9303#1",
+        "trich": "Súng cầm tay (firearm) khác và các loại tương tự hoạt động bằng cách đốt cháy lượng thuốc nổ đã nạp (ví dụ, súng shotgun thể thao và súng trường thể thao, súng cầm tay nạp đạn phía nòng, súng lục bắn pháo hiệu và các loại khác được thiết kế chỉ để phóng pháo hiệu, súng lục và súng lục ổ quay để bắn đạn giả, súng bắn gia súc giết mổ, súng phóng dây)",
+        "vanTay": "23c7233ba279be4cb5307f0b134b3c2cf28cfd08e1f7397912a5f1da79ca9756"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Súng cầm tay (firearm) không thuộc 93.01–93.02 và thiết bị tương tự đốt cháy thuốc nổ đã nạp: súng trường và shotgun thể thao/săn/bắn bia, súng nạp đạn phía nòng, súng bắn pháo hiệu, súng giả/súng bắn đạn không đầu, súng chốt giết mổ gia súc, súng phóng dây, súng phóng lao, súng báo động, đại bác tạo mưa.",
+        "canCu": [
+          {
+            "idCau": "bieu:9303#1",
+            "trich": "Súng cầm tay (firearm) khác và các loại tương tự hoạt động bằng cách đốt cháy lượng thuốc nổ đã nạp (ví dụ, súng shotgun thể thao và súng trường thể thao, súng cầm tay nạp đạn phía nòng, súng lục bắn pháo hiệu và các loại khác được thiết kế chỉ để phóng pháo hiệu, súng lục và súng lục ổ quay để bắn đạn giả, súng bắn gia súc giết mổ, súng phóng dây)",
+            "vanTay": "23c7233ba279be4cb5307f0b134b3c2cf28cfd08e1f7397912a5f1da79ca9756"
+          },
+          {
+            "idCau": "nhom:9303:ct:1#1",
+            "trich": "Nhóm này bao gồm tất cả các loại súng cầm tay không thuộc các nhóm 93.01 và 93.02, và cũng bao gồm một số thiết bị không phải vũ khí nhưng hoạt động bằng cách đốt cháy lượng thuốc nổ đã nạp.",
+            "vanTay": "7a27e1efae590349ddc2fef57c8d804d62614f6432ddc3ffde5a1835a77def39"
+          },
+          {
+            "idCau": "nhom:9303:ct:3#1",
+            "trich": "(1) Súng trường thể thao, súng trường đi săn và súng trường bắn bia, súng trường và súng carbin mọi kích cỡ, có nòng nhẵn hay rãnh xoắn các cỡ. ",
+            "vanTay": "44ac43601fe8bc35357ee269ddc8325c2e49c72b33066b9f3de9ff61990618d4"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Súng bắn đạn (cỡ lớn) dùng để giết súc vật (nhóm 93.02)",
+        "dich": "bieu:9302",
+        "canCu": [
+          {
+            "idCau": "nhom:9303:ct:11#1",
+            "trich": "Nhóm này không bao gồm loại súng bắn đạn (thường là loại đạn cỡ lớn), đôi khi dùng để giết súc vật (nhóm 93.02).",
+            "vanTay": "699b28a1670822260d2ec7d82dfa5c2f2b810cba88ce70e0f715c2412cc3efee"
+          }
+        ]
+      },
+      {
+        "moTa": "Dụng cụ đóng đinh tán, đóng chốt hoạt động bằng thuốc nổ (nhóm 82.05)",
+        "dich": "bieu:8205",
+        "canCu": [
+          {
+            "idCau": "nhom:9303:ct:16#1",
+            "trich": "Nhóm này không bao gồm những dụng cụ đóng đinh tán, đóng chốt, v.v...hoạt động bằng sức nổ của thuốc nổ (nhóm 82.05).",
+            "vanTay": "6df6765d5c041758e64844b8a0a4c6ec1c9cdfd72ac5e4eb606d7388fd2aad3f"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "bieu:9302",
+        "tenNhom": "Súng lục ổ quay và súng lục, trừ các loại thuộc nhóm 93.03 hoặc 93.04",
+        "phanRanh": "Súng lục bắn pháo hiệu, súng bắn đạn không đầu sân khấu/hiệu lệnh và súng chốt giết mổ gia súc không rời chốt thuộc 93.03; súng ngắn bắn đầu đạn thuộc 93.02.",
+        "canCu": [
+          {
+            "idCau": "nhom:9303:ct:8#1",
+            "trich": "(4) Súng ngắn và các loại khác được thiết kế chỉ để phóng pháo hiệu.",
+            "vanTay": "f38b0f9ed7b3bf9ecf660dbb4f7e55b9d61960ab2a781725e7aa62bd626d01f2"
+          },
+          {
+            "idCau": "nhom:9303:ct:9#1",
+            "trich": "(5) Súng giả, vật có hình dạng súng lục và súng lục ổ quay hoặc súng lục và súng lục ổ quay an toàn chỉ có thể bắn đạn không đầu. ",
+            "vanTay": "566462dc984ec2013b02e53380b5b208fb163e0ab7ffb13ec6496d5f065f1e27"
+          },
+          {
+            "idCau": "nhom:9303:ct:11#1",
+            "trich": "Nhóm này không bao gồm loại súng bắn đạn (thường là loại đạn cỡ lớn), đôi khi dùng để giết súc vật (nhóm 93.02).",
+            "vanTay": "699b28a1670822260d2ec7d82dfa5c2f2b810cba88ce70e0f715c2412cc3efee"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:8205",
+        "tenNhom": "Dụng cụ cầm tay (kể cả đầu nạm kim cương để cắt kính), chưa được ghi hoặc chi tiết ở nơi khác; đèn xì; mỏ cặp, bàn cặp và các đồ nghề tương tự, trừ các loại phụ kiện và các bộ phận phụ trợ của máy công cụ hoặc máy cắt bằng tia nước; đe; bộ bệ rèn xách tay; bàn mài quay hoạt động bằng tay hoặc chân",
+        "phanRanh": "Dụng cụ đóng đinh tán, đóng chốt dùng sức nổ của thuốc nổ thuộc 82.05; súng phóng dây/phóng lao/giết mổ gia súc thuộc 93.03.",
+        "canCu": [
+          {
+            "idCau": "nhom:9303:ct:16#1",
+            "trich": "Nhóm này không bao gồm những dụng cụ đóng đinh tán, đóng chốt, v.v...hoạt động bằng sức nổ của thuốc nổ (nhóm 82.05).",
+            "vanTay": "6df6765d5c041758e64844b8a0a4c6ec1c9cdfd72ac5e4eb606d7388fd2aad3f"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:9306",
+        "tenNhom": "Bom, lựu đạn, ngư lôi, mìn, tên lửa và các loại đạn dược tương tự và bộ phận của chúng; đạn cát tút (cartridge) và các loại đạn khác và đầu đạn và các bộ phận của chúng, kể cả nùi đạn gém và nùi đạn cát tút (cartridge)",
+        "phanRanh": "Súng cầm tay thuộc 93.03; đạn cát tút và mũi lao của các súng này thuộc 93.06.",
+        "canCu": [
+          {
+            "idCau": "bieu:9306#1",
+            "trich": "Bom, lựu đạn, ngư lôi, mìn, tên lửa và các loại đạn dược tương tự và bộ phận của chúng; đạn cát tút (cartridge) và các loại đạn khác và đầu đạn và các bộ phận của chúng, kể cả nùi đạn gém và nùi đạn cát tút (cartridge)",
+            "vanTay": "d4cf07d89d254996877c07fae5e724f0dd751e232c142e58ddb89a74d9294d82"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [],
+    "trucPhanNhom": [
+      {
+        "truc": "Chủng loại súng/thiết bị đốt thuốc nổ 93.03",
+        "giaTri": [
+          "9303.10 (nạp đạn phía nòng)",
+          "9303.20 (shotgun thể thao/săn/bắn bia & kết hợp)",
+          "9303.30 (súng trường thể thao/săn/bắn bia)",
+          "9303.90 (pháo hiệu, súng giả, giết mổ, phóng dây/lao, báo động...)"
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:9303:8101",
+      "nut": "bieu:9303",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiSanPham9303",
+      "tap": [
+        "súng cầm tay khác và thiết bị đốt thuốc nổ đã nạp (trừ 93.01, 93.02)"
+      ],
+      "daTri": false,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9303:ct:1#1",
+      "moNguonVanTay": "7a27e1efae590349ddc2fef57c8d804d62614f6432ddc3ffde5a1835a77def39",
+      "cauHoi": "Sản phẩm có phải là súng cầm tay khác hoặc thiết bị tương tự hoạt động bằng cách đốt cháy thuốc nổ đã nạp (không thuộc 93.01, 93.02 và 82.05) không?",
+      "trich": "Súng cầm tay (firearm) khác và các loại tương tự hoạt động bằng cách đốt cháy lượng thuốc nổ đã nạp (ví dụ, súng shotgun thể thao và súng trường thể thao, súng cầm tay nạp đạn phía nòng, súng lục bắn pháo hiệu và các loại khác được thiết kế chỉ để phóng pháo hiệu, súng lục và súng lục ổ quay để bắn đạn giả, súng bắn gia súc giết mổ, súng phóng dây)",
+      "nguon": "bieu:9303#1",
+      "vanTay": "23c7233ba279be4cb5307f0b134b3c2cf28cfd08e1f7397912a5f1da79ca9756"
+    },
+    {
+      "id": "hs:bieu:930310:8101",
+      "nut": "bieu:930310",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9303:ct:7#1",
+      "moNguonVanTay": "b47643b5e335d264e155e73913dab32addc0c850a08f1797fa9162416e9e20c5",
+      "cauHoi": "Súng này có phải là súng cầm tay nạp đạn phía nòng (muzzle-loading firearm) không?",
+      "trich": "- Súng cầm tay nạp đạn phía nòng",
+      "nguon": "bieu:930310#1",
+      "vanTay": "f9a693da458e3914a1066f9bacc954e226c2ebd39c2d1cf6af5de9b6210a8af3"
+    },
+    {
+      "id": "hs:bieu:93031000:8101",
+      "nut": "bieu:93031000",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9303:ct:7#1",
+      "moNguonVanTay": "b47643b5e335d264e155e73913dab32addc0c850a08f1797fa9162416e9e20c5",
+      "cauHoi": "Súng này có phải là súng cầm tay nạp đạn phía nòng không?",
+      "trich": "- Súng cầm tay nạp đạn phía nòng",
+      "nguon": "bieu:93031000#1",
+      "vanTay": "f9a693da458e3914a1066f9bacc954e226c2ebd39c2d1cf6af5de9b6210a8af3"
+    },
+    {
+      "id": "hs:bieu:930320:8101",
+      "nut": "bieu:930320",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9303:ct:3#2",
+      "moNguonVanTay": "50391b6d4f11e408b725f3029d480a99f5cab6f6b3e7a0a2e93962a31025286c",
+      "cauHoi": "Súng này có phải là súng shotgun thể thao, súng shotgun săn hoặc bắn bia (kể cả súng trường - shotgun kết hợp) không?",
+      "trich": "- Súng shotgun thể thao, súng shotgun săn hoặc súng shotgun bắn bia khác, kể cả súng trường - shotgun kết hợp (combination shotgun-rifles):",
+      "nguon": "bieu:930320#1",
+      "vanTay": "e1503c5f9d8c0c03c60dc333a2378cdc288442e9770d798b9f7ef0575953e10e"
+    },
+    {
+      "id": "hs:bieu:93032010:8101",
+      "nut": "bieu:93032010",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Súng shotgun này có phải là loại thiết kế dùng cho mục đích săn bắn (súng shotgun săn) thay vì bắn bia/thể thao không?",
+      "trich": "- - Súng shotgun săn (SEN)",
+      "nguon": "bieu:93032010#1",
+      "vanTay": "d31a092d6dd4ff4f4660ea7f5138a590a74ee65fcc4321715d6c95077030a3f4"
+    },
+    {
+      "id": "hs:bieu:930330:8101",
+      "nut": "bieu:930330",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9303:ct:3#1",
+      "moNguonVanTay": "44ac43601fe8bc35357ee269ddc8325c2e49c72b33066b9f3de9ff61990618d4",
+      "cauHoi": "Súng này có phải là súng trường thể thao, súng trường săn hoặc súng trường bắn bia khác (không thuộc 9303.10 và 9303.20) không?",
+      "trich": "- Súng trường thể thao, súng trường săn hoặc súng trường bắn bia khác:",
+      "nguon": "bieu:930330#1",
+      "vanTay": "aea1f34dca7a421cf0d1801f48a9ed0d4c5ecb99b8b44604d36a255a231300cd"
+    },
+    {
+      "id": "hs:bieu:93033010:8101",
+      "nut": "bieu:93033010",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Súng trường này có phải là loại thiết kế dùng cho mục đích săn bắn (súng trường săn) thay vì thể thao/bắn bia không?",
+      "trich": "- - Súng trường săn",
+      "nguon": "bieu:93033010#1",
+      "vanTay": "64e4bac82b7d7af4e35ad67c44392aa7ed267a712e478977580ffc7f071fab63"
+    },
+    {
+      "id": "hs:bieu:93039010:8101",
+      "nut": "bieu:93039010",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9303:ct:8#1",
+      "moNguonVanTay": "f38b0f9ed7b3bf9ecf660dbb4f7e55b9d61960ab2a781725e7aa62bd626d01f2",
+      "cauHoi": "Thiết bị này có phải là súng lục bắn pháo hiệu hoặc loại khác được thiết kế chỉ để phóng pháo hiệu (và không thuộc cỡ 23 mm hay 26,5 mm) không?",
+      "trich": "Súng lục bắn pháo hiệu và các loại khác được thiết kế chỉ để phóng pháo hiệu",
+      "nguon": "bieu:93039010#1",
+      "vanTay": "409957b4d5e48ac9d65b3c962744f7ac9df78ead7d9aeb14d8ddf1222f4c715c"
+    },
+    {
+      "id": "hs:bieu:93039010:8102",
+      "nut": "bieu:93039010",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "SO",
+      "nguong": "hs:bieu:93039010:9301",
+      "mo": "NGUONG",
+      "cauHoi": "Cỡ nòng của súng phóng pháo hiệu này có từ 20 mm trở lên (≥ 20 mm) nhưng khác cỡ 23 mm và 26,5 mm không?",
+      "trich": "cỡ nòng từ 20 mm trở lên nhưng trừ cỡ 23 mm và 26,5 mm",
+      "nguon": "bieu:93039010#1",
+      "vanTay": "409957b4d5e48ac9d65b3c962744f7ac9df78ead7d9aeb14d8ddf1222f4c715c"
+    },
+    {
+      "id": "hs:bieu:9303:8150",
+      "nut": "bieu:9303",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:930310",
+        "bieu:930390"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác:",
+      "nguon": "bieu:930390#1",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:9303:8151",
+      "nut": "bieu:9303",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:930320",
+        "bieu:930390"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác:",
+      "nguon": "bieu:930390#1",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:9303:8152",
+      "nut": "bieu:9303",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:930330",
+        "bieu:930390"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác:",
+      "nguon": "bieu:930390#1",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:9303:8153",
+      "nut": "bieu:9303",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:930310",
+        "bieu:930320"
+      ],
+      "cach": "CHU_GIAI",
+      "trich": "(3) Súng cầm tay nạp đạn (thuốc súng đen) phía nòng được thiết kế không phải để bắn đạn và cũng không thể bắn đạn.",
+      "nguon": "nhom:9303:ct:7#1",
+      "vanTay": "b47643b5e335d264e155e73913dab32addc0c850a08f1797fa9162416e9e20c5"
+    },
+    {
+      "id": "hs:bieu:9303:8154",
+      "nut": "bieu:9303",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:930310",
+        "bieu:930330"
+      ],
+      "cach": "CHU_GIAI",
+      "trich": "(3) Súng cầm tay nạp đạn (thuốc súng đen) phía nòng được thiết kế không phải để bắn đạn và cũng không thể bắn đạn.",
+      "nguon": "nhom:9303:ct:7#1",
+      "vanTay": "b47643b5e335d264e155e73913dab32addc0c850a08f1797fa9162416e9e20c5"
+    },
+    {
+      "id": "hs:bieu:9303:8155",
+      "nut": "bieu:9303",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:930320",
+        "bieu:930330"
+      ],
+      "cach": "CHU_GIAI",
+      "trich": "Súng trường thể thao và súng trường đi săn thường có nhiều hơn một nòng súng, đôi khi có một nòng nhẵn và một nòng có rãnh xoắn và cũng có loại có nòng thay đổi được (có rãnh xoắn và nhẵn). ",
+      "nguon": "nhom:9303:ct:3#2",
+      "vanTay": "50391b6d4f11e408b725f3029d480a99f5cab6f6b3e7a0a2e93962a31025286c"
+    },
+    {
+      "id": "hs:bieu:930320:8150",
+      "nut": "bieu:930320",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:93032010",
+        "bieu:93032090"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:93032090#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:930330:8150",
+      "nut": "bieu:930330",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:93033010",
+        "bieu:93033090"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:93033090#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:930390:8150",
+      "nut": "bieu:930390",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:93039010",
+        "bieu:93039090"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:93039090#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:9303:8199",
+      "nut": "bieu:9303",
+      "loai": "CANH_TRANH",
+      "nhomCanhTranh": [
+        "bieu:9302",
+        "bieu:8205",
+        "bieu:9306"
+      ],
+      "phepThu": [
+        {
+          "nguon": "nhom:9303:ct:11#1",
+          "trich": "Nhóm này không bao gồm loại súng bắn đạn (thường là loại đạn cỡ lớn), đôi khi dùng để giết súc vật (nhóm 93.02).",
+          "vanTay": "699b28a1670822260d2ec7d82dfa5c2f2b810cba88ce70e0f715c2412cc3efee",
+          "nhom": "bieu:9302"
+        },
+        {
+          "nguon": "nhom:9303:ct:16#1",
+          "trich": "Nhóm này không bao gồm những dụng cụ đóng đinh tán, đóng chốt, v.v...hoạt động bằng sức nổ của thuốc nổ (nhóm 82.05).",
+          "vanTay": "6df6765d5c041758e64844b8a0a4c6ec1c9cdfd72ac5e4eb606d7388fd2aad3f",
+          "nhom": "bieu:8205"
+        },
+        {
+          "nguon": "bieu:9306#1",
+          "trich": "Bom, lựu đạn, ngư lôi, mìn, tên lửa và các loại đạn dược tương tự và bộ phận của chúng; đạn cát tút (cartridge) và các loại đạn khác và đầu đạn và các bộ phận của chúng, kể cả nùi đạn gém và nùi đạn cát tút (cartridge)",
+          "vanTay": "d4cf07d89d254996877c07fae5e724f0dd751e232c142e58ddb89a74d9294d82",
+          "nhom": "bieu:9306"
+        }
+      ],
+      "trich": "Súng cầm tay (firearm) khác và các loại tương tự hoạt động bằng cách đốt cháy lượng thuốc nổ đã nạp (ví dụ, súng shotgun thể thao và súng trường thể thao, súng cầm tay nạp đạn phía nòng, súng lục bắn pháo hiệu và các loại khác được thiết kế chỉ để phóng pháo hiệu, súng lục và súng lục ổ quay để bắn đạn giả, súng bắn gia súc giết mổ, súng phóng dây)",
+      "nguon": "bieu:9303#1",
+      "vanTay": "23c7233ba279be4cb5307f0b134b3c2cf28cfd08e1f7397912a5f1da79ca9756"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:930310",
+      "maSo": "930310",
+      "cap": 6,
+      "ten": "- Súng cầm tay nạp đạn phía nòng",
+      "laLoaiKhac": false,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "CAN_DU_KIEN_KHACH",
+      "lyDo": "Cần làm rõ điều kiện chưa đóng (hs:bieu:9303:8101) để chốt bieu:930310.",
+      "cauHoi": "Sản phẩm có phải là súng cầm tay khác hoặc thiết bị tương tự hoạt động bằng cách đốt cháy thuốc nổ đã nạp (không thuộc 93.01, 93.02 và 82.05) không?",
+      "dieuKienIds": [
+        "hs:bieu:9303:8101",
+        "hs:bieu:930310:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:930320",
+          "idCau": "bieu:930310#1",
+          "trich": "- Súng cầm tay nạp đạn phía nòng"
+        },
+        {
+          "anhEm": "bieu:930330",
+          "idCau": "bieu:930310#1",
+          "trich": "- Súng cầm tay nạp đạn phía nòng"
+        },
+        {
+          "anhEm": "bieu:930390",
+          "idCau": "bieu:930310#1",
+          "trich": "- Súng cầm tay nạp đạn phía nòng"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:930310#1",
+          "trich": "- Súng cầm tay nạp đạn phía nòng"
+        },
+        {
+          "idCau": "bieu:9303#1",
+          "trich": "Súng cầm tay (firearm) khác và các loại tương tự hoạt động bằng cách đốt cháy lượng thuốc nổ đã nạp (ví dụ, súng shotgun thể thao và súng trường thể thao, súng cầm tay nạp đạn phía nòng, súng lục bắn pháo hiệu và các loại khác được thiết kế chỉ để phóng pháo hiệu, súng lục và súng lục ổ quay để bắn đạn giả, súng bắn gia súc giết mổ, súng phóng dây)"
+        },
+        {
+          "idCau": "bieu:930320#1",
+          "trich": "- Súng shotgun thể thao, súng shotgun săn hoặc súng shotgun bắn bia khác, kể cả súng trường - shotgun kết hợp (combination shotgun-rifles):"
+        },
+        {
+          "idCau": "bieu:930330#1",
+          "trich": "- Súng trường thể thao, súng trường săn hoặc súng trường bắn bia khác:"
+        },
+        {
+          "idCau": "bieu:930390#1",
+          "trich": "- Loại khác:"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:930320",
+      "maSo": "930320",
+      "cap": 6,
+      "ten": "- Súng shotgun thể thao, súng shotgun săn hoặc súng shotgun bắn bia khác, kể cả súng trường - shotgun kết hợp (combination shotgun-rifles):",
+      "laLoaiKhac": false,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "CAN_DU_KIEN_KHACH",
+      "lyDo": "Cần làm rõ điều kiện chưa đóng (hs:bieu:9303:8101) để chốt bieu:930320.",
+      "cauHoi": "Sản phẩm có phải là súng cầm tay khác hoặc thiết bị tương tự hoạt động bằng cách đốt cháy thuốc nổ đã nạp (không thuộc 93.01, 93.02 và 82.05) không?",
+      "dieuKienIds": [
+        "hs:bieu:9303:8101",
+        "hs:bieu:930320:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:930310",
+          "idCau": "bieu:930320#1",
+          "trich": "- Súng shotgun thể thao, súng shotgun săn hoặc súng shotgun bắn bia khác, kể cả súng trường - shotgun kết hợp (combination shotgun-rifles):"
+        },
+        {
+          "anhEm": "bieu:930330",
+          "idCau": "bieu:930320#1",
+          "trich": "- Súng shotgun thể thao, súng shotgun săn hoặc súng shotgun bắn bia khác, kể cả súng trường - shotgun kết hợp (combination shotgun-rifles):"
+        },
+        {
+          "anhEm": "bieu:930390",
+          "idCau": "bieu:930320#1",
+          "trich": "- Súng shotgun thể thao, súng shotgun săn hoặc súng shotgun bắn bia khác, kể cả súng trường - shotgun kết hợp (combination shotgun-rifles):"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:930320#1",
+          "trich": "- Súng shotgun thể thao, súng shotgun săn hoặc súng shotgun bắn bia khác, kể cả súng trường - shotgun kết hợp (combination shotgun-rifles):"
+        },
+        {
+          "idCau": "bieu:9303#1",
+          "trich": "Súng cầm tay (firearm) khác và các loại tương tự hoạt động bằng cách đốt cháy lượng thuốc nổ đã nạp (ví dụ, súng shotgun thể thao và súng trường thể thao, súng cầm tay nạp đạn phía nòng, súng lục bắn pháo hiệu và các loại khác được thiết kế chỉ để phóng pháo hiệu, súng lục và súng lục ổ quay để bắn đạn giả, súng bắn gia súc giết mổ, súng phóng dây)"
+        },
+        {
+          "idCau": "bieu:930310#1",
+          "trich": "- Súng cầm tay nạp đạn phía nòng"
+        },
+        {
+          "idCau": "bieu:930330#1",
+          "trich": "- Súng trường thể thao, súng trường săn hoặc súng trường bắn bia khác:"
+        },
+        {
+          "idCau": "bieu:930390#1",
+          "trich": "- Loại khác:"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:930330",
+      "maSo": "930330",
+      "cap": 6,
+      "ten": "- Súng trường thể thao, súng trường săn hoặc súng trường bắn bia khác:",
+      "laLoaiKhac": false,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "CAN_DU_KIEN_KHACH",
+      "lyDo": "Cần làm rõ điều kiện chưa đóng (hs:bieu:9303:8101) để chốt bieu:930330.",
+      "cauHoi": "Sản phẩm có phải là súng cầm tay khác hoặc thiết bị tương tự hoạt động bằng cách đốt cháy thuốc nổ đã nạp (không thuộc 93.01, 93.02 và 82.05) không?",
+      "dieuKienIds": [
+        "hs:bieu:9303:8101",
+        "hs:bieu:930330:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:930310",
+          "idCau": "bieu:930330#1",
+          "trich": "- Súng trường thể thao, súng trường săn hoặc súng trường bắn bia khác:"
+        },
+        {
+          "anhEm": "bieu:930320",
+          "idCau": "bieu:930330#1",
+          "trich": "- Súng trường thể thao, súng trường săn hoặc súng trường bắn bia khác:"
+        },
+        {
+          "anhEm": "bieu:930390",
+          "idCau": "bieu:930330#1",
+          "trich": "- Súng trường thể thao, súng trường săn hoặc súng trường bắn bia khác:"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:930330#1",
+          "trich": "- Súng trường thể thao, súng trường săn hoặc súng trường bắn bia khác:"
+        },
+        {
+          "idCau": "bieu:9303#1",
+          "trich": "Súng cầm tay (firearm) khác và các loại tương tự hoạt động bằng cách đốt cháy lượng thuốc nổ đã nạp (ví dụ, súng shotgun thể thao và súng trường thể thao, súng cầm tay nạp đạn phía nòng, súng lục bắn pháo hiệu và các loại khác được thiết kế chỉ để phóng pháo hiệu, súng lục và súng lục ổ quay để bắn đạn giả, súng bắn gia súc giết mổ, súng phóng dây)"
+        },
+        {
+          "idCau": "bieu:930310#1",
+          "trich": "- Súng cầm tay nạp đạn phía nòng"
+        },
+        {
+          "idCau": "bieu:930320#1",
+          "trich": "- Súng shotgun thể thao, súng shotgun săn hoặc súng shotgun bắn bia khác, kể cả súng trường - shotgun kết hợp (combination shotgun-rifles):"
+        },
+        {
+          "idCau": "bieu:930390#1",
+          "trich": "- Loại khác:"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:930390",
+      "maSo": "930390",
+      "cap": 6,
+      "ten": "- Loại khác:",
+      "laLoaiKhac": true,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "CAN_DU_KIEN_KHACH",
+      "lyDo": "Cần làm rõ điều kiện chưa đóng (hs:bieu:9303:8101) để chốt bieu:930390.",
+      "cauHoi": "Sản phẩm có phải là súng cầm tay khác hoặc thiết bị tương tự hoạt động bằng cách đốt cháy thuốc nổ đã nạp (không thuộc 93.01, 93.02 và 82.05) không?",
+      "dieuKienIds": [
+        "hs:bieu:9303:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:930310",
+          "idCau": "bieu:930310#1",
+          "trich": "- Súng cầm tay nạp đạn phía nòng"
+        },
+        {
+          "anhEm": "bieu:930320",
+          "idCau": "bieu:930320#1",
+          "trich": "- Súng shotgun thể thao, súng shotgun săn hoặc súng shotgun bắn bia khác, kể cả súng trường - shotgun kết hợp (combination shotgun-rifles):"
+        },
+        {
+          "anhEm": "bieu:930330",
+          "idCau": "bieu:930330#1",
+          "trich": "- Súng trường thể thao, súng trường săn hoặc súng trường bắn bia khác:"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:930390#1",
+          "trich": "- Loại khác:"
+        },
+        {
+          "idCau": "bieu:9303#1",
+          "trich": "Súng cầm tay (firearm) khác và các loại tương tự hoạt động bằng cách đốt cháy lượng thuốc nổ đã nạp (ví dụ, súng shotgun thể thao và súng trường thể thao, súng cầm tay nạp đạn phía nòng, súng lục bắn pháo hiệu và các loại khác được thiết kế chỉ để phóng pháo hiệu, súng lục và súng lục ổ quay để bắn đạn giả, súng bắn gia súc giết mổ, súng phóng dây)"
+        },
+        {
+          "idCau": "bieu:930310#1",
+          "trich": "- Súng cầm tay nạp đạn phía nòng"
+        },
+        {
+          "idCau": "bieu:930320#1",
+          "trich": "- Súng shotgun thể thao, súng shotgun săn hoặc súng shotgun bắn bia khác, kể cả súng trường - shotgun kết hợp (combination shotgun-rifles):"
+        },
+        {
+          "idCau": "bieu:930330#1",
+          "trich": "- Súng trường thể thao, súng trường săn hoặc súng trường bắn bia khác:"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:93031000",
+      "maSo": "93031000",
+      "cap": 8,
+      "ten": "- Súng cầm tay nạp đạn phía nòng",
+      "laLoaiKhac": false,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "CAN_DU_KIEN_KHACH",
+      "lyDo": "Cần làm rõ điều kiện chưa đóng (hs:bieu:9303:8101) để chốt bieu:93031000.",
+      "cauHoi": "Sản phẩm có phải là súng cầm tay khác hoặc thiết bị tương tự hoạt động bằng cách đốt cháy thuốc nổ đã nạp (không thuộc 93.01, 93.02 và 82.05) không?",
+      "dieuKienIds": [
+        "hs:bieu:9303:8101",
+        "hs:bieu:930310:8101",
+        "hs:bieu:93031000:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:930320",
+          "idCau": "bieu:930310#1",
+          "trich": "- Súng cầm tay nạp đạn phía nòng"
+        },
+        {
+          "anhEm": "bieu:930330",
+          "idCau": "bieu:930310#1",
+          "trich": "- Súng cầm tay nạp đạn phía nòng"
+        },
+        {
+          "anhEm": "bieu:930390",
+          "idCau": "bieu:930310#1",
+          "trich": "- Súng cầm tay nạp đạn phía nòng"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:93031000#1",
+          "trich": "- Súng cầm tay nạp đạn phía nòng"
+        },
+        {
+          "idCau": "bieu:9303#1",
+          "trich": "Súng cầm tay (firearm) khác và các loại tương tự hoạt động bằng cách đốt cháy lượng thuốc nổ đã nạp (ví dụ, súng shotgun thể thao và súng trường thể thao, súng cầm tay nạp đạn phía nòng, súng lục bắn pháo hiệu và các loại khác được thiết kế chỉ để phóng pháo hiệu, súng lục và súng lục ổ quay để bắn đạn giả, súng bắn gia súc giết mổ, súng phóng dây)"
+        },
+        {
+          "idCau": "bieu:930310#1",
+          "trich": "- Súng cầm tay nạp đạn phía nòng"
+        },
+        {
+          "idCau": "bieu:930320#1",
+          "trich": "- Súng shotgun thể thao, súng shotgun săn hoặc súng shotgun bắn bia khác, kể cả súng trường - shotgun kết hợp (combination shotgun-rifles):"
+        },
+        {
+          "idCau": "bieu:930330#1",
+          "trich": "- Súng trường thể thao, súng trường săn hoặc súng trường bắn bia khác:"
+        },
+        {
+          "idCau": "bieu:930390#1",
+          "trich": "- Loại khác:"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:93032010",
+      "maSo": "93032010",
+      "cap": 8,
+      "ten": "- - Súng shotgun săn (SEN)",
+      "laLoaiKhac": false,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "CAN_DU_KIEN_KHACH",
+      "lyDo": "Cần làm rõ điều kiện chưa đóng (hs:bieu:9303:8101, hs:bieu:93032010:8101) để chốt bieu:93032010.",
+      "cauHoi": "Sản phẩm có phải là súng cầm tay khác hoặc thiết bị tương tự hoạt động bằng cách đốt cháy thuốc nổ đã nạp (không thuộc 93.01, 93.02 và 82.05) không? Súng shotgun này có phải là loại thiết kế dùng cho mục đích săn bắn (súng shotgun săn) thay vì bắn bia/thể thao không?",
+      "dieuKienIds": [
+        "hs:bieu:9303:8101",
+        "hs:bieu:930320:8101",
+        "hs:bieu:93032010:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:930310",
+          "idCau": "bieu:930320#1",
+          "trich": "- Súng shotgun thể thao, súng shotgun săn hoặc súng shotgun bắn bia khác, kể cả súng trường - shotgun kết hợp (combination shotgun-rifles):"
+        },
+        {
+          "anhEm": "bieu:930330",
+          "idCau": "bieu:930320#1",
+          "trich": "- Súng shotgun thể thao, súng shotgun săn hoặc súng shotgun bắn bia khác, kể cả súng trường - shotgun kết hợp (combination shotgun-rifles):"
+        },
+        {
+          "anhEm": "bieu:930390",
+          "idCau": "bieu:930320#1",
+          "trich": "- Súng shotgun thể thao, súng shotgun săn hoặc súng shotgun bắn bia khác, kể cả súng trường - shotgun kết hợp (combination shotgun-rifles):"
+        },
+        {
+          "anhEm": "bieu:93032090",
+          "idCau": "bieu:93032010#1",
+          "trich": "- - Súng shotgun săn (SEN)"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:93032010#1",
+          "trich": "- - Súng shotgun săn (SEN)"
+        },
+        {
+          "idCau": "bieu:9303#1",
+          "trich": "Súng cầm tay (firearm) khác và các loại tương tự hoạt động bằng cách đốt cháy lượng thuốc nổ đã nạp (ví dụ, súng shotgun thể thao và súng trường thể thao, súng cầm tay nạp đạn phía nòng, súng lục bắn pháo hiệu và các loại khác được thiết kế chỉ để phóng pháo hiệu, súng lục và súng lục ổ quay để bắn đạn giả, súng bắn gia súc giết mổ, súng phóng dây)"
+        },
+        {
+          "idCau": "bieu:930320#1",
+          "trich": "- Súng shotgun thể thao, súng shotgun săn hoặc súng shotgun bắn bia khác, kể cả súng trường - shotgun kết hợp (combination shotgun-rifles):"
+        },
+        {
+          "idCau": "bieu:930310#1",
+          "trich": "- Súng cầm tay nạp đạn phía nòng"
+        },
+        {
+          "idCau": "bieu:930330#1",
+          "trich": "- Súng trường thể thao, súng trường săn hoặc súng trường bắn bia khác:"
+        },
+        {
+          "idCau": "bieu:930390#1",
+          "trich": "- Loại khác:"
+        },
+        {
+          "idCau": "bieu:93032090#1",
+          "trich": "- - Loại khác"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:93032090",
+      "maSo": "93032090",
+      "cap": 8,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "CAN_DU_KIEN_KHACH",
+      "lyDo": "Cần làm rõ điều kiện chưa đóng (hs:bieu:9303:8101, hs:bieu:93032010:8101) để chốt bieu:93032090.",
+      "cauHoi": "Sản phẩm có phải là súng cầm tay khác hoặc thiết bị tương tự hoạt động bằng cách đốt cháy thuốc nổ đã nạp (không thuộc 93.01, 93.02 và 82.05) không? Súng shotgun này có phải là loại thiết kế dùng cho mục đích săn bắn (súng shotgun săn) thay vì bắn bia/thể thao không?",
+      "dieuKienIds": [
+        "hs:bieu:9303:8101",
+        "hs:bieu:930320:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:930310",
+          "idCau": "bieu:930320#1",
+          "trich": "- Súng shotgun thể thao, súng shotgun săn hoặc súng shotgun bắn bia khác, kể cả súng trường - shotgun kết hợp (combination shotgun-rifles):"
+        },
+        {
+          "anhEm": "bieu:930330",
+          "idCau": "bieu:930320#1",
+          "trich": "- Súng shotgun thể thao, súng shotgun săn hoặc súng shotgun bắn bia khác, kể cả súng trường - shotgun kết hợp (combination shotgun-rifles):"
+        },
+        {
+          "anhEm": "bieu:930390",
+          "idCau": "bieu:930320#1",
+          "trich": "- Súng shotgun thể thao, súng shotgun săn hoặc súng shotgun bắn bia khác, kể cả súng trường - shotgun kết hợp (combination shotgun-rifles):"
+        },
+        {
+          "anhEm": "bieu:93032010",
+          "idCau": "bieu:93032010#1",
+          "trich": "- - Súng shotgun săn (SEN)"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:93032090#1",
+          "trich": "- - Loại khác"
+        },
+        {
+          "idCau": "bieu:9303#1",
+          "trich": "Súng cầm tay (firearm) khác và các loại tương tự hoạt động bằng cách đốt cháy lượng thuốc nổ đã nạp (ví dụ, súng shotgun thể thao và súng trường thể thao, súng cầm tay nạp đạn phía nòng, súng lục bắn pháo hiệu và các loại khác được thiết kế chỉ để phóng pháo hiệu, súng lục và súng lục ổ quay để bắn đạn giả, súng bắn gia súc giết mổ, súng phóng dây)"
+        },
+        {
+          "idCau": "bieu:930320#1",
+          "trich": "- Súng shotgun thể thao, súng shotgun săn hoặc súng shotgun bắn bia khác, kể cả súng trường - shotgun kết hợp (combination shotgun-rifles):"
+        },
+        {
+          "idCau": "bieu:930310#1",
+          "trich": "- Súng cầm tay nạp đạn phía nòng"
+        },
+        {
+          "idCau": "bieu:930330#1",
+          "trich": "- Súng trường thể thao, súng trường săn hoặc súng trường bắn bia khác:"
+        },
+        {
+          "idCau": "bieu:930390#1",
+          "trich": "- Loại khác:"
+        },
+        {
+          "idCau": "bieu:93032010#1",
+          "trich": "- - Súng shotgun săn (SEN)"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:93033010",
+      "maSo": "93033010",
+      "cap": 8,
+      "ten": "- - Súng trường săn",
+      "laLoaiKhac": false,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "CAN_DU_KIEN_KHACH",
+      "lyDo": "Cần làm rõ điều kiện chưa đóng (hs:bieu:9303:8101, hs:bieu:93033010:8101) để chốt bieu:93033010.",
+      "cauHoi": "Sản phẩm có phải là súng cầm tay khác hoặc thiết bị tương tự hoạt động bằng cách đốt cháy thuốc nổ đã nạp (không thuộc 93.01, 93.02 và 82.05) không? Súng trường này có phải là loại thiết kế dùng cho mục đích săn bắn (súng trường săn) thay vì thể thao/bắn bia không?",
+      "dieuKienIds": [
+        "hs:bieu:9303:8101",
+        "hs:bieu:930330:8101",
+        "hs:bieu:93033010:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:930310",
+          "idCau": "bieu:930330#1",
+          "trich": "- Súng trường thể thao, súng trường săn hoặc súng trường bắn bia khác:"
+        },
+        {
+          "anhEm": "bieu:930320",
+          "idCau": "bieu:930330#1",
+          "trich": "- Súng trường thể thao, súng trường săn hoặc súng trường bắn bia khác:"
+        },
+        {
+          "anhEm": "bieu:930390",
+          "idCau": "bieu:930330#1",
+          "trich": "- Súng trường thể thao, súng trường săn hoặc súng trường bắn bia khác:"
+        },
+        {
+          "anhEm": "bieu:93033090",
+          "idCau": "bieu:93033010#1",
+          "trich": "- - Súng trường săn"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:93033010#1",
+          "trich": "- - Súng trường săn"
+        },
+        {
+          "idCau": "bieu:9303#1",
+          "trich": "Súng cầm tay (firearm) khác và các loại tương tự hoạt động bằng cách đốt cháy lượng thuốc nổ đã nạp (ví dụ, súng shotgun thể thao và súng trường thể thao, súng cầm tay nạp đạn phía nòng, súng lục bắn pháo hiệu và các loại khác được thiết kế chỉ để phóng pháo hiệu, súng lục và súng lục ổ quay để bắn đạn giả, súng bắn gia súc giết mổ, súng phóng dây)"
+        },
+        {
+          "idCau": "bieu:930330#1",
+          "trich": "- Súng trường thể thao, súng trường săn hoặc súng trường bắn bia khác:"
+        },
+        {
+          "idCau": "bieu:930310#1",
+          "trich": "- Súng cầm tay nạp đạn phía nòng"
+        },
+        {
+          "idCau": "bieu:930320#1",
+          "trich": "- Súng shotgun thể thao, súng shotgun săn hoặc súng shotgun bắn bia khác, kể cả súng trường - shotgun kết hợp (combination shotgun-rifles):"
+        },
+        {
+          "idCau": "bieu:930390#1",
+          "trich": "- Loại khác:"
+        },
+        {
+          "idCau": "bieu:93033090#1",
+          "trich": "- - Loại khác"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:93033090",
+      "maSo": "93033090",
+      "cap": 8,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "CAN_DU_KIEN_KHACH",
+      "lyDo": "Cần làm rõ điều kiện chưa đóng (hs:bieu:9303:8101, hs:bieu:93033010:8101) để chốt bieu:93033090.",
+      "cauHoi": "Sản phẩm có phải là súng cầm tay khác hoặc thiết bị tương tự hoạt động bằng cách đốt cháy thuốc nổ đã nạp (không thuộc 93.01, 93.02 và 82.05) không? Súng trường này có phải là loại thiết kế dùng cho mục đích săn bắn (súng trường săn) thay vì thể thao/bắn bia không?",
+      "dieuKienIds": [
+        "hs:bieu:9303:8101",
+        "hs:bieu:930330:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:930310",
+          "idCau": "bieu:930330#1",
+          "trich": "- Súng trường thể thao, súng trường săn hoặc súng trường bắn bia khác:"
+        },
+        {
+          "anhEm": "bieu:930320",
+          "idCau": "bieu:930330#1",
+          "trich": "- Súng trường thể thao, súng trường săn hoặc súng trường bắn bia khác:"
+        },
+        {
+          "anhEm": "bieu:930390",
+          "idCau": "bieu:930330#1",
+          "trich": "- Súng trường thể thao, súng trường săn hoặc súng trường bắn bia khác:"
+        },
+        {
+          "anhEm": "bieu:93033010",
+          "idCau": "bieu:93033010#1",
+          "trich": "- - Súng trường săn"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:93033090#1",
+          "trich": "- - Loại khác"
+        },
+        {
+          "idCau": "bieu:9303#1",
+          "trich": "Súng cầm tay (firearm) khác và các loại tương tự hoạt động bằng cách đốt cháy lượng thuốc nổ đã nạp (ví dụ, súng shotgun thể thao và súng trường thể thao, súng cầm tay nạp đạn phía nòng, súng lục bắn pháo hiệu và các loại khác được thiết kế chỉ để phóng pháo hiệu, súng lục và súng lục ổ quay để bắn đạn giả, súng bắn gia súc giết mổ, súng phóng dây)"
+        },
+        {
+          "idCau": "bieu:930330#1",
+          "trich": "- Súng trường thể thao, súng trường săn hoặc súng trường bắn bia khác:"
+        },
+        {
+          "idCau": "bieu:930310#1",
+          "trich": "- Súng cầm tay nạp đạn phía nòng"
+        },
+        {
+          "idCau": "bieu:930320#1",
+          "trich": "- Súng shotgun thể thao, súng shotgun săn hoặc súng shotgun bắn bia khác, kể cả súng trường - shotgun kết hợp (combination shotgun-rifles):"
+        },
+        {
+          "idCau": "bieu:930390#1",
+          "trich": "- Loại khác:"
+        },
+        {
+          "idCau": "bieu:93033010#1",
+          "trich": "- - Súng trường săn"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:93039010",
+      "maSo": "93039010",
+      "cap": 8,
+      "ten": "- - Súng lục bắn pháo hiệu và các loại khác được thiết kế chỉ để phóng pháo hiệu có cỡ nòng từ 20 mm trở lên nhưng trừ cỡ 23 mm và 26,5 mm",
+      "laLoaiKhac": false,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "CAN_DU_KIEN_KHACH",
+      "lyDo": "Cần làm rõ điều kiện chưa đóng (hs:bieu:9303:8101, hs:bieu:93039010:8101) để chốt bieu:93039010.",
+      "cauHoi": "Sản phẩm có phải là súng cầm tay khác hoặc thiết bị tương tự hoạt động bằng cách đốt cháy thuốc nổ đã nạp (không thuộc 93.01, 93.02 và 82.05) không? Thiết bị này có phải là súng lục bắn pháo hiệu hoặc loại khác được thiết kế chỉ để phóng pháo hiệu (và không thuộc cỡ 23 mm hay 26,5 mm) không?",
+      "dieuKienIds": [
+        "hs:bieu:9303:8101",
+        "hs:bieu:93039010:8101",
+        "hs:bieu:93039010:8102"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:930310",
+          "idCau": "bieu:930310#1",
+          "trich": "- Súng cầm tay nạp đạn phía nòng"
+        },
+        {
+          "anhEm": "bieu:930320",
+          "idCau": "bieu:930320#1",
+          "trich": "- Súng shotgun thể thao, súng shotgun săn hoặc súng shotgun bắn bia khác, kể cả súng trường - shotgun kết hợp (combination shotgun-rifles):"
+        },
+        {
+          "anhEm": "bieu:930330",
+          "idCau": "bieu:930330#1",
+          "trich": "- Súng trường thể thao, súng trường săn hoặc súng trường bắn bia khác:"
+        },
+        {
+          "anhEm": "bieu:93039090",
+          "idCau": "bieu:93039010#1",
+          "trich": "- - Súng lục bắn pháo hiệu và các loại khác được thiết kế chỉ để phóng pháo hiệu có cỡ nòng từ 20 mm trở lên nhưng trừ cỡ 23 mm và 26,5 mm"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:93039010#1",
+          "trich": "- - Súng lục bắn pháo hiệu và các loại khác được thiết kế chỉ để phóng pháo hiệu có cỡ nòng từ 20 mm trở lên nhưng trừ cỡ 23 mm và 26,5 mm"
+        },
+        {
+          "idCau": "bieu:9303#1",
+          "trich": "Súng cầm tay (firearm) khác và các loại tương tự hoạt động bằng cách đốt cháy lượng thuốc nổ đã nạp (ví dụ, súng shotgun thể thao và súng trường thể thao, súng cầm tay nạp đạn phía nòng, súng lục bắn pháo hiệu và các loại khác được thiết kế chỉ để phóng pháo hiệu, súng lục và súng lục ổ quay để bắn đạn giả, súng bắn gia súc giết mổ, súng phóng dây)"
+        },
+        {
+          "idCau": "bieu:930390#1",
+          "trich": "- Loại khác:"
+        },
+        {
+          "idCau": "bieu:930310#1",
+          "trich": "- Súng cầm tay nạp đạn phía nòng"
+        },
+        {
+          "idCau": "bieu:930320#1",
+          "trich": "- Súng shotgun thể thao, súng shotgun săn hoặc súng shotgun bắn bia khác, kể cả súng trường - shotgun kết hợp (combination shotgun-rifles):"
+        },
+        {
+          "idCau": "bieu:930330#1",
+          "trich": "- Súng trường thể thao, súng trường săn hoặc súng trường bắn bia khác:"
+        },
+        {
+          "idCau": "bieu:93039090#1",
+          "trich": "- - Loại khác"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:93039090",
+      "maSo": "93039090",
+      "cap": 8,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "CAN_DU_KIEN_KHACH",
+      "lyDo": "Cần làm rõ điều kiện chưa đóng (hs:bieu:9303:8101, hs:bieu:93039010:8101) để chốt bieu:93039090.",
+      "cauHoi": "Sản phẩm có phải là súng cầm tay khác hoặc thiết bị tương tự hoạt động bằng cách đốt cháy thuốc nổ đã nạp (không thuộc 93.01, 93.02 và 82.05) không? Thiết bị này có phải là súng lục bắn pháo hiệu hoặc loại khác được thiết kế chỉ để phóng pháo hiệu (và không thuộc cỡ 23 mm hay 26,5 mm) không?",
+      "dieuKienIds": [
+        "hs:bieu:9303:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:930310",
+          "idCau": "bieu:930310#1",
+          "trich": "- Súng cầm tay nạp đạn phía nòng"
+        },
+        {
+          "anhEm": "bieu:930320",
+          "idCau": "bieu:930320#1",
+          "trich": "- Súng shotgun thể thao, súng shotgun săn hoặc súng shotgun bắn bia khác, kể cả súng trường - shotgun kết hợp (combination shotgun-rifles):"
+        },
+        {
+          "anhEm": "bieu:930330",
+          "idCau": "bieu:930330#1",
+          "trich": "- Súng trường thể thao, súng trường săn hoặc súng trường bắn bia khác:"
+        },
+        {
+          "anhEm": "bieu:93039010",
+          "idCau": "bieu:93039010#1",
+          "trich": "- - Súng lục bắn pháo hiệu và các loại khác được thiết kế chỉ để phóng pháo hiệu có cỡ nòng từ 20 mm trở lên nhưng trừ cỡ 23 mm và 26,5 mm"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:93039090#1",
+          "trich": "- - Loại khác"
+        },
+        {
+          "idCau": "bieu:9303#1",
+          "trich": "Súng cầm tay (firearm) khác và các loại tương tự hoạt động bằng cách đốt cháy lượng thuốc nổ đã nạp (ví dụ, súng shotgun thể thao và súng trường thể thao, súng cầm tay nạp đạn phía nòng, súng lục bắn pháo hiệu và các loại khác được thiết kế chỉ để phóng pháo hiệu, súng lục và súng lục ổ quay để bắn đạn giả, súng bắn gia súc giết mổ, súng phóng dây)"
+        },
+        {
+          "idCau": "bieu:930390#1",
+          "trich": "- Loại khác:"
+        },
+        {
+          "idCau": "bieu:930310#1",
+          "trich": "- Súng cầm tay nạp đạn phía nòng"
+        },
+        {
+          "idCau": "bieu:930320#1",
+          "trich": "- Súng shotgun thể thao, súng shotgun săn hoặc súng shotgun bắn bia khác, kể cả súng trường - shotgun kết hợp (combination shotgun-rifles):"
+        },
+        {
+          "idCau": "bieu:930330#1",
+          "trich": "- Súng trường thể thao, súng trường săn hoặc súng trường bắn bia khác:"
+        },
+        {
+          "idCau": "bieu:93039010#1",
+          "trich": "- - Súng lục bắn pháo hiệu và các loại khác được thiết kế chỉ để phóng pháo hiệu có cỡ nòng từ 20 mm trở lên nhưng trừ cỡ 23 mm và 26,5 mm"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": [
+    {
+      "id": "dmh:9303:1",
+      "nut": "bieu:93032010",
+      "cauHoi": "Phân biệt \"Súng shotgun săn\" (9303.20.10) với súng shotgun thể thao hoặc súng shotgun bắn bia (9303.20.90) dựa trên đặc tính kỹ thuật nào khi chú giải bổ sung (SEN) gộp cả bắn đĩa thể thao lẫn săn bắn?",
+      "cachHieu": [
+        "Cách hiểu 1: Căn cứ hồ sơ kỹ thuật và mục đích thiết kế của nhà sản xuất (ví dụ chiều dài nòng, cỡ choke, băng đạn hạn chế dung lượng đi săn vs cấu hình trap/skeet bắn đĩa thể thao).",
+        "Cách hiểu 2: Biểu thuế và Chú giải bổ sung (sen:93032010:1#1, #4) không quy định ngưỡng kỹ thuật cứng tách biệt súng shotgun săn với súng shotgun thể thao, dễ dẫn tới cách hiểu khác nhau với các mẫu shotgun đa dụng."
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:93032010#1",
+          "trich": "- - Súng shotgun săn (SEN)",
+          "vanTay": "d31a092d6dd4ff4f4660ea7f5138a590a74ee65fcc4321715d6c95077030a3f4"
+        },
+        {
+          "idCau": "bieu:93032090#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        },
+        {
+          "idCau": "sen:93032010:1#1",
+          "trich": "9303.20.10\nSÚNG SHOTGUN SĂN\nThể thao\nMột trong những công dụng chủ yếu của súng shotgun là dùng cho các môn thể thao bắn đĩa hướng chéo, bắn đĩa hướng thẳng và bắn vật thể đất sét. ",
+          "vanTay": "321d4e0aed71403f01a301a39d89ed35bb64dce46634975dbade1c15f0fcfec5"
+        },
+        {
+          "idCau": "sen:93032010:1#4",
+          "trich": "Săn bắn\nSúng shotgun rất thông dụng trong việc săn bắn chim, nó cũng được dùng trong nhiều loại hình săn bắn thông thường khác đặc biệt tại các khu vực có dân cư nơi mà việc sử dụng đạn súng trường có thể gây nguy hiểm. ",
+          "vanTay": "5da3a9e6a0ebfe665b789aa70ba4d6587e8f7c7dd3a91551eaf84dcd9423adfa"
+        }
+      ]
+    },
+    {
+      "id": "dmh:9303:2",
+      "nut": "bieu:93033010",
+      "cauHoi": "Tiêu chí phân biệt \"Súng trường săn\" (9303.30.10) với súng trường thể thao hoặc súng trường bắn bia (9303.30.90) là gì khi nhiều súng trường có thể dùng cho cả hai mục đích?",
+      "cachHieu": [
+        "Cách hiểu 1: Chú giải chi tiết 93.03 (nhom:9303:ct:3#2, #4) nêu súng trường bắn bia thường chỉ có một nòng trong khi súng trường thể thao và đi săn thường nhiều nòng và được chạm trổ/khắc báng.",
+        "Cách hiểu 2: Súng trường thể thao và súng trường đi săn trùng lặp lớn về cấu tạo (cùng có thể một nòng hoặc nhiều nòng), nên không có ranh giới định lượng rõ ràng trong luật để tách 9303.30.10 khỏi 9303.30.90."
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:93033010#1",
+          "trich": "- - Súng trường săn",
+          "vanTay": "64e4bac82b7d7af4e35ad67c44392aa7ed267a712e478977580ffc7f071fab63"
+        },
+        {
+          "idCau": "bieu:93033090#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        },
+        {
+          "idCau": "nhom:9303:ct:3#2",
+          "trich": "Súng trường thể thao và súng trường đi săn thường có nhiều hơn một nòng súng, đôi khi có một nòng nhẵn và một nòng có rãnh xoắn và cũng có loại có nòng thay đổi được (có rãnh xoắn và nhẵn). ",
+          "vanTay": "50391b6d4f11e408b725f3029d480a99f5cab6f6b3e7a0a2e93962a31025286c"
+        },
+        {
+          "idCau": "nhom:9303:ct:3#4",
+          "trich": "Súng trường bắn bia thường chỉ có một nòng.",
+          "vanTay": "150a9ae33109f7bc7e44db3465a3b40488f6b65523839505cf0c81a206eb2417"
+        }
+      ]
+    }
+  ]
+}

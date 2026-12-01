@@ -1,0 +1,864 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "9110",
+    "nut": "bieu:9110",
+    "chuong": "91",
+    "ten": "Máy đồng hồ thời gian hoặc đồng hồ cá nhân đủ bộ, chưa lắp ráp hoặc đã lắp ráp từng phần (cụm máy); máy đồng hồ thời gian hoặc máy đồng hồ cá nhân chưa đủ bộ, đã lắp ráp; máy đồng hồ thời gian hoặc máy đồng hồ cá nhân chưa đủ bộ, chưa lắp ráp",
+    "nguoiDoc": "gemini-4-hydrogen-max",
+    "vanTayGoi": "c2d12f4ba7e6af7d1e26805237af6b76d647158ff40c83cf99efc0ef3bf67ab3",
+    "canCu": [
+      {
+        "idCau": "bieu:9110#1",
+        "trich": "Máy đồng hồ thời gian hoặc đồng hồ cá nhân đủ bộ, chưa lắp ráp hoặc đã lắp ráp từng phần (cụm máy); máy đồng hồ thời gian hoặc máy đồng hồ cá nhân chưa đủ bộ, đã lắp ráp; máy đồng hồ thời gian hoặc máy đồng hồ cá nhân chưa đủ bộ, chưa lắp ráp",
+        "vanTay": "79952a3f118f2bbd329eebf60cc716a9dfb3ecf3157fc0008c908e3a519cce5f"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Bộ hoàn chỉnh chưa lắp ráp hoặc lắp ráp từng phần (cụm máy); hoặc máy chưa đủ bộ đã lắp ráp hoặc chưa lắp ráp, dùng cho đồng hồ cá nhân (9110.1) hoặc đồng hồ thời gian (9110.90).",
+        "canCu": [
+          {
+            "idCau": "bieu:9110#1",
+            "trich": "Máy đồng hồ thời gian hoặc đồng hồ cá nhân đủ bộ, chưa lắp ráp hoặc đã lắp ráp từng phần (cụm máy); máy đồng hồ thời gian hoặc máy đồng hồ cá nhân chưa đủ bộ, đã lắp ráp; máy đồng hồ thời gian hoặc máy đồng hồ cá nhân chưa đủ bộ, chưa lắp ráp",
+            "vanTay": "79952a3f118f2bbd329eebf60cc716a9dfb3ecf3157fc0008c908e3a519cce5f"
+          },
+          {
+            "idCau": "nhom:9110:ct:1#1",
+            "trich": "Cụm máy là một bộ hoàn chỉnh các bộ phận chưa lắp ráp hay được lắp ráp một phần của máy đồng hồ thời gian hay máy đồng hồ cá nhân (mua bán được dưới dạng này). ",
+            "vanTay": "923968ba576937aebff2735ad950a7ae148b3ab4cd1d2bbda16cd41b703f96ef"
+          },
+          {
+            "idCau": "nhom:9110:ct:2#1",
+            "trich": "Máy cơ chưa đủ bộ của đồng hồ cá nhân hay đồng hồ thời gian là những máy đã được lắp nhưng còn thiếu một số bộ phận ngoài mặt số, kim hay ti (suốt) lên dây (ví dụ, bộ phận bộ phận điều tốc hay cầu ổ cót).",
+            "vanTay": "573dbdfc4179d522d462ca8faedef52b71db8c6e8e75cab5298420fef92e8a28"
+          },
+          {
+            "idCau": "nhom:9110:ct:5#1",
+            "trich": "Máy đồng hồ chưa đủ bộ và chưa lắp ráp của đồng hồ cá nhân hay đồng hồ thời gian là những bộ phận chưa được lắp ráp của máy đồng hồ cá nhân hay đồng hồ thời gian bao gồm mâm (cả các mâm phụ), các cầu, bộ truyền động, máy chuyển động, bộ phận lên dây và lấy giờ và các bộ phận phụ trợ như bộ phận lên dây tự động, bộ phận lịch, bấm giờ, báo thức, v.v, nhưng không có bộ phận điều tốc, bánh xe cân bằng và dây tóc hoặc các thiết bị điều tốc khác, lò xo chính, mặt số hay kim. ",
+            "vanTay": "9506207ac4e2a96cd5ceba90e94d3cf2d86caa44b7faa6589bf93f65f6357085"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Máy đồng hồ cá nhân hoàn chỉnh đã lắp ráp (nhóm 91.08) hoặc máy đồng hồ thời gian hoàn chỉnh đã lắp ráp (nhóm 91.09)",
+        "dich": "bieu:9108",
+        "canCu": [
+          {
+            "idCau": "bieu:9108#1",
+            "trich": "Máy đồng hồ cá nhân, hoàn chỉnh và đã lắp ráp",
+            "vanTay": "10a259579c7b84fa29aea925bb8638ec416d2c875ad03ff7a04e48dd9e4963c0"
+          },
+          {
+            "idCau": "bieu:9109#1",
+            "trich": "Máy đồng hồ thời gian, hoàn chỉnh và đã lắp ráp",
+            "vanTay": "de8997a7fe99a4c9fae02e4cf3a2baa78ea6a9c23b9b59081d677de86c264d65"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "bieu:9108",
+        "tenNhom": "Máy đồng hồ cá nhân, hoàn chỉnh và đã lắp ráp",
+        "phanRanh": "Nhóm 91.08 là máy đồng hồ cá nhân hoàn chỉnh và đã lắp ráp hoàn toàn; nếu đủ bộ nhưng chưa lắp ráp hoặc mới lắp ráp từng phần (cụm máy) hay đã lắp ráp nhưng chưa đủ bộ thì thuộc 91.10.",
+        "canCu": [
+          {
+            "idCau": "bieu:9110#1",
+            "trich": "Máy đồng hồ thời gian hoặc đồng hồ cá nhân đủ bộ, chưa lắp ráp hoặc đã lắp ráp từng phần (cụm máy); máy đồng hồ thời gian hoặc máy đồng hồ cá nhân chưa đủ bộ, đã lắp ráp; máy đồng hồ thời gian hoặc máy đồng hồ cá nhân chưa đủ bộ, chưa lắp ráp",
+            "vanTay": "79952a3f118f2bbd329eebf60cc716a9dfb3ecf3157fc0008c908e3a519cce5f"
+          },
+          {
+            "idCau": "nhom:9110:ct:1#1",
+            "trich": "Cụm máy là một bộ hoàn chỉnh các bộ phận chưa lắp ráp hay được lắp ráp một phần của máy đồng hồ thời gian hay máy đồng hồ cá nhân (mua bán được dưới dạng này). ",
+            "vanTay": "923968ba576937aebff2735ad950a7ae148b3ab4cd1d2bbda16cd41b703f96ef"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:9109",
+        "tenNhom": "Máy đồng hồ thời gian, hoàn chỉnh và đã lắp ráp",
+        "phanRanh": "Nhóm 91.09 là máy đồng hồ thời gian hoàn chỉnh đã lắp ráp; máy đồng hồ thời gian chưa đủ bộ hoặc chưa lắp ráp (không phải máy hoàn chỉnh đã lắp ráp) thuộc 91.10.90.",
+        "canCu": [
+          {
+            "idCau": "bieu:9110#1",
+            "trich": "Máy đồng hồ thời gian hoặc đồng hồ cá nhân đủ bộ, chưa lắp ráp hoặc đã lắp ráp từng phần (cụm máy); máy đồng hồ thời gian hoặc máy đồng hồ cá nhân chưa đủ bộ, đã lắp ráp; máy đồng hồ thời gian hoặc máy đồng hồ cá nhân chưa đủ bộ, chưa lắp ráp",
+            "vanTay": "79952a3f118f2bbd329eebf60cc716a9dfb3ecf3157fc0008c908e3a519cce5f"
+          },
+          {
+            "idCau": "bieu:9109#1",
+            "trich": "Máy đồng hồ thời gian, hoàn chỉnh và đã lắp ráp",
+            "vanTay": "de8997a7fe99a4c9fae02e4cf3a2baa78ea6a9c23b9b59081d677de86c264d65"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:9114",
+        "tenNhom": "Các bộ phận khác của đồng hồ thời gian hoặc đồng hồ cá nhân",
+        "phanRanh": "Các chi tiết rời riêng lẻ của máy đồng hồ (như mặt số, kim, lò xo, chân kính, mâm trục đơn lẻ chưa thành cụm hay bộ chưa đủ bộ) thuộc 91.14; bộ phận chưa lắp ráp tạo thành bộ đủ bộ/chưa đủ bộ của máy đồng hồ thuộc 91.10.",
+        "canCu": [
+          {
+            "idCau": "nhom:9110:ct:5#1",
+            "trich": "Máy đồng hồ chưa đủ bộ và chưa lắp ráp của đồng hồ cá nhân hay đồng hồ thời gian là những bộ phận chưa được lắp ráp của máy đồng hồ cá nhân hay đồng hồ thời gian bao gồm mâm (cả các mâm phụ), các cầu, bộ truyền động, máy chuyển động, bộ phận lên dây và lấy giờ và các bộ phận phụ trợ như bộ phận lên dây tự động, bộ phận lịch, bấm giờ, báo thức, v.v, nhưng không có bộ phận điều tốc, bánh xe cân bằng và dây tóc hoặc các thiết bị điều tốc khác, lò xo chính, mặt số hay kim. ",
+            "vanTay": "9506207ac4e2a96cd5ceba90e94d3cf2d86caa44b7faa6589bf93f65f6357085"
+          },
+          {
+            "idCau": "nhom:9114:ct:6#1",
+            "trich": "(b) Các bộ phận được nêu cụ thể tại các nhóm khác của Chương này (như máy đồng hồ trọn bộ và đã lắp ráp thuộc nhóm 91.08 hay 91.09, máy đã lắp ráp thành cụm, máy đồng hồ cá nhân hay đồng hồ thời gian chưa đủ bộ, đã lắp ráp, máy đồng hồ cá nhân hay đồng hồ thời gian chưa đủ bộ, chưa lắp ráp thuộc nhóm 91.10, vỏ đồng hồ thuộc nhóm 91.11 hay 91.12 và dây đeo, quai đeo và vòng đeo đồng hồ cá nhân thuộc nhóm 91.13).",
+            "vanTay": "1a8c4bdc7f8c0f5d8627d3d4c0e74378be7a01ab3143e19696a9b7820398a16f"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [],
+    "trucPhanNhom": [
+      {
+        "truc": "Loại máy đồng hồ",
+        "giaTri": [
+          "9110.1 (của đồng hồ cá nhân)",
+          "9110.90 (của đồng hồ thời gian / loại khác)"
+        ]
+      },
+      {
+        "truc": "Mức độ đủ bộ & lắp ráp (nhánh 9110.1)",
+        "giaTri": [
+          "9110.11 (đủ bộ, chưa lắp/lắp từng phần)",
+          "9110.12 (chưa đủ bộ, đã lắp ráp)",
+          "9110.19 (chưa đủ bộ, chưa lắp ráp)"
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:9110:8101",
+      "nut": "bieu:9110",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiSanPham9110",
+      "tap": [
+        "máy đồng hồ đủ bộ chưa lắp ráp/lắp ráp từng phần, hoặc máy đồng hồ chưa đủ bộ đã lắp ráp/chưa lắp ráp"
+      ],
+      "daTri": false,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9110:ct:1#1",
+      "moNguonVanTay": "923968ba576937aebff2735ad950a7ae148b3ab4cd1d2bbda16cd41b703f96ef",
+      "cauHoi": "Sản phẩm có phải là cụm máy/máy đồng hồ đủ bộ chưa lắp ráp hoàn chỉnh, hoặc máy đồng hồ chưa đủ bộ (đã hoặc chưa lắp ráp) của đồng hồ cá nhân hay thời gian không?",
+      "trich": "Máy đồng hồ thời gian hoặc đồng hồ cá nhân đủ bộ, chưa lắp ráp hoặc đã lắp ráp từng phần (cụm máy); máy đồng hồ thời gian hoặc máy đồng hồ cá nhân chưa đủ bộ, đã lắp ráp; máy đồng hồ thời gian hoặc máy đồng hồ cá nhân chưa đủ bộ, chưa lắp ráp",
+      "nguon": "bieu:9110#1",
+      "vanTay": "79952a3f118f2bbd329eebf60cc716a9dfb3ecf3157fc0008c908e3a519cce5f"
+    },
+    {
+      "id": "hs:bieu:91101:8101",
+      "nut": "bieu:91101",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:91:cg:3#1",
+      "moNguonVanTay": "c914acba01a8c627d6a31c31c0628c2eb448a0c9b92d2b6ebc9ecca04dfff3b9",
+      "cauHoi": "Sản phẩm này có phải là máy/cụm máy của đồng hồ cá nhân (thỏa Chú giải 3 Chương 91: dày ≤ 12 mm và rộng/dài/đường kính ≤ 50 mm) không?",
+      "trich": "- Của đồng hồ cá nhân:",
+      "nguon": "bieu:91101#1",
+      "vanTay": "7d9136b9bf8f424b90f0ace2ea3aaba482155309f2fb8f41b6efb6892fd45aaa"
+    },
+    {
+      "id": "hs:bieu:91101:8102",
+      "nut": "bieu:91101",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "SO",
+      "nguong": "hs:bieu:91101:9107",
+      "mo": "NGUONG",
+      "cauHoi": "Máy/cụm máy đồng hồ cá nhân (9110.1) này có chiều dày không quá 12 mm (≤ 12 mm) không?",
+      "trich": "Máy đồng hồ cá nhân như vậy có chiều dày không quá 12 mm và chiều rộng, chiều dài hoặc đường kính không quá 50 mm.",
+      "nguon": "chuong:91:cg:3#2",
+      "vanTay": "28130dad3f791c602b1e892884620632cf87d395380a52219f2eeea6520fc7ef"
+    },
+    {
+      "id": "hs:bieu:91101:8103",
+      "nut": "bieu:91101",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "SO",
+      "nguong": "hs:bieu:91101:9108",
+      "mo": "NGUONG",
+      "cauHoi": "Máy/cụm máy đồng hồ cá nhân (9110.1) này có chiều rộng, chiều dài hoặc đường kính không quá 50 mm (≤ 50 mm) không?",
+      "trich": "Máy đồng hồ cá nhân như vậy có chiều dày không quá 12 mm và chiều rộng, chiều dài hoặc đường kính không quá 50 mm.",
+      "nguon": "chuong:91:cg:3#2",
+      "vanTay": "28130dad3f791c602b1e892884620632cf87d395380a52219f2eeea6520fc7ef"
+    },
+    {
+      "id": "hs:bieu:911011:8101",
+      "nut": "bieu:911011",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9110:ct:1#1",
+      "moNguonVanTay": "923968ba576937aebff2735ad950a7ae148b3ab4cd1d2bbda16cd41b703f96ef",
+      "cauHoi": "Bộ phận máy đồng hồ cá nhân này có phải là loại đủ bộ (chưa lắp ráp hoặc đã lắp ráp từng phần thành cụm máy) không?",
+      "trich": "- - Máy đồng hồ đủ bộ, chưa lắp ráp hoặc đã lắp ráp từng phần (cụm máy)",
+      "nguon": "bieu:911011#1",
+      "vanTay": "e57c20d17eb0abd15293a9b384a97da6531a49f7d9d7e2da77f6203e40253776"
+    },
+    {
+      "id": "hs:bieu:91101100:8101",
+      "nut": "bieu:91101100",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9110:ct:1#1",
+      "moNguonVanTay": "923968ba576937aebff2735ad950a7ae148b3ab4cd1d2bbda16cd41b703f96ef",
+      "cauHoi": "Bộ phận máy đồng hồ cá nhân này có phải là loại đủ bộ (chưa lắp ráp hoặc đã lắp ráp từng phần thành cụm máy) không?",
+      "trich": "- - Máy đồng hồ đủ bộ, chưa lắp ráp hoặc đã lắp ráp từng phần (cụm máy)",
+      "nguon": "bieu:91101100#1",
+      "vanTay": "e57c20d17eb0abd15293a9b384a97da6531a49f7d9d7e2da77f6203e40253776"
+    },
+    {
+      "id": "hs:bieu:911012:8101",
+      "nut": "bieu:911012",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9110:ct:2#1",
+      "moNguonVanTay": "573dbdfc4179d522d462ca8faedef52b71db8c6e8e75cab5298420fef92e8a28",
+      "cauHoi": "Bộ phận máy đồng hồ cá nhân này có phải là loại đủ bộ (chưa lắp ráp hoặc đã lắp ráp từng phần thành cụm máy) không?",
+      "trich": "- - Máy đồng hồ chưa đủ bộ, đã lắp ráp",
+      "nguon": "bieu:911012#1",
+      "vanTay": "df0e85d03259bd0d1dff9aa613f01683e22ddf12a3779ec50d4447d85490159d"
+    },
+    {
+      "id": "hs:bieu:911012:8102",
+      "nut": "bieu:911012",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9110:ct:2#1",
+      "moNguonVanTay": "573dbdfc4179d522d462ca8faedef52b71db8c6e8e75cab5298420fef92e8a28",
+      "cauHoi": "Máy đồng hồ cá nhân chưa đủ bộ này đã được lắp ráp thành cụm/máy (còn thiếu một số bộ phận) hay chưa lắp ráp?",
+      "trich": "- - Máy đồng hồ chưa đủ bộ, đã lắp ráp",
+      "nguon": "bieu:911012#1",
+      "vanTay": "df0e85d03259bd0d1dff9aa613f01683e22ddf12a3779ec50d4447d85490159d"
+    },
+    {
+      "id": "hs:bieu:91101200:8101",
+      "nut": "bieu:91101200",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9110:ct:2#1",
+      "moNguonVanTay": "573dbdfc4179d522d462ca8faedef52b71db8c6e8e75cab5298420fef92e8a28",
+      "cauHoi": "Máy đồng hồ cá nhân chưa đủ bộ này đã được lắp ráp thành cụm/máy (còn thiếu một số bộ phận) hay chưa lắp ráp?",
+      "trich": "- - Máy đồng hồ chưa đủ bộ, đã lắp ráp",
+      "nguon": "bieu:91101200#1",
+      "vanTay": "df0e85d03259bd0d1dff9aa613f01683e22ddf12a3779ec50d4447d85490159d"
+    },
+    {
+      "id": "hs:bieu:911019:8101",
+      "nut": "bieu:911019",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9110:ct:5#1",
+      "moNguonVanTay": "9506207ac4e2a96cd5ceba90e94d3cf2d86caa44b7faa6589bf93f65f6357085",
+      "cauHoi": "Bộ phận máy đồng hồ cá nhân này có phải là loại đủ bộ (chưa lắp ráp hoặc đã lắp ráp từng phần thành cụm máy) không?",
+      "trich": "- - Máy đồng hồ chưa đủ bộ, chưa lắp ráp",
+      "nguon": "bieu:911019#1",
+      "vanTay": "c5f35b400f91d5e92c5279ad945960a35333e936e5134e71d1b023ffd60bf5f8"
+    },
+    {
+      "id": "hs:bieu:911019:8102",
+      "nut": "bieu:911019",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9110:ct:5#1",
+      "moNguonVanTay": "9506207ac4e2a96cd5ceba90e94d3cf2d86caa44b7faa6589bf93f65f6357085",
+      "cauHoi": "Máy đồng hồ cá nhân chưa đủ bộ này đã được lắp ráp thành cụm/máy (còn thiếu một số bộ phận) hay chưa lắp ráp?",
+      "trich": "- - Máy đồng hồ chưa đủ bộ, chưa lắp ráp",
+      "nguon": "bieu:911019#1",
+      "vanTay": "c5f35b400f91d5e92c5279ad945960a35333e936e5134e71d1b023ffd60bf5f8"
+    },
+    {
+      "id": "hs:bieu:91101900:8101",
+      "nut": "bieu:91101900",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9110:ct:5#1",
+      "moNguonVanTay": "9506207ac4e2a96cd5ceba90e94d3cf2d86caa44b7faa6589bf93f65f6357085",
+      "cauHoi": "Máy đồng hồ cá nhân chưa đủ bộ này đã được lắp ráp thành cụm/máy (còn thiếu một số bộ phận) hay chưa lắp ráp?",
+      "trich": "- - Máy đồng hồ chưa đủ bộ, chưa lắp ráp",
+      "nguon": "bieu:91101900#1",
+      "vanTay": "c5f35b400f91d5e92c5279ad945960a35333e936e5134e71d1b023ffd60bf5f8"
+    },
+    {
+      "id": "hs:bieu:9110:8150",
+      "nut": "bieu:9110",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:91101",
+        "bieu:911090"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác",
+      "nguon": "bieu:911090#1",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:91101:8150",
+      "nut": "bieu:91101",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:911011",
+        "bieu:911012"
+      ],
+      "cach": "TRU",
+      "trich": "- - Máy đồng hồ chưa đủ bộ, đã lắp ráp",
+      "nguon": "bieu:911012#1",
+      "vanTay": "df0e85d03259bd0d1dff9aa613f01683e22ddf12a3779ec50d4447d85490159d"
+    },
+    {
+      "id": "hs:bieu:91101:8151",
+      "nut": "bieu:91101",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:911011",
+        "bieu:911019"
+      ],
+      "cach": "TRU",
+      "trich": "- - Máy đồng hồ chưa đủ bộ, chưa lắp ráp",
+      "nguon": "bieu:911019#1",
+      "vanTay": "c5f35b400f91d5e92c5279ad945960a35333e936e5134e71d1b023ffd60bf5f8"
+    },
+    {
+      "id": "hs:bieu:91101:8152",
+      "nut": "bieu:91101",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:911012",
+        "bieu:911019"
+      ],
+      "cach": "TRU",
+      "trich": "- - Máy đồng hồ chưa đủ bộ, chưa lắp ráp",
+      "nguon": "bieu:911019#1",
+      "vanTay": "c5f35b400f91d5e92c5279ad945960a35333e936e5134e71d1b023ffd60bf5f8"
+    },
+    {
+      "id": "hs:bieu:9110:8199",
+      "nut": "bieu:9110",
+      "loai": "CANH_TRANH",
+      "nhomCanhTranh": [
+        "bieu:9108",
+        "bieu:9109",
+        "bieu:9114"
+      ],
+      "phepThu": [
+        {
+          "nguon": "nhom:9110:ct:1#1",
+          "trich": "Cụm máy là một bộ hoàn chỉnh các bộ phận chưa lắp ráp hay được lắp ráp một phần của máy đồng hồ thời gian hay máy đồng hồ cá nhân (mua bán được dưới dạng này). ",
+          "vanTay": "923968ba576937aebff2735ad950a7ae148b3ab4cd1d2bbda16cd41b703f96ef",
+          "nhom": "bieu:9108"
+        },
+        {
+          "nguon": "bieu:9110#1",
+          "trich": "Máy đồng hồ thời gian hoặc đồng hồ cá nhân đủ bộ, chưa lắp ráp hoặc đã lắp ráp từng phần (cụm máy); máy đồng hồ thời gian hoặc máy đồng hồ cá nhân chưa đủ bộ, đã lắp ráp; máy đồng hồ thời gian hoặc máy đồng hồ cá nhân chưa đủ bộ, chưa lắp ráp",
+          "vanTay": "79952a3f118f2bbd329eebf60cc716a9dfb3ecf3157fc0008c908e3a519cce5f",
+          "nhom": "bieu:9109"
+        },
+        {
+          "nguon": "nhom:9110:ct:5#1",
+          "trich": "Máy đồng hồ chưa đủ bộ và chưa lắp ráp của đồng hồ cá nhân hay đồng hồ thời gian là những bộ phận chưa được lắp ráp của máy đồng hồ cá nhân hay đồng hồ thời gian bao gồm mâm (cả các mâm phụ), các cầu, bộ truyền động, máy chuyển động, bộ phận lên dây và lấy giờ và các bộ phận phụ trợ như bộ phận lên dây tự động, bộ phận lịch, bấm giờ, báo thức, v.v, nhưng không có bộ phận điều tốc, bánh xe cân bằng và dây tóc hoặc các thiết bị điều tốc khác, lò xo chính, mặt số hay kim. ",
+          "vanTay": "9506207ac4e2a96cd5ceba90e94d3cf2d86caa44b7faa6589bf93f65f6357085",
+          "nhom": "bieu:9114"
+        }
+      ],
+      "trich": "Máy đồng hồ thời gian hoặc đồng hồ cá nhân đủ bộ, chưa lắp ráp hoặc đã lắp ráp từng phần (cụm máy); máy đồng hồ thời gian hoặc máy đồng hồ cá nhân chưa đủ bộ, đã lắp ráp; máy đồng hồ thời gian hoặc máy đồng hồ cá nhân chưa đủ bộ, chưa lắp ráp",
+      "nguon": "bieu:9110#1",
+      "vanTay": "79952a3f118f2bbd329eebf60cc716a9dfb3ecf3157fc0008c908e3a519cce5f"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:911011",
+      "maSo": "911011",
+      "cap": 6,
+      "ten": "- - Máy đồng hồ đủ bộ, chưa lắp ráp hoặc đã lắp ráp từng phần (cụm máy)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:911011 theo chuỗi điều kiện có định nghĩa luật hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9110:8101",
+        "hs:bieu:91101:8101",
+        "hs:bieu:91101:8102",
+        "hs:bieu:91101:8103",
+        "hs:bieu:911011:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:911090",
+          "idCau": "bieu:91101#1",
+          "trich": "- Của đồng hồ cá nhân:"
+        },
+        {
+          "anhEm": "bieu:911012",
+          "idCau": "bieu:911012#1",
+          "trich": "- - Máy đồng hồ chưa đủ bộ, đã lắp ráp"
+        },
+        {
+          "anhEm": "bieu:911019",
+          "idCau": "bieu:911019#1",
+          "trich": "- - Máy đồng hồ chưa đủ bộ, chưa lắp ráp"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:911011#1",
+          "trich": "- - Máy đồng hồ đủ bộ, chưa lắp ráp hoặc đã lắp ráp từng phần (cụm máy)"
+        },
+        {
+          "idCau": "bieu:9110#1",
+          "trich": "Máy đồng hồ thời gian hoặc đồng hồ cá nhân đủ bộ, chưa lắp ráp hoặc đã lắp ráp từng phần (cụm máy); máy đồng hồ thời gian hoặc máy đồng hồ cá nhân chưa đủ bộ, đã lắp ráp; máy đồng hồ thời gian hoặc máy đồng hồ cá nhân chưa đủ bộ, chưa lắp ráp"
+        },
+        {
+          "idCau": "bieu:91101#1",
+          "trich": "- Của đồng hồ cá nhân:"
+        },
+        {
+          "idCau": "chuong:91:cg:3#2",
+          "trich": "Máy đồng hồ cá nhân như vậy có chiều dày không quá 12 mm và chiều rộng, chiều dài hoặc đường kính không quá 50 mm."
+        },
+        {
+          "idCau": "bieu:911012#1",
+          "trich": "- - Máy đồng hồ chưa đủ bộ, đã lắp ráp"
+        },
+        {
+          "idCau": "bieu:911019#1",
+          "trich": "- - Máy đồng hồ chưa đủ bộ, chưa lắp ráp"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:911012",
+      "maSo": "911012",
+      "cap": 6,
+      "ten": "- - Máy đồng hồ chưa đủ bộ, đã lắp ráp",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:911012 theo chuỗi điều kiện có định nghĩa luật hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9110:8101",
+        "hs:bieu:91101:8101",
+        "hs:bieu:91101:8102",
+        "hs:bieu:91101:8103",
+        "hs:bieu:911012:8101",
+        "hs:bieu:911012:8102"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:911090",
+          "idCau": "bieu:91101#1",
+          "trich": "- Của đồng hồ cá nhân:"
+        },
+        {
+          "anhEm": "bieu:911011",
+          "idCau": "bieu:911011#1",
+          "trich": "- - Máy đồng hồ đủ bộ, chưa lắp ráp hoặc đã lắp ráp từng phần (cụm máy)"
+        },
+        {
+          "anhEm": "bieu:911019",
+          "idCau": "bieu:911019#1",
+          "trich": "- - Máy đồng hồ chưa đủ bộ, chưa lắp ráp"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:911012#1",
+          "trich": "- - Máy đồng hồ chưa đủ bộ, đã lắp ráp"
+        },
+        {
+          "idCau": "bieu:9110#1",
+          "trich": "Máy đồng hồ thời gian hoặc đồng hồ cá nhân đủ bộ, chưa lắp ráp hoặc đã lắp ráp từng phần (cụm máy); máy đồng hồ thời gian hoặc máy đồng hồ cá nhân chưa đủ bộ, đã lắp ráp; máy đồng hồ thời gian hoặc máy đồng hồ cá nhân chưa đủ bộ, chưa lắp ráp"
+        },
+        {
+          "idCau": "bieu:91101#1",
+          "trich": "- Của đồng hồ cá nhân:"
+        },
+        {
+          "idCau": "chuong:91:cg:3#2",
+          "trich": "Máy đồng hồ cá nhân như vậy có chiều dày không quá 12 mm và chiều rộng, chiều dài hoặc đường kính không quá 50 mm."
+        },
+        {
+          "idCau": "bieu:911011#1",
+          "trich": "- - Máy đồng hồ đủ bộ, chưa lắp ráp hoặc đã lắp ráp từng phần (cụm máy)"
+        },
+        {
+          "idCau": "bieu:911019#1",
+          "trich": "- - Máy đồng hồ chưa đủ bộ, chưa lắp ráp"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:911019",
+      "maSo": "911019",
+      "cap": 6,
+      "ten": "- - Máy đồng hồ chưa đủ bộ, chưa lắp ráp",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:911019 theo chuỗi điều kiện có định nghĩa luật hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9110:8101",
+        "hs:bieu:91101:8101",
+        "hs:bieu:91101:8102",
+        "hs:bieu:91101:8103",
+        "hs:bieu:911019:8101",
+        "hs:bieu:911019:8102"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:911090",
+          "idCau": "bieu:91101#1",
+          "trich": "- Của đồng hồ cá nhân:"
+        },
+        {
+          "anhEm": "bieu:911011",
+          "idCau": "bieu:911011#1",
+          "trich": "- - Máy đồng hồ đủ bộ, chưa lắp ráp hoặc đã lắp ráp từng phần (cụm máy)"
+        },
+        {
+          "anhEm": "bieu:911012",
+          "idCau": "bieu:911012#1",
+          "trich": "- - Máy đồng hồ chưa đủ bộ, đã lắp ráp"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:911019#1",
+          "trich": "- - Máy đồng hồ chưa đủ bộ, chưa lắp ráp"
+        },
+        {
+          "idCau": "bieu:9110#1",
+          "trich": "Máy đồng hồ thời gian hoặc đồng hồ cá nhân đủ bộ, chưa lắp ráp hoặc đã lắp ráp từng phần (cụm máy); máy đồng hồ thời gian hoặc máy đồng hồ cá nhân chưa đủ bộ, đã lắp ráp; máy đồng hồ thời gian hoặc máy đồng hồ cá nhân chưa đủ bộ, chưa lắp ráp"
+        },
+        {
+          "idCau": "bieu:91101#1",
+          "trich": "- Của đồng hồ cá nhân:"
+        },
+        {
+          "idCau": "chuong:91:cg:3#2",
+          "trich": "Máy đồng hồ cá nhân như vậy có chiều dày không quá 12 mm và chiều rộng, chiều dài hoặc đường kính không quá 50 mm."
+        },
+        {
+          "idCau": "bieu:911011#1",
+          "trich": "- - Máy đồng hồ đủ bộ, chưa lắp ráp hoặc đã lắp ráp từng phần (cụm máy)"
+        },
+        {
+          "idCau": "bieu:911012#1",
+          "trich": "- - Máy đồng hồ chưa đủ bộ, đã lắp ráp"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:911090",
+      "maSo": "911090",
+      "cap": 6,
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:911090 theo chuỗi điều kiện có định nghĩa luật hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9110:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:91101",
+          "idCau": "bieu:91101#1",
+          "trich": "- Của đồng hồ cá nhân:"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:911090#1",
+          "trich": "- Loại khác"
+        },
+        {
+          "idCau": "bieu:9110#1",
+          "trich": "Máy đồng hồ thời gian hoặc đồng hồ cá nhân đủ bộ, chưa lắp ráp hoặc đã lắp ráp từng phần (cụm máy); máy đồng hồ thời gian hoặc máy đồng hồ cá nhân chưa đủ bộ, đã lắp ráp; máy đồng hồ thời gian hoặc máy đồng hồ cá nhân chưa đủ bộ, chưa lắp ráp"
+        },
+        {
+          "idCau": "bieu:91101#1",
+          "trich": "- Của đồng hồ cá nhân:"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:91101100",
+      "maSo": "91101100",
+      "cap": 8,
+      "ten": "- - Máy đồng hồ đủ bộ, chưa lắp ráp hoặc đã lắp ráp từng phần (cụm máy)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:91101100 theo chuỗi điều kiện có định nghĩa luật hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9110:8101",
+        "hs:bieu:91101:8101",
+        "hs:bieu:91101:8102",
+        "hs:bieu:91101:8103",
+        "hs:bieu:911011:8101",
+        "hs:bieu:91101100:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:911090",
+          "idCau": "bieu:91101#1",
+          "trich": "- Của đồng hồ cá nhân:"
+        },
+        {
+          "anhEm": "bieu:911012",
+          "idCau": "bieu:911012#1",
+          "trich": "- - Máy đồng hồ chưa đủ bộ, đã lắp ráp"
+        },
+        {
+          "anhEm": "bieu:911019",
+          "idCau": "bieu:911019#1",
+          "trich": "- - Máy đồng hồ chưa đủ bộ, chưa lắp ráp"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:91101100#1",
+          "trich": "- - Máy đồng hồ đủ bộ, chưa lắp ráp hoặc đã lắp ráp từng phần (cụm máy)"
+        },
+        {
+          "idCau": "bieu:9110#1",
+          "trich": "Máy đồng hồ thời gian hoặc đồng hồ cá nhân đủ bộ, chưa lắp ráp hoặc đã lắp ráp từng phần (cụm máy); máy đồng hồ thời gian hoặc máy đồng hồ cá nhân chưa đủ bộ, đã lắp ráp; máy đồng hồ thời gian hoặc máy đồng hồ cá nhân chưa đủ bộ, chưa lắp ráp"
+        },
+        {
+          "idCau": "bieu:91101#1",
+          "trich": "- Của đồng hồ cá nhân:"
+        },
+        {
+          "idCau": "chuong:91:cg:3#2",
+          "trich": "Máy đồng hồ cá nhân như vậy có chiều dày không quá 12 mm và chiều rộng, chiều dài hoặc đường kính không quá 50 mm."
+        },
+        {
+          "idCau": "bieu:911011#1",
+          "trich": "- - Máy đồng hồ đủ bộ, chưa lắp ráp hoặc đã lắp ráp từng phần (cụm máy)"
+        },
+        {
+          "idCau": "bieu:911012#1",
+          "trich": "- - Máy đồng hồ chưa đủ bộ, đã lắp ráp"
+        },
+        {
+          "idCau": "bieu:911019#1",
+          "trich": "- - Máy đồng hồ chưa đủ bộ, chưa lắp ráp"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:91101200",
+      "maSo": "91101200",
+      "cap": 8,
+      "ten": "- - Máy đồng hồ chưa đủ bộ, đã lắp ráp",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:91101200 theo chuỗi điều kiện có định nghĩa luật hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9110:8101",
+        "hs:bieu:91101:8101",
+        "hs:bieu:91101:8102",
+        "hs:bieu:91101:8103",
+        "hs:bieu:911012:8101",
+        "hs:bieu:911012:8102",
+        "hs:bieu:91101200:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:911090",
+          "idCau": "bieu:91101#1",
+          "trich": "- Của đồng hồ cá nhân:"
+        },
+        {
+          "anhEm": "bieu:911011",
+          "idCau": "bieu:911011#1",
+          "trich": "- - Máy đồng hồ đủ bộ, chưa lắp ráp hoặc đã lắp ráp từng phần (cụm máy)"
+        },
+        {
+          "anhEm": "bieu:911019",
+          "idCau": "bieu:911019#1",
+          "trich": "- - Máy đồng hồ chưa đủ bộ, chưa lắp ráp"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:91101200#1",
+          "trich": "- - Máy đồng hồ chưa đủ bộ, đã lắp ráp"
+        },
+        {
+          "idCau": "bieu:9110#1",
+          "trich": "Máy đồng hồ thời gian hoặc đồng hồ cá nhân đủ bộ, chưa lắp ráp hoặc đã lắp ráp từng phần (cụm máy); máy đồng hồ thời gian hoặc máy đồng hồ cá nhân chưa đủ bộ, đã lắp ráp; máy đồng hồ thời gian hoặc máy đồng hồ cá nhân chưa đủ bộ, chưa lắp ráp"
+        },
+        {
+          "idCau": "bieu:91101#1",
+          "trich": "- Của đồng hồ cá nhân:"
+        },
+        {
+          "idCau": "chuong:91:cg:3#2",
+          "trich": "Máy đồng hồ cá nhân như vậy có chiều dày không quá 12 mm và chiều rộng, chiều dài hoặc đường kính không quá 50 mm."
+        },
+        {
+          "idCau": "bieu:911012#1",
+          "trich": "- - Máy đồng hồ chưa đủ bộ, đã lắp ráp"
+        },
+        {
+          "idCau": "bieu:911011#1",
+          "trich": "- - Máy đồng hồ đủ bộ, chưa lắp ráp hoặc đã lắp ráp từng phần (cụm máy)"
+        },
+        {
+          "idCau": "bieu:911019#1",
+          "trich": "- - Máy đồng hồ chưa đủ bộ, chưa lắp ráp"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:91101900",
+      "maSo": "91101900",
+      "cap": 8,
+      "ten": "- - Máy đồng hồ chưa đủ bộ, chưa lắp ráp",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:91101900 theo chuỗi điều kiện có định nghĩa luật hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9110:8101",
+        "hs:bieu:91101:8101",
+        "hs:bieu:91101:8102",
+        "hs:bieu:91101:8103",
+        "hs:bieu:911019:8101",
+        "hs:bieu:911019:8102",
+        "hs:bieu:91101900:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:911090",
+          "idCau": "bieu:91101#1",
+          "trich": "- Của đồng hồ cá nhân:"
+        },
+        {
+          "anhEm": "bieu:911011",
+          "idCau": "bieu:911011#1",
+          "trich": "- - Máy đồng hồ đủ bộ, chưa lắp ráp hoặc đã lắp ráp từng phần (cụm máy)"
+        },
+        {
+          "anhEm": "bieu:911012",
+          "idCau": "bieu:911012#1",
+          "trich": "- - Máy đồng hồ chưa đủ bộ, đã lắp ráp"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:91101900#1",
+          "trich": "- - Máy đồng hồ chưa đủ bộ, chưa lắp ráp"
+        },
+        {
+          "idCau": "bieu:9110#1",
+          "trich": "Máy đồng hồ thời gian hoặc đồng hồ cá nhân đủ bộ, chưa lắp ráp hoặc đã lắp ráp từng phần (cụm máy); máy đồng hồ thời gian hoặc máy đồng hồ cá nhân chưa đủ bộ, đã lắp ráp; máy đồng hồ thời gian hoặc máy đồng hồ cá nhân chưa đủ bộ, chưa lắp ráp"
+        },
+        {
+          "idCau": "bieu:91101#1",
+          "trich": "- Của đồng hồ cá nhân:"
+        },
+        {
+          "idCau": "chuong:91:cg:3#2",
+          "trich": "Máy đồng hồ cá nhân như vậy có chiều dày không quá 12 mm và chiều rộng, chiều dài hoặc đường kính không quá 50 mm."
+        },
+        {
+          "idCau": "bieu:911019#1",
+          "trich": "- - Máy đồng hồ chưa đủ bộ, chưa lắp ráp"
+        },
+        {
+          "idCau": "bieu:911011#1",
+          "trich": "- - Máy đồng hồ đủ bộ, chưa lắp ráp hoặc đã lắp ráp từng phần (cụm máy)"
+        },
+        {
+          "idCau": "bieu:911012#1",
+          "trich": "- - Máy đồng hồ chưa đủ bộ, đã lắp ráp"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:91109000",
+      "maSo": "91109000",
+      "cap": 8,
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:91109000 theo chuỗi điều kiện có định nghĩa luật hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9110:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:91101",
+          "idCau": "bieu:91101#1",
+          "trich": "- Của đồng hồ cá nhân:"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:91109000#1",
+          "trich": "- Loại khác"
+        },
+        {
+          "idCau": "bieu:9110#1",
+          "trich": "Máy đồng hồ thời gian hoặc đồng hồ cá nhân đủ bộ, chưa lắp ráp hoặc đã lắp ráp từng phần (cụm máy); máy đồng hồ thời gian hoặc máy đồng hồ cá nhân chưa đủ bộ, đã lắp ráp; máy đồng hồ thời gian hoặc máy đồng hồ cá nhân chưa đủ bộ, chưa lắp ráp"
+        },
+        {
+          "idCau": "bieu:91101#1",
+          "trich": "- Của đồng hồ cá nhân:"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

@@ -1,0 +1,1129 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "9108",
+    "nut": "bieu:9108",
+    "chuong": "91",
+    "ten": "Máy đồng hồ cá nhân, hoàn chỉnh và đã lắp ráp",
+    "nguoiDoc": "gemini-4-hydrogen-max",
+    "vanTayGoi": "0d27d48bc60f07b9b683a09eb611422f52b7cb95ec98341cf8b9543c9478cf30",
+    "canCu": [
+      {
+        "idCau": "bieu:9108#1",
+        "trich": "Máy đồng hồ cá nhân, hoàn chỉnh và đã lắp ráp",
+        "vanTay": "10a259579c7b84fa29aea925bb8638ec416d2c875ad03ff7a04e48dd9e4963c0"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Máy đồng hồ cá nhân hoàn chỉnh và đã lắp ráp, không có vỏ, thỏa Chú giải 3 Chương 91 (dày ≤ 12 mm; rộng/dài/đường kính ≤ 50 mm).",
+        "canCu": [
+          {
+            "idCau": "bieu:9108#1",
+            "trich": "Máy đồng hồ cá nhân, hoàn chỉnh và đã lắp ráp",
+            "vanTay": "10a259579c7b84fa29aea925bb8638ec416d2c875ad03ff7a04e48dd9e4963c0"
+          },
+          {
+            "idCau": "chuong:91:cg:3#1",
+            "trich": "3. Trong Chương này, khái niệm “máy đồng hồ cá nhân” (bộ phận chuyển động của đồng hồ) được hiểu là các bộ phận được điều chỉnh bằng con lắc và dây tóc, tinh thể thạch anh hoặc bất kỳ một hệ thống nào khác có khả năng xác định khoảng cách thời gian, có kèm theo mặt hiển thị hoặc hệ thống có mặt hiển thị bằng cơ học. ",
+            "vanTay": "c914acba01a8c627d6a31c31c0628c2eb448a0c9b92d2b6ebc9ecca04dfff3b9"
+          },
+          {
+            "idCau": "chuong:91:cg:3#2",
+            "trich": "Máy đồng hồ cá nhân như vậy có chiều dày không quá 12 mm và chiều rộng, chiều dài hoặc đường kính không quá 50 mm.",
+            "vanTay": "28130dad3f791c602b1e892884620632cf87d395380a52219f2eeea6520fc7ef"
+          },
+          {
+            "idCau": "nhom:9108:ct:1#1",
+            "trich": "Nhóm này áp dụng đối với các máy đồng hồ đã lắp ráp, không có vỏ, nghĩa là đã hoàn chỉnh và sẵn sàng để sử dụng.",
+            "vanTay": "2669ad880cd7153341b7a8f0eabc2a22db247f5148f4fcaccdb8a9e99b9435c5"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Máy đồng hồ không thỏa Chú giải 3 (nhóm 91.09) hoặc chưa lắp ráp/chưa đủ bộ (nhóm 91.10)",
+        "dich": "bieu:9109",
+        "canCu": [
+          {
+            "idCau": "nhom:9108:ct:10#1",
+            "trich": "Nhóm này không bao gồm những máy đồng hồ không đáp ứng các điều kiện trên đây (nhóm 91.09 hay 91.10), và các động cơ hoạt động bằng dây cót thuộc nhóm 84.12.",
+            "vanTay": "a782040e72cc909dff90f2f4176948f5d3a950c4c3e09f3c32c6c361821bc884"
+          }
+        ]
+      },
+      {
+        "moTa": "Động cơ hoạt động bằng dây cót không lắp và không phù hợp lắp bộ điều tốc (nhóm 84.12)",
+        "dich": "bieu:8412",
+        "canCu": [
+          {
+            "idCau": "nhom:9108:ct:10#1",
+            "trich": "Nhóm này không bao gồm những máy đồng hồ không đáp ứng các điều kiện trên đây (nhóm 91.09 hay 91.10), và các động cơ hoạt động bằng dây cót thuộc nhóm 84.12.",
+            "vanTay": "a782040e72cc909dff90f2f4176948f5d3a950c4c3e09f3c32c6c361821bc884"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "bieu:9102",
+        "tenNhom": "Đồng hồ đeo tay, đồng hồ bỏ túi và các loại đồng hồ cá nhân khác, kể cả đồng hồ bấm giờ, trừ các loại thuộc nhóm 91.01",
+        "phanRanh": "Nhóm 91.08 là máy đồng hồ cá nhân đã lắp ráp, hoàn chỉnh, KHÔNG có vỏ; nếu đã lắp trong vỏ đồng hồ thì vào 91.01 hoặc 91.02 (hoặc 91.03 nếu là đồng hồ thời gian).",
+        "canCu": [
+          {
+            "idCau": "nhom:9108:ct:1#1",
+            "trich": "Nhóm này áp dụng đối với các máy đồng hồ đã lắp ráp, không có vỏ, nghĩa là đã hoàn chỉnh và sẵn sàng để sử dụng.",
+            "vanTay": "2669ad880cd7153341b7a8f0eabc2a22db247f5148f4fcaccdb8a9e99b9435c5"
+          },
+          {
+            "idCau": "nhom:9102:ct:10#1",
+            "trich": "Nhóm này không bao gồm những thứ sau khi chúng được trình bày riêng lẻ: vỏ đồng hồ cá nhân và các bộ phận của nó (nhóm 91.11), máy đồng hồ cá nhân (nhóm 91.08 hay 91.10), dây đeo, dải đeo và vòng đeo đồng hồ cá nhân (nhóm 91.13) và các bộ phận của máy (thường thuộc nhóm 91.10 hay 91.14).",
+            "vanTay": "5cff4421566efcdea3fb58ed69d8e754cc0c6b682b3d8afdd55b9f8e6c3205a4"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:9109",
+        "tenNhom": "Máy đồng hồ thời gian, hoàn chỉnh và đã lắp ráp",
+        "phanRanh": "Nhóm 91.08 chỉ bao gồm máy đồng hồ thỏa Chú giải 3 Chương 91 (dày ≤ 12 mm và rộng/dài/đường kính ≤ 50 mm); máy đồng hồ thời gian hoàn chỉnh vượt ngưỡng này hoặc không thỏa Chú giải 3 thuộc 91.09.",
+        "canCu": [
+          {
+            "idCau": "chuong:91:cg:3#2",
+            "trich": "Máy đồng hồ cá nhân như vậy có chiều dày không quá 12 mm và chiều rộng, chiều dài hoặc đường kính không quá 50 mm.",
+            "vanTay": "28130dad3f791c602b1e892884620632cf87d395380a52219f2eeea6520fc7ef"
+          },
+          {
+            "idCau": "nhom:9108:ct:9#2",
+            "trich": "Những máy đồng hồ loại này có độ dày không vượt quá 12 mm và chiều rộng, chiều dài hay đường kính phải không vượt quá 50 mm. ",
+            "vanTay": "ad5487bb61a30006c378933f18a9810543daa86d6e65337c24d263dc79955cc6"
+          },
+          {
+            "idCau": "nhom:9108:ct:10#1",
+            "trich": "Nhóm này không bao gồm những máy đồng hồ không đáp ứng các điều kiện trên đây (nhóm 91.09 hay 91.10), và các động cơ hoạt động bằng dây cót thuộc nhóm 84.12.",
+            "vanTay": "a782040e72cc909dff90f2f4176948f5d3a950c4c3e09f3c32c6c361821bc884"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:9110",
+        "tenNhom": "Máy đồng hồ thời gian hoặc đồng hồ cá nhân đủ bộ, chưa lắp ráp hoặc đã lắp ráp từng phần (cụm máy); máy đồng hồ thời gian hoặc máy đồng hồ cá nhân chưa đủ bộ, đã lắp ráp; máy đồng hồ thời gian hoặc máy đồng hồ cá nhân chưa đủ bộ, chưa lắp ráp",
+        "phanRanh": "Máy điện tử dạng rắn kỹ thuật số thiếu bộ phận cảm ứng hiển thị thì chưa được xem là hoàn chỉnh và đã lắp ráp nên không vào 91.08 mà vào 91.10; máy chưa lắp ráp hoặc chưa đủ bộ cũng thuộc 91.10.",
+        "canCu": [
+          {
+            "idCau": "nhom:9108:ct:8#2",
+            "trich": "Trong máy điện tử (dạng rắn) với bộ hiện số theo công nghệ kỹ thuật số, bộ phận cảm ứng hiển thị là một bộ phận không tách rời của máy; ",
+            "vanTay": "0a10c7be8d4cd78e72b679484252b09c71dcf147bb9ddf75ff92ae60ce5e4d66"
+          },
+          {
+            "idCau": "nhom:9108:ct:8#3",
+            "trich": "nếu không có nó thì máy không thể chạy và do đó không thể xem là hoàn chỉnh và đã lắp ráp theo đúng nghĩa của nhóm này.",
+            "vanTay": "4617895fd4f6ecffba4a3e82a3e0cfbfd2418e15f3c526a9abc19a7810dc32ca"
+          },
+          {
+            "idCau": "nhom:9108:ct:10#1",
+            "trich": "Nhóm này không bao gồm những máy đồng hồ không đáp ứng các điều kiện trên đây (nhóm 91.09 hay 91.10), và các động cơ hoạt động bằng dây cót thuộc nhóm 84.12.",
+            "vanTay": "a782040e72cc909dff90f2f4176948f5d3a950c4c3e09f3c32c6c361821bc884"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [
+      {
+        "nhom": "bieu:8479",
+        "tenNhom": "Máy và thiết bị cơ khí có chức năng riêng biệt, chưa được chi tiết hoặc ghi ở nơi khác thuộc Chương này",
+        "lyDo": "Nhóm 84.79 là máy móc có chức năng riêng biệt chưa chi tiết ở Chương 84; khác với máy đồng hồ cá nhân Chương 91.",
+        "canCu": [
+          {
+            "idCau": "bieu:8479#1",
+            "trich": "Máy và thiết bị cơ khí có chức năng riêng biệt, chưa được chi tiết hoặc ghi ở nơi khác thuộc Chương này",
+            "vanTay": "fabb06215dc9c18b8c615d2c11fb7e29ad24345689850c9a4285a9f1e3223406"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:8512",
+        "tenNhom": "Thiết bị chiếu sáng hoặc thiết bị tín hiệu hoạt động bằng điện (trừ loại thuộc nhóm 85.39), gạt nước, gạt và chống tạo sương và tuyết trên kính chắn, loại dùng cho xe đạp hoặc xe có động cơ",
+        "lyDo": "Nhóm 85.12 là thiết bị chiếu sáng/tín hiệu điện xe cộ; không phải máy đồng hồ cá nhân.",
+        "canCu": [
+          {
+            "idCau": "bieu:8512#1",
+            "trich": "Thiết bị chiếu sáng hoặc thiết bị tín hiệu hoạt động bằng điện (trừ loại thuộc nhóm 85.39), gạt nước, gạt và chống tạo sương và tuyết trên kính chắn, loại dùng cho xe đạp hoặc xe có động cơ",
+            "vanTay": "4043e9674b1aee42a862acf6384b30a46b9b2545d7c77d3b9e134b078b5c2e7b"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:8432",
+        "tenNhom": "Máy nông nghiệp, làm vườn hoặc lâm nghiệp dùng cho việc làm đất hoặc trồng trọt; máy cán cho bãi cỏ hoặc cho sân chơi thể thao",
+        "lyDo": "Nhóm 84.32 là máy nông/lâm/làm đất; không liên quan máy đồng hồ.",
+        "canCu": [
+          {
+            "idCau": "bieu:8432#1",
+            "trich": "Máy nông nghiệp, làm vườn hoặc lâm nghiệp dùng cho việc làm đất hoặc trồng trọt; máy cán cho bãi cỏ hoặc cho sân chơi thể thao",
+            "vanTay": "d73db847f77efa3ab69330583ad8b722ad969631149cd5b0d975153440d94fdf"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:8602",
+        "tenNhom": "Đầu máy di chuyển trên đường ray khác; toa tiếp liệu đầu máy",
+        "lyDo": "Nhóm 86.02 là đầu máy xe lửa khác; không liên quan máy đồng hồ.",
+        "canCu": [
+          {
+            "idCau": "bieu:8602#1",
+            "trich": "Đầu máy di chuyển trên đường ray khác; toa tiếp liệu đầu máy",
+            "vanTay": "e783883e8e2770179b61c274c5c95e5c9b7096a8856a4c0f3c37fb2ef2518401"
+          }
+        ]
+      }
+    ],
+    "trucPhanNhom": [
+      {
+        "truc": "Nguồn năng lượng & lên giây",
+        "giaTri": [
+          "9108.1 (hoạt động điện)",
+          "9108.20 (cơ học lên giây tự động)",
+          "9108.90 (cơ học khác)"
+        ]
+      },
+      {
+        "truc": "Mặt hiển thị nhánh điện",
+        "giaTri": [
+          "9108.11 (chỉ cơ học / kết hợp cơ học)",
+          "9108.12 (chỉ quang điện tử)",
+          "9108.19 (loại khác)"
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:9108:8101",
+      "nut": "bieu:9108",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiSanPham9108",
+      "tap": [
+        "máy đồng hồ cá nhân hoàn chỉnh và đã lắp ráp (không có vỏ)"
+      ],
+      "daTri": false,
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:91:cg:3#1",
+      "moNguonVanTay": "c914acba01a8c627d6a31c31c0628c2eb448a0c9b92d2b6ebc9ecca04dfff3b9",
+      "cauHoi": "Sản phẩm có phải là máy đồng hồ cá nhân hoàn chỉnh và đã lắp ráp (không có vỏ, thỏa Chú giải 3 Chương 91) không?",
+      "trich": "Máy đồng hồ cá nhân, hoàn chỉnh và đã lắp ráp",
+      "nguon": "bieu:9108#1",
+      "vanTay": "10a259579c7b84fa29aea925bb8638ec416d2c875ad03ff7a04e48dd9e4963c0"
+    },
+    {
+      "id": "hs:bieu:9108:8102",
+      "nut": "bieu:9108",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "SO",
+      "nguong": "hs:bieu:9108:9104",
+      "mo": "NGUONG",
+      "cauHoi": "Máy đồng hồ cá nhân hoàn chỉnh này có chiều dày không quá 12 mm (≤ 12 mm) không?",
+      "trich": "Máy đồng hồ cá nhân như vậy có chiều dày không quá 12 mm và chiều rộng, chiều dài hoặc đường kính không quá 50 mm.",
+      "nguon": "chuong:91:cg:3#2",
+      "vanTay": "28130dad3f791c602b1e892884620632cf87d395380a52219f2eeea6520fc7ef"
+    },
+    {
+      "id": "hs:bieu:9108:8103",
+      "nut": "bieu:9108",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "SO",
+      "nguong": "hs:bieu:9108:9105",
+      "mo": "NGUONG",
+      "cauHoi": "Máy đồng hồ cá nhân hoàn chỉnh này có chiều rộng, chiều dài hoặc đường kính không quá 50 mm (≤ 50 mm) không?",
+      "trich": "Máy đồng hồ cá nhân như vậy có chiều dày không quá 12 mm và chiều rộng, chiều dài hoặc đường kính không quá 50 mm.",
+      "nguon": "chuong:91:cg:3#2",
+      "vanTay": "28130dad3f791c602b1e892884620632cf87d395380a52219f2eeea6520fc7ef"
+    },
+    {
+      "id": "hs:bieu:91081:8101",
+      "nut": "bieu:91081",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "chuong:91:kq:25#1",
+      "moNguonVanTay": "a142d2649bf5ae44f99c638bd1f07dd172bb44be7ff6ed5d3a011bda88949d1d",
+      "cauHoi": "Máy đồng hồ cá nhân này có hoạt động bằng điện (dù kèm hoặc không kèm pin/ắc quy) không?",
+      "trich": "- Hoạt động bằng điện:",
+      "nguon": "bieu:91081#1",
+      "vanTay": "e112e047e6b749b6d8dde8f593df7473b5797c0f050b943784e8142d2a1206ee"
+    },
+    {
+      "id": "hs:bieu:910820:8101",
+      "nut": "bieu:910820",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "chuong:91:kq:24#1",
+      "moNguonVanTay": "dd1ddfbd27dc08e87d4574700a22f715f661649dc520a32a46671645a892b90f",
+      "cauHoi": "Máy đồng hồ cá nhân này có hoạt động bằng điện (dù kèm hoặc không kèm pin/ắc quy) không?",
+      "trich": "- Có bộ phận lên giây tự động",
+      "nguon": "bieu:910820#1",
+      "vanTay": "6b52a268f35c58a9e78485b9cc7b4b389851dbff516195f56bc1b41c2677c8c4"
+    },
+    {
+      "id": "hs:bieu:910820:8102",
+      "nut": "bieu:910820",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "chuong:91:kq:24#1",
+      "moNguonVanTay": "dd1ddfbd27dc08e87d4574700a22f715f661649dc520a32a46671645a892b90f",
+      "cauHoi": "Máy đồng hồ cá nhân cơ học này có bộ phận lên giây tự động không?",
+      "trich": "- Có bộ phận lên giây tự động",
+      "nguon": "bieu:910820#1",
+      "vanTay": "6b52a268f35c58a9e78485b9cc7b4b389851dbff516195f56bc1b41c2677c8c4"
+    },
+    {
+      "id": "hs:bieu:91082000:8101",
+      "nut": "bieu:91082000",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "chuong:91:kq:24#1",
+      "moNguonVanTay": "dd1ddfbd27dc08e87d4574700a22f715f661649dc520a32a46671645a892b90f",
+      "cauHoi": "Máy đồng hồ cá nhân cơ học này có bộ phận lên giây tự động không?",
+      "trich": "- Có bộ phận lên giây tự động",
+      "nguon": "bieu:91082000#1",
+      "vanTay": "6b52a268f35c58a9e78485b9cc7b4b389851dbff516195f56bc1b41c2677c8c4"
+    },
+    {
+      "id": "hs:bieu:910811:8101",
+      "nut": "bieu:910811",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9108:ct:6#1",
+      "moNguonVanTay": "773254d39df0c8098fba81fa6d11b63fb5afb23941f7031cf572e7b9d78eb585",
+      "cauHoi": "Máy đồng hồ điện này có chỉ mặt hiển thị bằng cơ học hoặc có thiết bị kết hợp với mặt hiển thị bằng cơ học không?",
+      "trich": "- - Chỉ có mặt hiển thị bằng cơ học hoặc có một thiết bị được kết hợp với mặt hiển thị bằng cơ học",
+      "nguon": "bieu:910811#1",
+      "vanTay": "7ecdd629bfc7ddf43c7a6f159dfdd114c91f67dba565c2117344a52511111718"
+    },
+    {
+      "id": "hs:bieu:91081100:8101",
+      "nut": "bieu:91081100",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9108:ct:6#1",
+      "moNguonVanTay": "773254d39df0c8098fba81fa6d11b63fb5afb23941f7031cf572e7b9d78eb585",
+      "cauHoi": "Máy đồng hồ điện này có chỉ mặt hiển thị bằng cơ học hoặc có thiết bị kết hợp với mặt hiển thị bằng cơ học không?",
+      "trich": "- - Chỉ có mặt hiển thị bằng cơ học hoặc có một thiết bị được kết hợp với mặt hiển thị bằng cơ học",
+      "nguon": "bieu:91081100#1",
+      "vanTay": "7ecdd629bfc7ddf43c7a6f159dfdd114c91f67dba565c2117344a52511111718"
+    },
+    {
+      "id": "hs:bieu:910812:8101",
+      "nut": "bieu:910812",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9108:ct:7#1",
+      "moNguonVanTay": "66a84365edc32b7800b4766f38b8cce7bb7d840acf412b5af32109456e0fc7e3",
+      "cauHoi": "Máy đồng hồ điện này có phải loại chỉ có mặt hiển thị bằng quang điện tử (màn hình LED/LCD) không?",
+      "trich": "- - Chỉ có mặt hiển thị bằng quang điện tử",
+      "nguon": "bieu:910812#1",
+      "vanTay": "e9c6d65f93c6c9b9a134638d5ff867eefc8db3614d5c58c31ef50f6b1524d330"
+    },
+    {
+      "id": "hs:bieu:91081200:8101",
+      "nut": "bieu:91081200",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:9108:ct:7#1",
+      "moNguonVanTay": "66a84365edc32b7800b4766f38b8cce7bb7d840acf412b5af32109456e0fc7e3",
+      "cauHoi": "Máy đồng hồ điện này có phải loại chỉ có mặt hiển thị bằng quang điện tử (màn hình LED/LCD) không?",
+      "trich": "- - Chỉ có mặt hiển thị bằng quang điện tử",
+      "nguon": "bieu:91081200#1",
+      "vanTay": "e9c6d65f93c6c9b9a134638d5ff867eefc8db3614d5c58c31ef50f6b1524d330"
+    },
+    {
+      "id": "hs:bieu:9108:8150",
+      "nut": "bieu:9108",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:91081",
+        "bieu:910820"
+      ],
+      "cach": "TRU",
+      "trich": "- Có bộ phận lên giây tự động",
+      "nguon": "bieu:910820#1",
+      "vanTay": "6b52a268f35c58a9e78485b9cc7b4b389851dbff516195f56bc1b41c2677c8c4"
+    },
+    {
+      "id": "hs:bieu:9108:8151",
+      "nut": "bieu:9108",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:91081",
+        "bieu:910890"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác",
+      "nguon": "bieu:910890#1",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:9108:8152",
+      "nut": "bieu:9108",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:910820",
+        "bieu:910890"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác",
+      "nguon": "bieu:910890#1",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:91081:8150",
+      "nut": "bieu:91081",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:910811",
+        "bieu:910812"
+      ],
+      "cach": "TRU",
+      "trich": "- - Chỉ có mặt hiển thị bằng quang điện tử",
+      "nguon": "bieu:910812#1",
+      "vanTay": "e9c6d65f93c6c9b9a134638d5ff867eefc8db3614d5c58c31ef50f6b1524d330"
+    },
+    {
+      "id": "hs:bieu:91081:8151",
+      "nut": "bieu:91081",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:910811",
+        "bieu:910819"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:910819#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:91081:8152",
+      "nut": "bieu:91081",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:910812",
+        "bieu:910819"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:910819#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:9108:8199",
+      "nut": "bieu:9108",
+      "loai": "CANH_TRANH",
+      "nhomCanhTranh": [
+        "bieu:9102",
+        "bieu:9109",
+        "bieu:9110"
+      ],
+      "phepThu": [
+        {
+          "nguon": "nhom:9108:ct:1#1",
+          "trich": "Nhóm này áp dụng đối với các máy đồng hồ đã lắp ráp, không có vỏ, nghĩa là đã hoàn chỉnh và sẵn sàng để sử dụng.",
+          "vanTay": "2669ad880cd7153341b7a8f0eabc2a22db247f5148f4fcaccdb8a9e99b9435c5",
+          "nhom": "bieu:9102"
+        },
+        {
+          "nguon": "chuong:91:cg:3#2",
+          "trich": "Máy đồng hồ cá nhân như vậy có chiều dày không quá 12 mm và chiều rộng, chiều dài hoặc đường kính không quá 50 mm.",
+          "vanTay": "28130dad3f791c602b1e892884620632cf87d395380a52219f2eeea6520fc7ef",
+          "nhom": "bieu:9109"
+        },
+        {
+          "nguon": "nhom:9108:ct:8#3",
+          "trich": "nếu không có nó thì máy không thể chạy và do đó không thể xem là hoàn chỉnh và đã lắp ráp theo đúng nghĩa của nhóm này.",
+          "vanTay": "4617895fd4f6ecffba4a3e82a3e0cfbfd2418e15f3c526a9abc19a7810dc32ca",
+          "nhom": "bieu:9110"
+        }
+      ],
+      "khongCanhTranh": [
+        {
+          "nhom": "bieu:8479",
+          "nguon": "bieu:8479#1",
+          "trich": "Máy và thiết bị cơ khí có chức năng riêng biệt, chưa được chi tiết hoặc ghi ở nơi khác thuộc Chương này",
+          "vanTay": "fabb06215dc9c18b8c615d2c11fb7e29ad24345689850c9a4285a9f1e3223406",
+          "lyDo": "Nhóm 84.79 là máy móc có chức năng riêng biệt chưa chi tiết ở Chương 84; khác với máy đồng hồ cá nhân Chương 91."
+        },
+        {
+          "nhom": "bieu:8512",
+          "nguon": "bieu:8512#1",
+          "trich": "Thiết bị chiếu sáng hoặc thiết bị tín hiệu hoạt động bằng điện (trừ loại thuộc nhóm 85.39), gạt nước, gạt và chống tạo sương và tuyết trên kính chắn, loại dùng cho xe đạp hoặc xe có động cơ",
+          "vanTay": "4043e9674b1aee42a862acf6384b30a46b9b2545d7c77d3b9e134b078b5c2e7b",
+          "lyDo": "Nhóm 85.12 là thiết bị chiếu sáng/tín hiệu điện xe cộ; không phải máy đồng hồ cá nhân."
+        },
+        {
+          "nhom": "bieu:8432",
+          "nguon": "bieu:8432#1",
+          "trich": "Máy nông nghiệp, làm vườn hoặc lâm nghiệp dùng cho việc làm đất hoặc trồng trọt; máy cán cho bãi cỏ hoặc cho sân chơi thể thao",
+          "vanTay": "d73db847f77efa3ab69330583ad8b722ad969631149cd5b0d975153440d94fdf",
+          "lyDo": "Nhóm 84.32 là máy nông/lâm/làm đất; không liên quan máy đồng hồ."
+        },
+        {
+          "nhom": "bieu:8602",
+          "nguon": "bieu:8602#1",
+          "trich": "Đầu máy di chuyển trên đường ray khác; toa tiếp liệu đầu máy",
+          "vanTay": "e783883e8e2770179b61c274c5c95e5c9b7096a8856a4c0f3c37fb2ef2518401",
+          "lyDo": "Nhóm 86.02 là đầu máy xe lửa khác; không liên quan máy đồng hồ."
+        }
+      ],
+      "trich": "Máy đồng hồ cá nhân, hoàn chỉnh và đã lắp ráp",
+      "nguon": "bieu:9108#1",
+      "vanTay": "10a259579c7b84fa29aea925bb8638ec416d2c875ad03ff7a04e48dd9e4963c0"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:910811",
+      "maSo": "910811",
+      "cap": 6,
+      "ten": "- - Chỉ có mặt hiển thị bằng cơ học hoặc có một thiết bị được kết hợp với mặt hiển thị bằng cơ học",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:910811 theo chuỗi điều kiện có định nghĩa luật hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9108:8101",
+        "hs:bieu:9108:8102",
+        "hs:bieu:9108:8103",
+        "hs:bieu:91081:8101",
+        "hs:bieu:910811:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:910820",
+          "idCau": "bieu:910820#1",
+          "trich": "- Có bộ phận lên giây tự động"
+        },
+        {
+          "anhEm": "bieu:910890",
+          "idCau": "bieu:91081#1",
+          "trich": "- Hoạt động bằng điện:"
+        },
+        {
+          "anhEm": "bieu:910812",
+          "idCau": "bieu:910812#1",
+          "trich": "- - Chỉ có mặt hiển thị bằng quang điện tử"
+        },
+        {
+          "anhEm": "bieu:910819",
+          "idCau": "bieu:910811#1",
+          "trich": "- - Chỉ có mặt hiển thị bằng cơ học hoặc có một thiết bị được kết hợp với mặt hiển thị bằng cơ học"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:910811#1",
+          "trich": "- - Chỉ có mặt hiển thị bằng cơ học hoặc có một thiết bị được kết hợp với mặt hiển thị bằng cơ học"
+        },
+        {
+          "idCau": "bieu:9108#1",
+          "trich": "Máy đồng hồ cá nhân, hoàn chỉnh và đã lắp ráp"
+        },
+        {
+          "idCau": "chuong:91:cg:3#2",
+          "trich": "Máy đồng hồ cá nhân như vậy có chiều dày không quá 12 mm và chiều rộng, chiều dài hoặc đường kính không quá 50 mm."
+        },
+        {
+          "idCau": "bieu:91081#1",
+          "trich": "- Hoạt động bằng điện:"
+        },
+        {
+          "idCau": "bieu:910820#1",
+          "trich": "- Có bộ phận lên giây tự động"
+        },
+        {
+          "idCau": "bieu:910812#1",
+          "trich": "- - Chỉ có mặt hiển thị bằng quang điện tử"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:910812",
+      "maSo": "910812",
+      "cap": 6,
+      "ten": "- - Chỉ có mặt hiển thị bằng quang điện tử",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:910812 theo chuỗi điều kiện có định nghĩa luật hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9108:8101",
+        "hs:bieu:9108:8102",
+        "hs:bieu:9108:8103",
+        "hs:bieu:91081:8101",
+        "hs:bieu:910812:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:910820",
+          "idCau": "bieu:910820#1",
+          "trich": "- Có bộ phận lên giây tự động"
+        },
+        {
+          "anhEm": "bieu:910890",
+          "idCau": "bieu:91081#1",
+          "trich": "- Hoạt động bằng điện:"
+        },
+        {
+          "anhEm": "bieu:910811",
+          "idCau": "bieu:910811#1",
+          "trich": "- - Chỉ có mặt hiển thị bằng cơ học hoặc có một thiết bị được kết hợp với mặt hiển thị bằng cơ học"
+        },
+        {
+          "anhEm": "bieu:910819",
+          "idCau": "bieu:910812#1",
+          "trich": "- - Chỉ có mặt hiển thị bằng quang điện tử"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:910812#1",
+          "trich": "- - Chỉ có mặt hiển thị bằng quang điện tử"
+        },
+        {
+          "idCau": "bieu:9108#1",
+          "trich": "Máy đồng hồ cá nhân, hoàn chỉnh và đã lắp ráp"
+        },
+        {
+          "idCau": "chuong:91:cg:3#2",
+          "trich": "Máy đồng hồ cá nhân như vậy có chiều dày không quá 12 mm và chiều rộng, chiều dài hoặc đường kính không quá 50 mm."
+        },
+        {
+          "idCau": "bieu:91081#1",
+          "trich": "- Hoạt động bằng điện:"
+        },
+        {
+          "idCau": "bieu:910820#1",
+          "trich": "- Có bộ phận lên giây tự động"
+        },
+        {
+          "idCau": "bieu:910811#1",
+          "trich": "- - Chỉ có mặt hiển thị bằng cơ học hoặc có một thiết bị được kết hợp với mặt hiển thị bằng cơ học"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:910819",
+      "maSo": "910819",
+      "cap": 6,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:910819 theo chuỗi điều kiện có định nghĩa luật hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9108:8101",
+        "hs:bieu:9108:8102",
+        "hs:bieu:9108:8103",
+        "hs:bieu:91081:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:910820",
+          "idCau": "bieu:910820#1",
+          "trich": "- Có bộ phận lên giây tự động"
+        },
+        {
+          "anhEm": "bieu:910890",
+          "idCau": "bieu:91081#1",
+          "trich": "- Hoạt động bằng điện:"
+        },
+        {
+          "anhEm": "bieu:910811",
+          "idCau": "bieu:910811#1",
+          "trich": "- - Chỉ có mặt hiển thị bằng cơ học hoặc có một thiết bị được kết hợp với mặt hiển thị bằng cơ học"
+        },
+        {
+          "anhEm": "bieu:910812",
+          "idCau": "bieu:910812#1",
+          "trich": "- - Chỉ có mặt hiển thị bằng quang điện tử"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:910819#1",
+          "trich": "- - Loại khác"
+        },
+        {
+          "idCau": "bieu:9108#1",
+          "trich": "Máy đồng hồ cá nhân, hoàn chỉnh và đã lắp ráp"
+        },
+        {
+          "idCau": "chuong:91:cg:3#2",
+          "trich": "Máy đồng hồ cá nhân như vậy có chiều dày không quá 12 mm và chiều rộng, chiều dài hoặc đường kính không quá 50 mm."
+        },
+        {
+          "idCau": "bieu:91081#1",
+          "trich": "- Hoạt động bằng điện:"
+        },
+        {
+          "idCau": "bieu:910820#1",
+          "trich": "- Có bộ phận lên giây tự động"
+        },
+        {
+          "idCau": "bieu:910811#1",
+          "trich": "- - Chỉ có mặt hiển thị bằng cơ học hoặc có một thiết bị được kết hợp với mặt hiển thị bằng cơ học"
+        },
+        {
+          "idCau": "bieu:910812#1",
+          "trich": "- - Chỉ có mặt hiển thị bằng quang điện tử"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:910820",
+      "maSo": "910820",
+      "cap": 6,
+      "ten": "- Có bộ phận lên giây tự động",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:910820 theo chuỗi điều kiện có định nghĩa luật hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9108:8101",
+        "hs:bieu:9108:8102",
+        "hs:bieu:9108:8103",
+        "hs:bieu:910820:8101",
+        "hs:bieu:910820:8102"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:91081",
+          "idCau": "bieu:91081#1",
+          "trich": "- Hoạt động bằng điện:"
+        },
+        {
+          "anhEm": "bieu:910890",
+          "idCau": "bieu:910820#1",
+          "trich": "- Có bộ phận lên giây tự động"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:910820#1",
+          "trich": "- Có bộ phận lên giây tự động"
+        },
+        {
+          "idCau": "bieu:9108#1",
+          "trich": "Máy đồng hồ cá nhân, hoàn chỉnh và đã lắp ráp"
+        },
+        {
+          "idCau": "chuong:91:cg:3#2",
+          "trich": "Máy đồng hồ cá nhân như vậy có chiều dày không quá 12 mm và chiều rộng, chiều dài hoặc đường kính không quá 50 mm."
+        },
+        {
+          "idCau": "bieu:91081#1",
+          "trich": "- Hoạt động bằng điện:"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:910890",
+      "maSo": "910890",
+      "cap": 6,
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:910890 theo chuỗi điều kiện có định nghĩa luật hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9108:8101",
+        "hs:bieu:9108:8102",
+        "hs:bieu:9108:8103"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:91081",
+          "idCau": "bieu:91081#1",
+          "trich": "- Hoạt động bằng điện:"
+        },
+        {
+          "anhEm": "bieu:910820",
+          "idCau": "bieu:910820#1",
+          "trich": "- Có bộ phận lên giây tự động"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:910890#1",
+          "trich": "- Loại khác"
+        },
+        {
+          "idCau": "bieu:9108#1",
+          "trich": "Máy đồng hồ cá nhân, hoàn chỉnh và đã lắp ráp"
+        },
+        {
+          "idCau": "chuong:91:cg:3#2",
+          "trich": "Máy đồng hồ cá nhân như vậy có chiều dày không quá 12 mm và chiều rộng, chiều dài hoặc đường kính không quá 50 mm."
+        },
+        {
+          "idCau": "bieu:91081#1",
+          "trich": "- Hoạt động bằng điện:"
+        },
+        {
+          "idCau": "bieu:910820#1",
+          "trich": "- Có bộ phận lên giây tự động"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:91081100",
+      "maSo": "91081100",
+      "cap": 8,
+      "ten": "- - Chỉ có mặt hiển thị bằng cơ học hoặc có một thiết bị được kết hợp với mặt hiển thị bằng cơ học",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:91081100 theo chuỗi điều kiện có định nghĩa luật hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9108:8101",
+        "hs:bieu:9108:8102",
+        "hs:bieu:9108:8103",
+        "hs:bieu:91081:8101",
+        "hs:bieu:910811:8101",
+        "hs:bieu:91081100:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:910820",
+          "idCau": "bieu:910820#1",
+          "trich": "- Có bộ phận lên giây tự động"
+        },
+        {
+          "anhEm": "bieu:910890",
+          "idCau": "bieu:91081#1",
+          "trich": "- Hoạt động bằng điện:"
+        },
+        {
+          "anhEm": "bieu:910812",
+          "idCau": "bieu:910812#1",
+          "trich": "- - Chỉ có mặt hiển thị bằng quang điện tử"
+        },
+        {
+          "anhEm": "bieu:910819",
+          "idCau": "bieu:910811#1",
+          "trich": "- - Chỉ có mặt hiển thị bằng cơ học hoặc có một thiết bị được kết hợp với mặt hiển thị bằng cơ học"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:91081100#1",
+          "trich": "- - Chỉ có mặt hiển thị bằng cơ học hoặc có một thiết bị được kết hợp với mặt hiển thị bằng cơ học"
+        },
+        {
+          "idCau": "bieu:9108#1",
+          "trich": "Máy đồng hồ cá nhân, hoàn chỉnh và đã lắp ráp"
+        },
+        {
+          "idCau": "chuong:91:cg:3#2",
+          "trich": "Máy đồng hồ cá nhân như vậy có chiều dày không quá 12 mm và chiều rộng, chiều dài hoặc đường kính không quá 50 mm."
+        },
+        {
+          "idCau": "bieu:91081#1",
+          "trich": "- Hoạt động bằng điện:"
+        },
+        {
+          "idCau": "bieu:910820#1",
+          "trich": "- Có bộ phận lên giây tự động"
+        },
+        {
+          "idCau": "bieu:910811#1",
+          "trich": "- - Chỉ có mặt hiển thị bằng cơ học hoặc có một thiết bị được kết hợp với mặt hiển thị bằng cơ học"
+        },
+        {
+          "idCau": "bieu:910812#1",
+          "trich": "- - Chỉ có mặt hiển thị bằng quang điện tử"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:91081200",
+      "maSo": "91081200",
+      "cap": 8,
+      "ten": "- - Chỉ có mặt hiển thị bằng quang điện tử",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:91081200 theo chuỗi điều kiện có định nghĩa luật hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9108:8101",
+        "hs:bieu:9108:8102",
+        "hs:bieu:9108:8103",
+        "hs:bieu:91081:8101",
+        "hs:bieu:910812:8101",
+        "hs:bieu:91081200:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:910820",
+          "idCau": "bieu:910820#1",
+          "trich": "- Có bộ phận lên giây tự động"
+        },
+        {
+          "anhEm": "bieu:910890",
+          "idCau": "bieu:91081#1",
+          "trich": "- Hoạt động bằng điện:"
+        },
+        {
+          "anhEm": "bieu:910811",
+          "idCau": "bieu:910811#1",
+          "trich": "- - Chỉ có mặt hiển thị bằng cơ học hoặc có một thiết bị được kết hợp với mặt hiển thị bằng cơ học"
+        },
+        {
+          "anhEm": "bieu:910819",
+          "idCau": "bieu:910812#1",
+          "trich": "- - Chỉ có mặt hiển thị bằng quang điện tử"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:91081200#1",
+          "trich": "- - Chỉ có mặt hiển thị bằng quang điện tử"
+        },
+        {
+          "idCau": "bieu:9108#1",
+          "trich": "Máy đồng hồ cá nhân, hoàn chỉnh và đã lắp ráp"
+        },
+        {
+          "idCau": "chuong:91:cg:3#2",
+          "trich": "Máy đồng hồ cá nhân như vậy có chiều dày không quá 12 mm và chiều rộng, chiều dài hoặc đường kính không quá 50 mm."
+        },
+        {
+          "idCau": "bieu:91081#1",
+          "trich": "- Hoạt động bằng điện:"
+        },
+        {
+          "idCau": "bieu:910820#1",
+          "trich": "- Có bộ phận lên giây tự động"
+        },
+        {
+          "idCau": "bieu:910812#1",
+          "trich": "- - Chỉ có mặt hiển thị bằng quang điện tử"
+        },
+        {
+          "idCau": "bieu:910811#1",
+          "trich": "- - Chỉ có mặt hiển thị bằng cơ học hoặc có một thiết bị được kết hợp với mặt hiển thị bằng cơ học"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:91081900",
+      "maSo": "91081900",
+      "cap": 8,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:91081900 theo chuỗi điều kiện có định nghĩa luật hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9108:8101",
+        "hs:bieu:9108:8102",
+        "hs:bieu:9108:8103",
+        "hs:bieu:91081:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:910820",
+          "idCau": "bieu:910820#1",
+          "trich": "- Có bộ phận lên giây tự động"
+        },
+        {
+          "anhEm": "bieu:910890",
+          "idCau": "bieu:91081#1",
+          "trich": "- Hoạt động bằng điện:"
+        },
+        {
+          "anhEm": "bieu:910811",
+          "idCau": "bieu:910811#1",
+          "trich": "- - Chỉ có mặt hiển thị bằng cơ học hoặc có một thiết bị được kết hợp với mặt hiển thị bằng cơ học"
+        },
+        {
+          "anhEm": "bieu:910812",
+          "idCau": "bieu:910812#1",
+          "trich": "- - Chỉ có mặt hiển thị bằng quang điện tử"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:91081900#1",
+          "trich": "- - Loại khác"
+        },
+        {
+          "idCau": "bieu:9108#1",
+          "trich": "Máy đồng hồ cá nhân, hoàn chỉnh và đã lắp ráp"
+        },
+        {
+          "idCau": "chuong:91:cg:3#2",
+          "trich": "Máy đồng hồ cá nhân như vậy có chiều dày không quá 12 mm và chiều rộng, chiều dài hoặc đường kính không quá 50 mm."
+        },
+        {
+          "idCau": "bieu:91081#1",
+          "trich": "- Hoạt động bằng điện:"
+        },
+        {
+          "idCau": "bieu:910820#1",
+          "trich": "- Có bộ phận lên giây tự động"
+        },
+        {
+          "idCau": "bieu:910811#1",
+          "trich": "- - Chỉ có mặt hiển thị bằng cơ học hoặc có một thiết bị được kết hợp với mặt hiển thị bằng cơ học"
+        },
+        {
+          "idCau": "bieu:910812#1",
+          "trich": "- - Chỉ có mặt hiển thị bằng quang điện tử"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:91082000",
+      "maSo": "91082000",
+      "cap": 8,
+      "ten": "- Có bộ phận lên giây tự động",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:91082000 theo chuỗi điều kiện có định nghĩa luật hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9108:8101",
+        "hs:bieu:9108:8102",
+        "hs:bieu:9108:8103",
+        "hs:bieu:910820:8101",
+        "hs:bieu:910820:8102",
+        "hs:bieu:91082000:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:91081",
+          "idCau": "bieu:91081#1",
+          "trich": "- Hoạt động bằng điện:"
+        },
+        {
+          "anhEm": "bieu:910890",
+          "idCau": "bieu:910820#1",
+          "trich": "- Có bộ phận lên giây tự động"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:91082000#1",
+          "trich": "- Có bộ phận lên giây tự động"
+        },
+        {
+          "idCau": "bieu:9108#1",
+          "trich": "Máy đồng hồ cá nhân, hoàn chỉnh và đã lắp ráp"
+        },
+        {
+          "idCau": "chuong:91:cg:3#2",
+          "trich": "Máy đồng hồ cá nhân như vậy có chiều dày không quá 12 mm và chiều rộng, chiều dài hoặc đường kính không quá 50 mm."
+        },
+        {
+          "idCau": "bieu:910820#1",
+          "trich": "- Có bộ phận lên giây tự động"
+        },
+        {
+          "idCau": "bieu:91081#1",
+          "trich": "- Hoạt động bằng điện:"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:91089000",
+      "maSo": "91089000",
+      "cap": 8,
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Xác định tự động bieu:91089000 theo chuỗi điều kiện có định nghĩa luật hoặc ngưỡng số và giải chồng anh em cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:9108:8101",
+        "hs:bieu:9108:8102",
+        "hs:bieu:9108:8103"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:91081",
+          "idCau": "bieu:91081#1",
+          "trich": "- Hoạt động bằng điện:"
+        },
+        {
+          "anhEm": "bieu:910820",
+          "idCau": "bieu:910820#1",
+          "trich": "- Có bộ phận lên giây tự động"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:91089000#1",
+          "trich": "- Loại khác"
+        },
+        {
+          "idCau": "bieu:9108#1",
+          "trich": "Máy đồng hồ cá nhân, hoàn chỉnh và đã lắp ráp"
+        },
+        {
+          "idCau": "chuong:91:cg:3#2",
+          "trich": "Máy đồng hồ cá nhân như vậy có chiều dày không quá 12 mm và chiều rộng, chiều dài hoặc đường kính không quá 50 mm."
+        },
+        {
+          "idCau": "bieu:91081#1",
+          "trich": "- Hoạt động bằng điện:"
+        },
+        {
+          "idCau": "bieu:910820#1",
+          "trich": "- Có bộ phận lên giây tự động"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}
